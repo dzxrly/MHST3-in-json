@@ -5,7 +5,7 @@
         {
           "app.WorldOtomonAction_Climb.cNone": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
+            "_RideOrderType": "[-1145462656] NONE",
             "_RideResponseType": "[1955913600] NONE",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": false,
@@ -15,8 +15,8 @@
         {
           "app.WorldOtomonAction_Climb.cClimbUpStart": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3643530240] NO_ORDER",
-            "_RideResponseType": "[2443840128] CLIMB_UP_START",
+            "_RideOrderType": "[-651437056] NO_ORDER",
+            "_RideResponseType": "[-1851127168] CLIMB_UP_START",
             "_CameraParamDataGuid": "ff260c09-3f76-4220-b6da-ad4f508bfce4",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[1] MOVE",
@@ -43,8 +43,8 @@
         {
           "app.WorldOtomonAction_Climb.cClimbUpStartAir": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3643530240] NO_ORDER",
-            "_RideResponseType": "[2443840128] CLIMB_UP_START",
+            "_RideOrderType": "[-651437056] NO_ORDER",
+            "_RideResponseType": "[-1851127168] CLIMB_UP_START",
             "_CameraParamDataGuid": "ff260c09-3f76-4220-b6da-ad4f508bfce4",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[1] MOVE",
@@ -65,7 +65,7 @@
         {
           "app.WorldOtomonAction_Climb.cClimbIdle": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3558840640] IDLE",
+            "_RideOrderType": "[-736126656] IDLE",
             "_RideResponseType": "[725779520] CLIMB_IDLE",
             "_CameraParamDataGuid": "ff260c09-3f76-4220-b6da-ad4f508bfce4",
             "_IsEnableCameraAutoCentering": false,
@@ -76,7 +76,7 @@
           "app.WorldOtomonAction_Climb.cClimbMove": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[65387560] RUN",
-            "_RideResponseType": "[4078656256] CLIMB_MOVE",
+            "_RideResponseType": "[-216311040] CLIMB_MOVE",
             "_CameraParamDataGuid": "ff260c09-3f76-4220-b6da-ad4f508bfce4",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[1] MOVE",
@@ -179,7 +179,7 @@
           "app.WorldOtomonAction_Climb.cClimbDownFinish": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[65387560] RUN",
-            "_RideResponseType": "[4130923760] CLIMB_DOWN_FINISH",
+            "_RideResponseType": "[-164043536] CLIMB_DOWN_FINISH",
             "_CameraParamDataGuid": "ff260c09-3f76-4220-b6da-ad4f508bfce4",
             "_IsEnableCameraAutoCentering": false,
             "_ActionAttr": "[1] MOVE"
@@ -228,7 +228,7 @@
           "app.WorldOtomonAction_Climb.cClimbFall": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[1434736640] WALL_FALL",
-            "_RideResponseType": "[4128499248] FALL",
+            "_RideResponseType": "[-166468048] FALL",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[0] NONE",
@@ -268,7 +268,7 @@
           "app.WorldOtomonAction_Climb.cClimbJump": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[705853760] WALL_JUMP",
-            "_RideResponseType": "[2784054016] WALL_JUMP",
+            "_RideResponseType": "[-1510913280] WALL_JUMP",
             "_CameraParamDataGuid": "7a7b5c47-e7aa-49d6-8b5b-71889fbb6570",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[0] NONE",
@@ -311,24 +311,24 @@
             "_MoveDirectionAngleRange": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "000034c20000f041",
-                  "type": "Range"
+                  "s": -45.0,
+                  "r": 30.0
                 }
               }
             },
             "_MoveDirectionScaleRange": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "cdcccc3d6666663f",
-                  "type": "Range"
+                  "s": 0.1,
+                  "r": 0.9
                 }
               }
             }
@@ -337,7 +337,7 @@
         {
           "app.WorldOtomonAction_Climb.cClimbMoveStep": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[2801384320] WALK",
+            "_RideOrderType": "[-1493582976] WALK",
             "_RideResponseType": "[2138076544] CLIMB_MOVE_STEP",
             "_CameraParamDataGuid": "ff260c09-3f76-4220-b6da-ad4f508bfce4",
             "_IsEnableCameraAutoCentering": true,
@@ -347,8 +347,8 @@
         {
           "app.WorldOtomonAction_Climb.cClimbDownStart": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3643530240] NO_ORDER",
-            "_RideResponseType": "[3573533312] CLIMB_DOWN_START",
+            "_RideOrderType": "[-651437056] NO_ORDER",
+            "_RideResponseType": "[-721433984] CLIMB_DOWN_START",
             "_CameraParamDataGuid": "ff260c09-3f76-4220-b6da-ad4f508bfce4",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[1] MOVE",
@@ -364,7 +364,7 @@
           "app.WorldOtomonAction_Climb.cClimbMoveDown": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[65387560] RUN",
-            "_RideResponseType": "[2366753920] CLIMB_MOVE_DOWN",
+            "_RideResponseType": "[-1928213376] CLIMB_MOVE_DOWN",
             "_CameraParamDataGuid": "ff260c09-3f76-4220-b6da-ad4f508bfce4",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[1] MOVE"
@@ -373,7 +373,7 @@
         {
           "app.WorldOtomonAction_Climb.cClimbDownStop": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3558840640] IDLE",
+            "_RideOrderType": "[-736126656] IDLE",
             "_RideResponseType": "[725779520] CLIMB_IDLE",
             "_CameraParamDataGuid": "ff260c09-3f76-4220-b6da-ad4f508bfce4",
             "_IsEnableCameraAutoCentering": false,
@@ -383,7 +383,7 @@
         {
           "app.WorldOtomonAction_Climb.cInitClimbIdle": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
+            "_RideOrderType": "[-1145462656] NONE",
             "_RideResponseType": "[725779520] CLIMB_IDLE",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": false,
@@ -395,7 +395,7 @@
       "_ActionInfoList": [
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "5fef784e-7e53-0d65-3868-4d07838bb6d4",
+            "_Guid": "cd9afa0f-2b60-0d73-35c9-9ba8ebdd7343",
             "_ActionGuid": "cc46dbe6-fdea-446f-81c8-c03f5f1bcde7",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -405,7 +405,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "f3494d38-5999-044c-2fd2-24cb9723e5c7",
+            "_Guid": "613ccf79-0caa-045a-2273-f264ff752050",
             "_ActionGuid": "7a7d533a-552a-468d-966c-66abe1dad919",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -415,7 +415,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "1be83cc7-2c40-01b3-0216-84c3dc03c68f",
+            "_Guid": "899dbe86-7973-01a5-0fb7-526cb4550318",
             "_ActionGuid": "865f7c9a-8da3-42e3-9041-014de93ffad4",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -425,7 +425,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "04239806-f458-0a08-13f5-037fcfa455eb",
+            "_Guid": "96561a47-a16b-0a1e-1e54-d5d0a7f2907c",
             "_ActionGuid": "2a840882-ac89-4f8d-8382-9a08348303c4",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -435,7 +435,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "9fd6497e-462d-0d7e-1209-6839a082717d",
+            "_Guid": "0da3cb3f-131e-0d68-1fa8-be96c8d4b4ea",
             "_ActionGuid": "b77bcc63-672a-4923-86b4-2235927ee7f9",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -445,7 +445,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "b14219b7-2103-09d8-319e-c5b351c8b585",
+            "_Guid": "23379bf6-7430-09ce-3c3f-131c399e7012",
             "_ActionGuid": "e91e6706-c7e1-4005-84ae-c2e7c19fefd0",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -455,7 +455,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "990a8637-577a-0cc4-2c98-72443ce16717",
+            "_Guid": "0b7f0476-0249-0cd2-2139-a4eb54b7a280",
             "_ActionGuid": "883ecc35-ba99-4b5f-b081-2196e734141c",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -465,7 +465,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "02be5e96-d1ec-0da3-2258-cf0d58319102",
+            "_Guid": "90cbdcd7-84df-0db5-2ff9-19a230675495",
             "_ActionGuid": "44020c01-3509-4804-8e91-d61ef9df04a2",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -475,7 +475,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "215e5cb8-7ef0-0c78-3c2c-733228a08f8b",
+            "_Guid": "b32bdef9-2bc3-0c6e-318d-a59d40f64a1c",
             "_ActionGuid": "4d732fa3-4408-4ccd-845a-dcf6d2645ede",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -485,7 +485,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "a8c56ae3-d0f0-0ba5-3bf9-84780b5aa18d",
+            "_Guid": "3ab0e8a2-85c3-0bb3-3658-52d7630c641a",
             "_ActionGuid": "68d5cf5a-5103-4458-b0cb-a8f29983f700",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -495,7 +495,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "be6eb691-4cc6-083f-0267-e73f52bb3e41",
+            "_Guid": "2c1b34d0-19f5-0829-0fc6-31903aedfbd6",
             "_ActionGuid": "1e594e73-58ca-44c2-8936-8b4d87d76c29",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -505,7 +505,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "5c9c83ac-509b-011a-21f0-dac8e118bf3a",
+            "_Guid": "cee901ed-05a8-010c-2c51-0c67894e7aad",
             "_ActionGuid": "5485e646-aa08-4238-87d5-0b1b002a948d",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -515,7 +515,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "3cd2e411-1d55-0dd6-20ff-42fdf2a36fca",
+            "_Guid": "aea76650-4866-0dc0-2d5e-94529af5aa5d",
             "_ActionGuid": "867e85be-6a8e-4888-bdcd-f4230bff0c4b",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -525,7 +525,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "5cdbc378-eedb-0916-2e10-7a0b4f8542bf",
+            "_Guid": "ceae4139-bbe8-0900-23b1-aca427d38728",
             "_ActionGuid": "2fad0acc-bb67-4b7f-beec-2fc11e2d0ec9",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -535,7 +535,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "3cec0a14-b306-0c1e-18b4-6fff7234239e",
+            "_Guid": "ae998855-e635-0c08-1515-b9501a62e609",
             "_ActionGuid": "0f67d2d2-a232-4de1-8019-e741eb671fab",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -545,7 +545,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "a5eae089-84f7-032e-2293-5feb5d4fe7af",
+            "_Guid": "379f62c8-d1c4-0338-2f32-894435192238",
             "_ActionGuid": "f8b277c0-64ca-4171-9661-e942ae17533e",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -555,7 +555,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "09ff22b3-494a-0b72-1715-a41c5b112192",
+            "_Guid": "9b8aa0f2-1c79-0b64-1ab4-72b33347e405",
             "_ActionGuid": "f1fcfdcd-2f16-428e-871d-04dfd8c94da4",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],

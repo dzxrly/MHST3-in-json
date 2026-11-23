@@ -5,7 +5,7 @@
         {
           "app.WorldOtomonSubAction_General.cNone": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
+            "_RideOrderType": "[-1145462656] NONE",
             "_RideResponseType": "[1955913600] NONE",
             "_ActionAttr": "[0] NONE"
           }
@@ -13,8 +13,8 @@
         {
           "app.WorldOtomonSubAction_General.cRideStart": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3530357824] RIDE_START",
-            "_RideResponseType": "[2921558784] RIDE_START",
+            "_RideOrderType": "[-764609472] RIDE_START",
+            "_RideResponseType": "[-1373408512] RIDE_START",
             "_ActionAttr": "[1] RIDE"
           }
         },
@@ -22,14 +22,14 @@
           "app.WorldOtomonSubAction_General.cRideEnd": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[82489168] RIDE_END",
-            "_RideResponseType": "[3103787392] RIDE_END",
+            "_RideResponseType": "[-1191179904] RIDE_END",
             "_ActionAttr": "[1] RIDE"
           }
         },
         {
           "app.WorldOtomonSubAction_General.cRideChangeWait": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3081113216] RIDE_CHANGE_WAIT",
+            "_RideOrderType": "[-1213854080] RIDE_CHANGE_WAIT",
             "_RideResponseType": "[2032913920] RIDE_CHANGE_WAIT",
             "_ActionAttr": "[2] RIDE_CHANGE"
           }
@@ -45,8 +45,8 @@
         {
           "app.WorldOtomonSubAction_General.cShout": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[2717664640] SHOUT",
-            "_RideResponseType": "[3135853184] SHOUT",
+            "_RideOrderType": "[-1577302656] SHOUT",
+            "_RideResponseType": "[-1159114112] SHOUT",
             "_ActionAttr": "[0] NONE",
             "_EffectScale": [
               1.0,
@@ -61,25 +61,25 @@
           "app.WorldOtomonSubAction_General.cSwitchShout": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[504297696] RIDE_CHANGE",
-            "_RideResponseType": "[3135853184] SHOUT",
+            "_RideResponseType": "[-1159114112] SHOUT",
             "_ActionAttr": "[2] RIDE_CHANGE"
           }
         },
         {
           "app.WorldOtomonSubAction_General.cIdleVariation": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
+            "_RideOrderType": "[-1145462656] NONE",
             "_RideResponseType": "[1955913600] NONE",
             "_ActionAttr": "[0] NONE",
             "_Interval": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000704100007041",
-                  "type": "Range"
+                  "s": 15.0,
+                  "r": 15.0
                 },
                 "_AloneValue": {
-                  "raw": "0000704100007041",
-                  "type": "Range"
+                  "s": 15.0,
+                  "r": 15.0
                 }
               }
             },
@@ -117,7 +117,7 @@
       "_ActionInfoList": [
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "97af9f89-6a20-02a6-156f-15391ba6b59e",
+            "_Guid": "c45a284f-706e-031e-3733-95c4c2e00685",
             "_ActionGuid": "32246173-a53b-4a1d-a0e7-0817b937c0bf",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -127,7 +127,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "2c04a5cc-e38a-052f-38e1-0f6974392a22",
+            "_Guid": "7ff1120a-f9c4-0497-1abd-8f94ad7f9939",
             "_ActionGuid": "3cec28dc-7f2d-4f70-bc20-37627db9add5",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -137,7 +137,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "8cddb581-5fe8-083e-1e86-c6cf2580f8da",
+            "_Guid": "df280247-45a6-0986-3cda-4632fcc64bc1",
             "_ActionGuid": "4bed2149-53be-43ef-ba1e-a2716e2cb2d6",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -147,7 +147,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "c92d756c-56ce-07c8-1ea5-2e43312c21ab",
+            "_Guid": "9ad8c2aa-4c80-0670-3cf9-aebee86a92b0",
             "_ActionGuid": "ff1578c0-959a-4bda-a713-255306bc87e9",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -157,7 +157,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "d0175fc1-ce27-05ea-2afb-03f5af37e638",
+            "_Guid": "83e2e807-d469-0452-08a7-830876715523",
             "_ActionGuid": "25e7192b-9aeb-410f-85b1-c41fdac02f0d",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -167,7 +167,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "88d3678b-fe21-0628-0c31-05c4d3998286",
+            "_Guid": "db26d04d-e46f-0790-2e6d-85390adf319d",
             "_ActionGuid": "90ed11c0-cc5b-4e71-8065-59622c2f9330",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -177,7 +177,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "65e7c961-3afc-0a42-00fc-c42a4974a64d",
+            "_Guid": "36127ea7-20b2-0bfa-22a0-44d790321556",
             "_ActionGuid": "b0822177-addb-4e56-8995-8a5b101b6330",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -187,7 +187,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "989f45cb-e397-0183-3b9c-1684cf659b1a",
+            "_Guid": "cb6af20d-f9d9-003b-19c0-967916232801",
             "_ActionGuid": "34b8e94a-c568-4f2d-84cc-abeab0400acf",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -197,7 +197,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "c2ad8644-2c67-07fb-1397-7961994dc554",
+            "_Guid": "91583182-3629-0643-31cb-f99c400b764f",
             "_ActionGuid": "bd93641d-ab91-44ab-9093-c68fa19103f1",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],

@@ -5,7 +5,7 @@
         {
           "app.WorldOtomonAction_Jump.cNone": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
+            "_RideOrderType": "[-1145462656] NONE",
             "_RideResponseType": "[1955913600] NONE",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": false,
@@ -15,8 +15,8 @@
         {
           "app.WorldOtomonAction_Jump.cStepJumpUp": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
-            "_RideResponseType": "[3503749632] AUTO_JUMP",
+            "_RideOrderType": "[-1145462656] NONE",
+            "_RideResponseType": "[-791217664] AUTO_JUMP",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[0] NONE",
@@ -59,24 +59,24 @@
             "_AdjustSpeedRangeZ": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
             "_AdjustSpeedRangeX": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
@@ -137,8 +137,8 @@
         {
           "app.WorldOtomonAction_Jump.cStepJumpOff": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
-            "_RideResponseType": "[3503749632] AUTO_JUMP",
+            "_RideOrderType": "[-1145462656] NONE",
+            "_RideResponseType": "[-791217664] AUTO_JUMP",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[0] NONE",
@@ -181,24 +181,24 @@
             "_AdjustSpeedRangeZ": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000a0c000002041",
-                  "type": "Range"
+                  "s": -5.0,
+                  "r": 10.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
             "_AdjustSpeedRangeX": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000a0c000002041",
-                  "type": "Range"
+                  "s": -5.0,
+                  "r": 10.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
@@ -254,7 +254,7 @@
           "app.WorldOtomonAction_Jump.cMoveJump": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[385599104] SELF_JUMP_IDLE",
-            "_RideResponseType": "[3935443104] SELF_JUMP",
+            "_RideResponseType": "[-359524192] SELF_JUMP",
             "_CameraParamDataGuid": "7a7b5c47-e7aa-49d6-8b5b-71889fbb6570",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[0] NONE",
@@ -297,24 +297,24 @@
             "_AdjustSpeedRangeZ": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "000020c200002042",
-                  "type": "Range"
+                  "s": -40.0,
+                  "r": 40.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
             "_AdjustSpeedRangeX": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000a0c000002041",
-                  "type": "Range"
+                  "s": -5.0,
+                  "r": 10.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
@@ -371,7 +371,7 @@
           "app.WorldOtomonAction_Jump.cTargetMoveJump": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[385599104] SELF_JUMP_IDLE",
-            "_RideResponseType": "[3935443104] SELF_JUMP",
+            "_RideResponseType": "[-359524192] SELF_JUMP",
             "_CameraParamDataGuid": "7a7b5c47-e7aa-49d6-8b5b-71889fbb6570",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[0] NONE",
@@ -414,24 +414,24 @@
             "_AdjustSpeedRangeZ": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
             "_AdjustSpeedRangeX": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
@@ -509,7 +509,7 @@
           "app.WorldOtomonAction_Jump.cStandJump": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[385599104] SELF_JUMP_IDLE",
-            "_RideResponseType": "[3935443104] SELF_JUMP",
+            "_RideResponseType": "[-359524192] SELF_JUMP",
             "_CameraParamDataGuid": "7a7b5c47-e7aa-49d6-8b5b-71889fbb6570",
             "_IsEnableCameraAutoCentering": false,
             "_ActionAttr": "[0] NONE",
@@ -552,24 +552,24 @@
             "_AdjustSpeedRangeZ": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000a0c000000c42",
-                  "type": "Range"
+                  "s": -5.0,
+                  "r": 35.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
             "_AdjustSpeedRangeX": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000a0c100002042",
-                  "type": "Range"
+                  "s": -20.0,
+                  "r": 40.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
@@ -625,8 +625,8 @@
         {
           "app.WorldOtomonAction_Jump.cStepUpFall": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
-            "_RideResponseType": "[4128499248] FALL",
+            "_RideOrderType": "[-1145462656] NONE",
+            "_RideResponseType": "[-166468048] FALL",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[0] NONE"
@@ -635,8 +635,8 @@
         {
           "app.WorldOtomonAction_Jump.cStepOffFall": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
-            "_RideResponseType": "[4128499248] FALL",
+            "_RideOrderType": "[-1145462656] NONE",
+            "_RideResponseType": "[-166468048] FALL",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[0] NONE"
@@ -646,7 +646,7 @@
           "app.WorldOtomonAction_Jump.cMoveFall": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[385599104] SELF_JUMP_IDLE",
-            "_RideResponseType": "[4128499248] FALL",
+            "_RideResponseType": "[-166468048] FALL",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": true,
             "_ActionAttr": "[0] NONE"
@@ -656,7 +656,7 @@
           "app.WorldOtomonAction_Jump.cStandFall": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[385599104] SELF_JUMP_IDLE",
-            "_RideResponseType": "[4128499248] FALL",
+            "_RideResponseType": "[-166468048] FALL",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": false,
             "_ActionAttr": "[0] NONE"
@@ -666,7 +666,7 @@
           "app.WorldOtomonAction_Jump.cTargetMoveFall": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[385599104] SELF_JUMP_IDLE",
-            "_RideResponseType": "[3935443104] SELF_JUMP",
+            "_RideResponseType": "[-359524192] SELF_JUMP",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": false,
             "_ActionAttr": "[0] NONE"
@@ -675,8 +675,8 @@
         {
           "app.WorldOtomonAction_Jump.cStepUpTargetJump": {
             "_ActionSafeLimitTime": -1.0,
-            "_RideOrderType": "[3149504640] NONE",
-            "_RideResponseType": "[3503749632] AUTO_JUMP",
+            "_RideOrderType": "[-1145462656] NONE",
+            "_RideResponseType": "[-791217664] AUTO_JUMP",
             "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
             "_IsEnableCameraAutoCentering": false,
             "_ActionAttr": "[0] NONE",
@@ -719,24 +719,24 @@
             "_AdjustSpeedRangeZ": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
             "_AdjustSpeedRangeX": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
@@ -798,7 +798,7 @@
           "app.WorldOtomonAction_Jump.cTargetMoveJump_GimmickHit": {
             "_ActionSafeLimitTime": -1.0,
             "_RideOrderType": "[385599104] SELF_JUMP_IDLE",
-            "_RideResponseType": "[3935443104] SELF_JUMP",
+            "_RideResponseType": "[-359524192] SELF_JUMP",
             "_CameraParamDataGuid": "7a7b5c47-e7aa-49d6-8b5b-71889fbb6570",
             "_IsEnableCameraAutoCentering": false,
             "_ActionAttr": "[0] NONE",
@@ -841,24 +841,24 @@
             "_AdjustSpeedRangeZ": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
             "_AdjustSpeedRangeX": {
               "app.ot_action_sealed_base.cWorldOtomonActionBase.ActionParamPair`1<via.Range>": {
                 "_RideValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 },
                 "_AloneValue": {
-                  "raw": "0000000000000000",
-                  "type": "Range"
+                  "s": 0.0,
+                  "r": 0.0
                 }
               }
             },
@@ -937,7 +937,7 @@
       "_ActionInfoList": [
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "48dd7a41-5b29-0173-1442-7e5993aa62a4",
+            "_Guid": "93652cc5-305a-0591-2778-91f89edfa505",
             "_ActionGuid": "7aa034c2-d974-4000-8d0b-39841b201a2d",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -947,7 +947,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "1e7ec205-0f4b-0ffe-1b80-fc16c596e76e",
+            "_Guid": "c5c69481-6438-0b1c-28ba-13b7c8e320cf",
             "_ActionGuid": "5d1da321-e9ec-4385-b985-b2dda31563c9",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -957,7 +957,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "f96f745a-1369-032e-0210-0515a35f456b",
+            "_Guid": "22d722de-781a-07cc-312a-eab4ae2a82ca",
             "_ActionGuid": "4b89869f-433d-4c83-8f15-a2b06a63535c",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -967,7 +967,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "dca12886-432b-0c49-375f-133c94406e0d",
+            "_Guid": "07197e02-2858-08ab-0465-fc9d9935a9ac",
             "_ActionGuid": "42f6f2a8-b2d5-48e1-b3c3-10de22349c92",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -977,7 +977,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "e52a6020-a529-0b25-1a54-2da8fb1a2736",
+            "_Guid": "3e9236a4-ce5a-0fc7-296e-c209f66fe097",
             "_ActionGuid": "ad1997f1-d192-4a3d-9d26-2287aede6ddf",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -987,7 +987,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "7c6ac572-510e-02a4-247e-c6c0a055db8f",
+            "_Guid": "a7d293f6-3a7d-0646-1744-2961ad201c2e",
             "_ActionGuid": "e2a5bc6f-2e77-49c1-9f41-b9a03a1995be",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -997,7 +997,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "cd600881-8ce7-03ff-14d2-9a8c12815861",
+            "_Guid": "16d85e05-e794-071d-27e8-752d1ff49fc0",
             "_ActionGuid": "bcb27d27-55a1-4143-8244-5f865872606e",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -1007,7 +1007,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "0f253fb5-4a63-0617-255c-fc16f2c5a310",
+            "_Guid": "d49d6931-2110-02f5-1666-13b7ffb064b1",
             "_ActionGuid": "e120c844-7f41-425a-a60e-ca6ac3248cda",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -1017,7 +1017,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "f6822da5-2044-0ddf-3dab-5bbd5bb6e43f",
+            "_Guid": "2d3a7b21-4b37-093d-0e91-b41c56c3239e",
             "_ActionGuid": "41a02c37-0519-4aa3-9c2c-93daa9257b29",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -1027,7 +1027,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "cefa936f-2e6e-0a17-2f45-4ea3c7a24ffb",
+            "_Guid": "1542c5eb-451d-0ef5-1c7f-a102cad7885a",
             "_ActionGuid": "d1af6e9e-184b-45b5-953a-8551ee36f659",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -1037,7 +1037,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "073e74fd-67d5-04f5-1f86-f546a970e114",
+            "_Guid": "dc862279-0ca6-0017-2cbc-1ae7a40526b5",
             "_ActionGuid": "d63b4ed5-0fe1-4892-8650-4188ad529075",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -1047,7 +1047,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "e2422075-49ce-0373-21f3-ae57f2c29660",
+            "_Guid": "39fa76f1-22bd-0791-12c9-41f6ffb751c1",
             "_ActionGuid": "57c27470-0796-4281-8514-95a7a3c8630d",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
@@ -1057,7 +1057,7 @@
         },
         {
           "ace.user_data.ActionParam.cInfo": {
-            "_Guid": "c9cf36b6-feca-08a2-298c-c9c38d7b054b",
+            "_Guid": "12776032-95b9-0c40-1ab6-2662800ec2ea",
             "_ActionGuid": "7bfbf033-55af-49aa-825d-94ba4d515402",
             "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
             "_OverrideParamNameArray": [],
