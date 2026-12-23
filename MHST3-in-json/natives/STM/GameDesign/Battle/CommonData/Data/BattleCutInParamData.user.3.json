@@ -114,11 +114,8 @@
               "app.user_data.BattleCutInParamData.cPanelParam": {
                 "_PanelPrefab": {
                   "via.Prefab": {
-                    "v0": {
-                      "raw": "01",
-                      "type": "Data"
-                    },
-                    "v1": "GameDesign/Battle/_Prefab/BattleCutInBackground.pfb"
+                    "Standby": true,
+                    "Path": "GameDesign/Battle/_Prefab/BattleCutInBackground.pfb"
                   }
                 },
                 "_Distance": 40.0,
@@ -370,11 +367,8 @@
       },
       "_ToonSpotLightPrefab": {
         "via.Prefab": {
-          "v0": {
-            "raw": "01",
-            "type": "Data"
-          },
-          "v1": "Art/Light/Battle/Battle_ToonSpotLight.pfb"
+          "Standby": true,
+          "Path": "Art/Light/Battle/Battle_ToonSpotLight.pfb"
         }
       },
       "_FakeLightLocalPosition": [
@@ -391,20 +385,14 @@
       ],
       "_PlayerBondingStone_FakeLightPrefab": {
         "via.Prefab": {
-          "v0": {
-            "raw": "01",
-            "type": "Data"
-          },
-          "v1": "Art/Light/Battle/BattleFakePointLight_BondingStone_Player.pfb"
+          "Standby": true,
+          "Path": "Art/Light/Battle/BattleFakePointLight_BondingStone_Player.pfb"
         }
       },
       "_UNpc002BondingStone_FakeLightPrefab": {
         "via.Prefab": {
-          "v0": {
-            "raw": "00",
-            "type": "Data"
-          },
-          "v1": "Art/Light/Battle/BattleFakePointLight_BondingStone_UNpc002.pfb"
+          "Standby": false,
+          "Path": "Art/Light/Battle/BattleFakePointLight_BondingStone_UNpc002.pfb"
         }
       }
     }
