@@ -1,0 +1,1119 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 3,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3,
+        6
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "GUI/ui050000/ui050500/ui050502.gui"
+  ],
+  "userdata": [],
+  "objectTable": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "GUI050502",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.gui.GUI",
+      "classHash": "0x25f55eb4",
+      "crc": "0x6dc8dfbe",
+      "fields": {
+        "v0": 1,
+        "v1": "GUI/ui050000/ui050500/ui050502.gui",
+        "v2": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v3": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "SoftParticleDist": 0.0,
+        "v6": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v7": "",
+        "v8": 1,
+        "v9": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "app.GUIFlowDressUp.cContext",
+      "classHash": "0xb219a9ec",
+      "crc": "0x2c9d3a38",
+      "fields": {
+        "State": 0,
+        "IsCancel": false,
+        "IsDecide": false,
+        "Type": 0,
+        "DressUpPartnerList": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "via.gui.Text",
+      "classHash": "0xf394b8f1",
+      "crc": "0x902a3167",
+      "fields": {
+        "v0": "",
+        "v1": "",
+        "v2": 1,
+        "v3": 1,
+        "v4": [
+          0,
+          0
+        ],
+        "v5": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v6": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v7": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v8": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "v9": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -1.0,
+          "w": -1.0
+        },
+        "v10": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v11": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v12": "",
+        "v13": "00000000-0000-0000-0000-000000000000",
+        "v14": "",
+        "v15": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v16": {
+          "x": 64.0,
+          "y": 64.0
+        },
+        "v17": 0,
+        "v18": {
+          "x": 64.0,
+          "y": 64.0
+        },
+        "v19": 0,
+        "v20": 0,
+        "v21": 0,
+        "v22": [
+          0,
+          0
+        ],
+        "v23": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v24": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v25": 0,
+        "v26": 0,
+        "v27": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v28": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v29": 0,
+        "v30": 0,
+        "v31": 0,
+        "v32": 0,
+        "v33": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v34": 0,
+        "v35": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v36": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v37": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v38": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v39": 0,
+        "v40": 0,
+        "v41": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v42": 1,
+        "v43": 0,
+        "v44": 0,
+        "v45": 1,
+        "v46": 0,
+        "v47": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v48": 0,
+        "v49": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v50": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v51": "00000000-0000-0000-0000-000000000000",
+        "v52": "00000000-0000-0000-0000-000000000000",
+        "v53": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v54": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v55": "00000000-0000-0000-0000-000000000000",
+        "v56": "00000000-0000-0000-0000-000000000000",
+        "v57": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v58": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v59": "00000000-0000-0000-0000-000000000000",
+        "v60": "00000000-0000-0000-0000-000000000000",
+        "v61": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v62": 1,
+        "v63": 0,
+        "v64": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v65": 1,
+        "v66": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v67": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v68": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v69": 0,
+        "v70": 0,
+        "v71": 1,
+        "v72": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v73": 0,
+        "v74": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v75": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v76": "00000000-0000-0000-0000-000000000000",
+        "v77": "00000000-0000-0000-0000-000000000000",
+        "v78": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v79": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v80": "00000000-0000-0000-0000-000000000000",
+        "v81": "00000000-0000-0000-0000-000000000000",
+        "v82": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v83": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v84": "00000000-0000-0000-0000-000000000000",
+        "v85": "00000000-0000-0000-0000-000000000000",
+        "v86": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v87": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v88": 0,
+        "v89": 0,
+        "v90": 0,
+        "v91": {
+          "x": 5.0,
+          "y": 5.0
+        },
+        "v92": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v93": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "v94": "00000000-0000-0000-0000-000000000000",
+        "v95": "00000000-0000-0000-0000-000000000000",
+        "v96": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v97": 0,
+        "v98": {
+          "x": 5.0,
+          "y": 5.0
+        },
+        "v99": [
+          0,
+          0,
+          0,
+          64
+        ],
+        "v100": [
+          0,
+          0,
+          240,
+          65
+        ],
+        "v101": [
+          0,
+          0,
+          32,
+          65
+        ],
+        "v102": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v103": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "v104": "00000000-0000-0000-0000-000000000000",
+        "v105": "00000000-0000-0000-0000-000000000000",
+        "v106": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v107": 0,
+        "v108": 0,
+        "v109": 1,
+        "v110": [
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "v111": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "v112": "00000000-0000-0000-0000-000000000000",
+        "v113": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v114": [
+          0,
+          0,
+          0,
+          63
+        ],
+        "v115": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v116": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "v117": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v118": "00000000-0000-0000-0000-000000000000",
+        "v119": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v120": [
+          30,
+          0,
+          0,
+          0
+        ],
+        "v121": [
+          50,
+          0,
+          0,
+          0
+        ],
+        "v122": [
+          10,
+          0,
+          0,
+          0
+        ],
+        "v123": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v124": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "v125": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v126": "00000000-0000-0000-0000-000000000000",
+        "v127": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v128": [
+          30,
+          0,
+          0,
+          0
+        ],
+        "v129": [
+          50,
+          0,
+          0,
+          0
+        ],
+        "v130": [
+          10,
+          0,
+          0,
+          0
+        ],
+        "v131": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v132": 0,
+        "v133": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v134": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v135": "",
+        "v136": 0,
+        "v137": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "app.GUI050502",
+      "classHash": "0xf602580d",
+      "crc": "0x1c3c1297",
+      "fields": {
+        "v0": 1,
+        "v1": false,
+        "FlowContext": {
+          "refInstanceId": 4
+        },
+        "DLCPopUpText": {
+          "refInstanceId": 5
+        }
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 3,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v8",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v2",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v3",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v6",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 5,
+        "field": "v7",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 5,
+        "field": "v8",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 5,
+        "field": "v9",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 5,
+        "field": "v13",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v16",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 5,
+        "field": "v17",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v18",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 5,
+        "field": "v19",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v20",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v21",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v25",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v26",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v29",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v30",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v31",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v32",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v34",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v39",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v40",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v42",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v43",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v44",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v45",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v46",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v48",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v51",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v52",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v55",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v56",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v59",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v60",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v62",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v63",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v65",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v69",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v70",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v71",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v73",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v76",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v77",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v80",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v81",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v84",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v85",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v88",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v89",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v90",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v91",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 5,
+        "field": "v94",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v95",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v97",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v98",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 5,
+        "field": "v104",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v105",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v107",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v108",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v109",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v112",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v117",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 5,
+        "field": "v118",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v125",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 5,
+        "field": "v126",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 5,
+        "field": "v132",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v136",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 6,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

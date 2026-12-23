@@ -1,0 +1,134 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 2,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        5
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [],
+  "userdata": [
+    "Sound/Resouce/snd_Container/cnt_character/cnt_player/cnt_plf01/snd_cnt_plf01_vo_world.user",
+    "Sound/Resouce/snd_Container/cnt_demo/cnt_tlk_demo/snd_cnt_plf01_vo_tlk_demo_1st_chunk.user"
+  ],
+  "objectTable": [
+    1,
+    2,
+    5
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "player_voice_female_field_00_1st_chunk",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_character/cnt_player/cnt_plf01/snd_cnt_plf01_vo_world.user"
+    },
+    {
+      "id": 4,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_demo/cnt_tlk_demo/snd_cnt_plf01_vo_tlk_demo_1st_chunk.user"
+    },
+    {
+      "id": 5,
+      "class": "soundlib.SoundContainer",
+      "classHash": "0x1f6d61a9",
+      "crc": "0xfb57576c",
+      "fields": {
+        "v0": 1,
+        "_GlobalContainerType": 4,
+        "_UserDataList": [
+          {
+            "refInstanceId": 3
+          },
+          {
+            "refInstanceId": 4
+          }
+        ]
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 5,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

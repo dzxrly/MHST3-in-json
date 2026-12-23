@@ -1,0 +1,318 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 9,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        14,
+        15
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "GameDesign/Shell/Data/WOt/000/WOtShell000_Attack.rcol",
+    "GameDesign/Shell/Data/WOt/000/WOtShell000_Marker.rcol"
+  ],
+  "userdata": [
+    "Sound/Resouce/snd_Container/cnt_hit/snd_cnt_hit_ride_act_bless.user",
+    "Sound/Resouce/snd_Container/cnt_cmn_ingame/cnt_otomon/snd_cnt_otomon_ride_act_shell.user"
+  ],
+  "objectTable": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    14,
+    15
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "WOtShell000",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Shell/Data/WOt/000/WOtShell000_Attack.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Shell/Data/WOt/000/WOtShell000_Marker.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "via.physics.RequestSetCollider",
+      "classHash": "0x669fc998",
+      "crc": "0x1be418e8",
+      "fields": {
+        "Enabled": true,
+        "v1": 1,
+        "v2": [
+          ""
+        ],
+        "Verbose": false,
+        "RequestSetGroups": [
+          {
+            "refInstanceId": 3
+          },
+          {
+            "refInstanceId": 4
+          }
+        ],
+        "BankResource": "",
+        "NumExecuteWorkers": 4,
+        "SkipIdsMask": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "ace.ColliderPool",
+      "classHash": "0xe617084e",
+      "crc": "0x59ca7e2e",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "app.ColliderController",
+      "classHash": "0x2ed0d1f6",
+      "crc": "0xc61c2f5a",
+      "fields": {
+        "v0": 1,
+        "_RequestSetCollider": {
+          "refInstanceId": 0
+        },
+        "_HitController": {
+          "refInstanceId": 0
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "app.HitController",
+      "classHash": "0xeb5b7848",
+      "crc": "0x332da71f",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "app.ShellHitController",
+      "classHash": "0x41ec7e3a",
+      "crc": "0x9e0d0fad",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "app.ContainerID.ID_Serializable",
+      "classHash": "0x376f4039",
+      "crc": "0x176da8c4",
+      "fields": {
+        "_Value": -1977963290
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "app.WorldOtomonShell",
+      "classHash": "0x9578d9f1",
+      "crc": "0xa14b51df",
+      "fields": {
+        "v0": 1,
+        "_EffectContainerFixedID": {
+          "refInstanceId": 10
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 12,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_hit/snd_cnt_hit_ride_act_bless.user"
+    },
+    {
+      "id": 13,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_cmn_ingame/cnt_otomon/snd_cnt_otomon_ride_act_shell.user"
+    },
+    {
+      "id": 14,
+      "class": "soundlib.SoundContainer",
+      "classHash": "0x1f6d61a9",
+      "crc": "0xfb57576c",
+      "fields": {
+        "v0": 1,
+        "_GlobalContainerType": 4,
+        "_UserDataList": [
+          {
+            "refInstanceId": 12
+          },
+          {
+            "refInstanceId": 13
+          }
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 15,
+      "class": "app.MarkerDetectionReceiver",
+      "classHash": "0xca0187bb",
+      "crc": "0x7af90cb7",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 5,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 6,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 8,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 9,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 11,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 14,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 15,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}
