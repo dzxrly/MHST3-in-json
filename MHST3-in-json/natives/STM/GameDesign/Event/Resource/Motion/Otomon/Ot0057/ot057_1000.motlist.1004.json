@@ -1,0 +1,140 @@
+{
+  "_format": "re_engine_motlist_action_tracks_v1",
+  "sourcePath": "STM/GameDesign/Event/Resource/Motion/Otomon/Ot0057/ot057_1000.motlist.1004",
+  "motlistName": "ot057_1000",
+  "motlistVersion": 1004,
+  "motlistVersionName": "MHStories3",
+  "trackFilters": [
+    "property:_RequestSetID"
+  ],
+  "statistics": {
+    "totalMotions": 11,
+    "matchedMotions": 1,
+    "inspectedClips": 13,
+    "matchedClips": 1,
+    "matchedTracks": 1,
+    "requestSetMappings": 2
+  },
+  "requestSetMappings": [
+    {
+      "motionId": 13,
+      "motionName": "ot057_10150",
+      "motionType": "MotFile",
+      "clipSource": "motion",
+      "clipIndex": 0,
+      "clipCategory": 0,
+      "mainTrackName": "app.motion_track.OtomonBasic",
+      "trackIndex": 2,
+      "trackName": "app.motion_track.AttackCollision_WorldOtomon",
+      "propertyIndex": 0,
+      "propertyPath": "_RequestSetID",
+      "requestSetId": 0,
+      "startFrame": 0.0,
+      "trackDataIndex": 1,
+      "trackDataId": -1,
+      "filter0": 0,
+      "filter1": 0,
+      "filter2": 0,
+      "invalidFilter0": 0,
+      "invalidFilter1": 0,
+      "invalidFilter2": 0
+    },
+    {
+      "motionId": 13,
+      "motionName": "ot057_10150",
+      "motionType": "MotFile",
+      "clipSource": "motion",
+      "clipIndex": 0,
+      "clipCategory": 0,
+      "mainTrackName": "app.motion_track.OtomonBasic",
+      "trackIndex": 2,
+      "trackName": "app.motion_track.AttackCollision_WorldOtomon",
+      "propertyIndex": 0,
+      "propertyPath": "_RequestSetID",
+      "requestSetId": 0,
+      "startFrame": 80.0,
+      "trackDataIndex": 1,
+      "trackDataId": -1,
+      "filter0": 0,
+      "filter1": 0,
+      "filter2": 0,
+      "invalidFilter0": 0,
+      "invalidFilter1": 0,
+      "invalidFilter2": 0
+    }
+  ],
+  "motions": [
+    {
+      "motionId": 13,
+      "motionName": "ot057_10150",
+      "motionType": "MotFile",
+      "clips": [
+        {
+          "source": "motion",
+          "index": 0,
+          "category": 0,
+          "mainTrackName": "app.motion_track.OtomonBasic",
+          "frameCount": 80.0,
+          "tracks": [
+            {
+              "index": 2,
+              "name": "app.motion_track.AttackCollision_WorldOtomon",
+              "startFrame": 0.0,
+              "endFrame": 0.0,
+              "properties": [
+                {
+                  "name": "_RequestSetID",
+                  "path": "_RequestSetID",
+                  "dataType": "U32",
+                  "arrayIndex": -1,
+                  "startFrame": 0.0,
+                  "endFrame": 80.0,
+                  "keys": [
+                    {
+                      "frame": 0.0,
+                      "keyType": "NoHermiteKey",
+                      "value": 0,
+                      "extra": false,
+                      "interpolation": "DiscreteToEnd"
+                    },
+                    {
+                      "frame": 80.0,
+                      "keyType": "NoHermiteKey",
+                      "value": 0,
+                      "extra": false,
+                      "interpolation": "Discrete"
+                    }
+                  ]
+                },
+                {
+                  "name": "_On",
+                  "path": "_On",
+                  "dataType": "Bool",
+                  "arrayIndex": -1,
+                  "startFrame": 9.0,
+                  "endFrame": 64.0,
+                  "keys": [
+                    {
+                      "frame": 9.0,
+                      "keyType": "BoolKey",
+                      "value": false,
+                      "extra": false
+                    }
+                  ]
+                }
+              ],
+              "trackDataIndex": 1,
+              "trackDataId": -1,
+              "filter0": 0,
+              "filter1": 0,
+              "filter2": 0,
+              "invalidFilter0": 0,
+              "invalidFilter1": 0,
+              "invalidFilter2": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
