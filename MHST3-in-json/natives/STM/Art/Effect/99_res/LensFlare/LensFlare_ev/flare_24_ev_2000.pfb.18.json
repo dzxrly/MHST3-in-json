@@ -1,0 +1,211 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 2,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3
+      ],
+      "childObjectTableIndices": [
+        3
+      ]
+    },
+    {
+      "objectTableIndex": 3,
+      "parentObjectTableIndex": 0,
+      "componentCount": 1,
+      "instanceId": 4,
+      "componentInstanceIds": [
+        5
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "Art/Effect/99_res/LensFlare/LensFlare_ev/flare_24_ev_2000.lfa"
+  ],
+  "userdata": [],
+  "objectTable": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "flare_24_ev_2000",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.effect.lensflare.LensflarePlayer",
+      "classHash": "0x91af06d0",
+      "crc": "0xf767d21b",
+      "fields": {
+        "v0": "Art/Effect/99_res/LensFlare/LensFlare_ev/flare_24_ev_2000.lfa",
+        "OverrideGlobalParam": true,
+        "Color": "FFFFFFFF",
+        "Intensity": 400.0,
+        "EnableOcclusion": true,
+        "OccludeSampleNum": 6,
+        "OccludeSampleRadius": 30.0,
+        "EnableOverAreaFade": true,
+        "OverAreaFadeStartRadius": 1.0,
+        "OverAreaFadeEndRadius": 1.5,
+        "v10": 0,
+        "EnableFadeByDistance": false,
+        "RotationOrder": 4,
+        "AxisType": 2,
+        "v14": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "FadeConeAngle": 45.0,
+        "FadeSpreadAngle": 20.0,
+        "FadeNearStart": 3.0,
+        "FadeNearEnd": 6.0,
+        "FadeFarStart": 20.0,
+        "FadeFarEnd": 30.0,
+        "FadeByAlphaRate": 0.0,
+        "AppearFrame": 20,
+        "DisappearFrame": 20,
+        "AdaptationEnableFrame": 600,
+        "AdaptationIntensity": 2.0,
+        "AdaptationFrame": 600
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "ScreenCaptureCtrl",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 3,
+        "field": "v10",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 3,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3,
+        11
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "GUI/ui050000/ui050700/ui050700.gui"
+  ],
+  "userdata": [],
+  "objectTable": [
+    1,
+    2,
+    3,
+    11
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "GUI050700",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.gui.GUI",
+      "classHash": "0x25f55eb4",
+      "crc": "0x6dc8dfbe",
+      "fields": {
+        "v0": 1,
+        "v1": "GUI/ui050000/ui050700/ui050700.gui",
+        "v2": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v3": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "SoftParticleDist": 0.0,
+        "v6": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v7": "",
+        "v8": 1,
+        "v9": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "app.GUI050700.cSaveDispItem",
+      "classHash": "0xec7b4465",
+      "crc": "0x0ea3a92e",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "app.GUI050700.cSaveDispItem",
+      "classHash": "0xec7b4465",
+      "crc": "0x0ea3a92e",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "app.GUI050700.cSaveDispItem",
+      "classHash": "0xec7b4465",
+      "crc": "0x0ea3a92e",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "app.GUI050700.cSaveDispItem",
+      "classHash": "0xec7b4465",
+      "crc": "0x0ea3a92e",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "ace.cSceneFolderController",
+      "classHash": "0x8a8ab0a7",
+      "crc": "0x54f6af90",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "app.cCameraParamArg_ConstView",
+      "classHash": "0x1d9a1060",
+      "crc": "0x20a0e4c2",
+      "fields": {
+        "FOV": 50.0,
+        "RollDegree": 0.0,
+        "IsAttach": false,
+        "EyePos": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LookAtPos": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "ControlOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "EyeOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationDegree": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "FollowRot": true,
+        "AttachTarget": {
+          "refInstanceId": 0
+        },
+        "STRUCT_AttachJoint__JointHash": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "app.GUIFlowSave.cContext",
+      "classHash": "0x27c9b66a",
+      "crc": "0x5cc82565",
+      "fields": {
+        "UI": {
+          "refInstanceId": 0
+        },
+        "IsCancel": false,
+        "IsDecide": false,
+        "LoadSlot": 0,
+        "State": 0,
+        "IsActiveScene": false,
+        "IsCheckDLC": false,
+        "SaveDataInfoList": [
+          {
+            "refInstanceId": 4
+          },
+          {
+            "refInstanceId": 5
+          },
+          {
+            "refInstanceId": 6
+          },
+          {
+            "refInstanceId": 7
+          }
+        ],
+        "SaveLoadScene": {
+          "refInstanceId": 8
+        },
+        "CameraSaveArg": {
+          "refInstanceId": 9
+        },
+        "IsEnableCameraInterpolation": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "app.GUI050700",
+      "classHash": "0xf3f19d3e",
+      "crc": "0xf3f1e653",
+      "fields": {
+        "v0": 1,
+        "v1": false,
+        "SaveContext": {
+          "refInstanceId": 10
+        }
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 3,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v8",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 11,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

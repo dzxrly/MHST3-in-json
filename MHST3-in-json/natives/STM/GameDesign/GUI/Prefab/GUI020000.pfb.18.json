@@ -1,0 +1,270 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 6,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "GUI/ui020000/ui020000/ui020000.gui",
+    "@GameDesign/GUI/Movie/Re_logo_animation.mov",
+    "@GUI/ui_texture/tex_render/RE_Logo.rtex"
+  ],
+  "userdata": [
+    "Sound/Resouce/snd_Container/cnt_system/snd_cnt_system_RE_Engine_Logo.user"
+  ],
+  "objectTable": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "GUI020000",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.gui.GUI",
+      "classHash": "0x25f55eb4",
+      "crc": "0x6dc8dfbe",
+      "fields": {
+        "v0": 1,
+        "v1": "GUI/ui020000/ui020000/ui020000.gui",
+        "v2": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v3": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "SoftParticleDist": 0.0,
+        "v6": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v7": "",
+        "v8": 1,
+        "v9": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "app.GUI020000",
+      "classHash": "0xdd66ef24",
+      "crc": "0xe5da3344",
+      "fields": {
+        "v0": 1,
+        "v1": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "via.movie.MovieContext",
+      "classHash": "0x3ea845ac",
+      "crc": "0xfcb0869e",
+      "fields": {
+        "PlaybackAudio": true,
+        "PlaybackVideo": true,
+        "Loop": false,
+        "OnMemory": false,
+        "Performance": 1,
+        "Strategy": 0,
+        "DecodeLayer": 0,
+        "BlendMode": 0,
+        "ExternalStorageFileName": "",
+        "VideoDecoderMode": 2,
+        "TimeScalingMode": 0,
+        "Diagnostic": false,
+        "AudioBusId": 4294967295,
+        "AudioKeepValueOnSkipped": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "via.movie.Movie",
+      "classHash": "0xcbbd1062",
+      "crc": "0x2ce03e4b",
+      "fields": {
+        "v0": [
+          5,
+          0,
+          0,
+          0
+        ],
+        "v1": "@GameDesign/GUI/Movie/Re_logo_animation.mov",
+        "v2": "@GUI/ui_texture/tex_render/RE_Logo.rtex",
+        "v3": "",
+        "v4": [
+          0,
+          0,
+          128,
+          63
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "app.GUIMoviePlayer",
+      "classHash": "0x4dbb4567",
+      "crc": "0xe2ad2a4b",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_system/snd_cnt_system_RE_Engine_Logo.user"
+    },
+    {
+      "id": 9,
+      "class": "soundlib.SoundContainer",
+      "classHash": "0x1f6d61a9",
+      "crc": "0xfb57576c",
+      "fields": {
+        "v0": 1,
+        "_GlobalContainerType": 4,
+        "_UserDataList": [
+          {
+            "refInstanceId": 8
+          }
+        ]
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 3,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v8",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 9,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "_format": "re_engine_motlist_action_tracks_v1",
+  "sourcePath": "STM/Art/Motion/02_Enemy_Otomon/em047/00/em047_00.motlist.1004",
+  "motlistName": "em047_00",
+  "motlistVersion": 1004,
+  "motlistVersionName": "MHStories3",
+  "trackFilters": [
+    "property:_RequestSetID"
+  ],
+  "statistics": {
+    "totalMotions": 95,
+    "matchedMotions": 1,
+    "inspectedClips": 269,
+    "matchedClips": 1,
+    "matchedTracks": 1,
+    "requestSetMappings": 2
+  },
+  "requestSetMappings": [
+    {
+      "motionId": 220,
+      "motionName": "ot047_10155",
+      "motionType": "MotFile",
+      "clipSource": "motion",
+      "clipIndex": 0,
+      "clipCategory": 0,
+      "mainTrackName": "app.motion_track.AttackCollision_WorldOtomon",
+      "trackIndex": 1,
+      "trackName": "app.motion_track.AttackCollision_WorldOtomon",
+      "propertyIndex": 0,
+      "propertyPath": "_RequestSetID",
+      "requestSetId": 1,
+      "startFrame": 0.0,
+      "trackDataIndex": 0,
+      "trackDataId": -1,
+      "filter0": 0,
+      "filter1": 0,
+      "filter2": 0,
+      "invalidFilter0": 0,
+      "invalidFilter1": 0,
+      "invalidFilter2": 0
+    },
+    {
+      "motionId": 220,
+      "motionName": "ot047_10155",
+      "motionType": "MotFile",
+      "clipSource": "motion",
+      "clipIndex": 0,
+      "clipCategory": 0,
+      "mainTrackName": "app.motion_track.AttackCollision_WorldOtomon",
+      "trackIndex": 1,
+      "trackName": "app.motion_track.AttackCollision_WorldOtomon",
+      "propertyIndex": 0,
+      "propertyPath": "_RequestSetID",
+      "requestSetId": 1,
+      "startFrame": 75.0,
+      "trackDataIndex": 0,
+      "trackDataId": -1,
+      "filter0": 0,
+      "filter1": 0,
+      "filter2": 0,
+      "invalidFilter0": 0,
+      "invalidFilter1": 0,
+      "invalidFilter2": 0
+    }
+  ],
+  "motions": [
+    {
+      "motionId": 220,
+      "motionName": "ot047_10155",
+      "motionType": "MotFile",
+      "clips": [
+        {
+          "source": "motion",
+          "index": 0,
+          "category": 0,
+          "mainTrackName": "app.motion_track.AttackCollision_WorldOtomon",
+          "frameCount": 75.0,
+          "tracks": [
+            {
+              "index": 1,
+              "name": "app.motion_track.AttackCollision_WorldOtomon",
+              "startFrame": 0.0,
+              "endFrame": 0.0,
+              "properties": [
+                {
+                  "name": "_RequestSetID",
+                  "path": "_RequestSetID",
+                  "dataType": "U32",
+                  "arrayIndex": -1,
+                  "startFrame": 0.0,
+                  "endFrame": 75.0,
+                  "keys": [
+                    {
+                      "frame": 0.0,
+                      "keyType": "NoHermiteKey",
+                      "value": 1,
+                      "extra": false,
+                      "interpolation": "DiscreteToEnd"
+                    },
+                    {
+                      "frame": 75.0,
+                      "keyType": "NoHermiteKey",
+                      "value": 1,
+                      "extra": false,
+                      "interpolation": "Discrete"
+                    }
+                  ]
+                },
+                {
+                  "name": "_On",
+                  "path": "_On",
+                  "dataType": "Bool",
+                  "arrayIndex": -1,
+                  "startFrame": 25.0,
+                  "endFrame": 29.0,
+                  "keys": [
+                    {
+                      "frame": 25.0,
+                      "keyType": "BoolKey",
+                      "value": false,
+                      "extra": false
+                    }
+                  ]
+                }
+              ],
+              "trackDataIndex": 0,
+              "trackDataId": -1,
+              "filter0": 0,
+              "filter1": 0,
+              "filter2": 0,
+              "invalidFilter0": 0,
+              "invalidFilter1": 0,
+              "invalidFilter2": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

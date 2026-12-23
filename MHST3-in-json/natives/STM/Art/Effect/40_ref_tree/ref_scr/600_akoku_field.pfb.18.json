@@ -1,0 +1,3259 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 1,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2
+      ],
+      "childObjectTableIndices": [
+        2
+      ]
+    },
+    {
+      "objectTableIndex": 2,
+      "parentObjectTableIndex": 0,
+      "componentCount": 2,
+      "instanceId": 3,
+      "componentInstanceIds": [
+        4,
+        79
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "Art/Effect/30_stage/scr_common/600_set_unique/600_00_akokuz_sakasayuki.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/600_01_smoke.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/600_02_dungeon_sakasayuki.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/600_03_waterway.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/600_04_waterfall00.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/600_05_waterfall01.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/600_06_waterfall02.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/600_07_electricity.efx",
+    "@Art/Effect/30_stage/scr_common/720_sakasayuki/600_08_sakasayuki.efx",
+    "Art/Effect/30_stage/scr_common/720_sakasayuki/612_00_sakasayuki.efx",
+    "Art/Effect/30_stage/scr_common/720_sakasayuki/612_01_sakasayuki.efx",
+    "Art/Effect/30_stage/scr_common/720_sakasayuki/612_08_sakasayuki.efx",
+    "Art/Effect/30_stage/scr_common/720_sakasayuki/612_10_akokuz_sakasayuki.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/613_07_chimney.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/610_00_cloud_01.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/610_00_cloud_02.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/610_00_cloud_03.efx",
+    "Art/Effect/30_stage/scr_common/600_set_unique/610_00_cloud_04.efx",
+    "Art/Effect/30_stage/scr_common/700_set_plus/710_00_fogwall_00.efx"
+  ],
+  "userdata": [],
+  "objectTable": [
+    1,
+    2,
+    3,
+    4,
+    79
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "600_akoku_field",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "600_akoku_field",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/600_00_akokuz_sakasayuki.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "5554052d-38ba-06e3-2390-40cc99e8d61a",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 5
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 1,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 6
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVCOLOR",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/600_01_smoke.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "090c1755-60e8-04b1-08e1-dc41f9aabdf0",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 8
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 2,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 9
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 10
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 12,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 13,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 14,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/600_02_dungeon_sakasayuki.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "12407ec4-8e16-0b63-0a09-06b8adc2b776",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 12
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 3,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 13
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 15,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 16,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVWATER",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 17,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 18,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/600_03_waterway.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "193b54c3-07a3-08cc-2856-98209dff7c2c",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 15
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 4,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 16
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 17
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 19,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 20,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVCOLOR",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 21,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVWATER",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 22,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 23,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/600_04_waterfall00.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "70e59009-521d-04ce-16b6-5d0abb4ffd46",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 19
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 5,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 20
+          },
+          {
+            "refInstanceId": 21
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 22
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 24,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 25,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVCOLOR",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 26,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVWATER",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 27,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 28,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/600_05_waterfall01.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "6ec3434d-a623-08db-35e6-15c7304422f4",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 24
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 6,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 25
+          },
+          {
+            "refInstanceId": 26
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 27
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 29,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 30,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVCOLOR",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 31,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVWATER",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 32,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 33,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/600_06_waterfall02.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "f13622f0-c539-09ee-1efe-b2aa05777527",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 29
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 7,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 30
+          },
+          {
+            "refInstanceId": 31
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 32
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 34,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 35,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 36,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/600_07_electricity.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "0278039c-0ca9-0465-248e-5b489588fe4f",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 34
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 8,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 35
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 37,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 38,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXFOV",
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          72,
+          66
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 39,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 40,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "@Art/Effect/30_stage/scr_common/720_sakasayuki/600_08_sakasayuki.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "df1d397a-5044-0226-130d-97ea18ee4de3",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 37
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 9,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 38
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 39
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 41,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 2,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "VFX_Group_Common",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 42,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "Common_00",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 43,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/720_sakasayuki/612_00_sakasayuki.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "dc8bf028-224f-0c18-26e9-de9cbfb854ac",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 41
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 10,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 42
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 44,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 2,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "VFX_Group_Common",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 45,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "Common_00",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 46,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/720_sakasayuki/612_01_sakasayuki.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "77c16da5-91f9-00df-20e7-72cc673756c4",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 44
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 11,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 45
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 47,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 48,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 49,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/720_sakasayuki/612_08_sakasayuki.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "41c14f1a-1800-01f9-3f8e-14ef1be91c69",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 47
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 12,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 48
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 50,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 51,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 52,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/720_sakasayuki/612_10_akokuz_sakasayuki.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "4e6e45ce-18d1-09cb-34d5-290d49e14b5d",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 50
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 13,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 51
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 53,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 54,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 55,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/613_07_chimney.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "3f118eeb-7501-0938-1487-6d49c69eaeda",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 53
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 14,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 54
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 56,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 57,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "Random",
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 58,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVCOLOR",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 59,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 60,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/610_00_cloud_01.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "328a3f8a-a9c5-089a-1db9-45798bf7a860",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 56
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 15,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 57
+          },
+          {
+            "refInstanceId": 58
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 59
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 61,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 62,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "Random",
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 63,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVCOLOR",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 64,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 65,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/610_00_cloud_02.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "16e984c6-4b8b-04b3-3208-c2b9c987e88b",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 61
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 16,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 62
+          },
+          {
+            "refInstanceId": 63
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 64
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 66,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 67,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "Random",
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 68,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVCOLOR",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 69,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 70,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/610_00_cloud_03.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "984123ca-1cb5-0f82-2fbc-c22697b6db9e",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 66
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 17,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 67
+          },
+          {
+            "refInstanceId": 68
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 69
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 71,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 72,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "Random",
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 73,
+      "class": "via.effect.script.EffectCustomExternParameter",
+      "classHash": "0x2f0768d8",
+      "crc": "0xd681537e",
+      "fields": {
+        "v0": "VFXENVCOLOR",
+        "v1": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v4": "",
+        "v5": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "ResourceIndex": 0,
+        "AllResource": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 74,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 75,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/600_set_unique/610_00_cloud_04.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "d458b844-1b12-0d04-3065-97da4e56323a",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 71
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 18,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [
+          {
+            "refInstanceId": 72
+          },
+          {
+            "refInstanceId": 73
+          }
+        ],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 74
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 76,
+      "class": "via.effect.script.EPVDataElement.GroupInfo",
+      "classHash": "0x4df6c8aa",
+      "crc": "0xb27093d4",
+      "fields": {
+        "GroupTypeLv0": 0,
+        "GroupTypeLv1": 0,
+        "UserVariableNameLv0": "",
+        "UserVariableNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 77,
+      "class": "via.effect.script.GroupNameParameter",
+      "classHash": "0x23d9e5fa",
+      "crc": "0x68bc6d48",
+      "fields": {
+        "Enable": true,
+        "GroupNameLv0": "",
+        "GroupNameLv1": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 78,
+      "class": "via.effect.script.EPVStandardData.Element",
+      "classHash": "0x49c5a434",
+      "crc": "0x2c3a1804",
+      "fields": {
+        "v0": [
+          "Art/Effect/30_stage/scr_common/700_set_plus/710_00_fogwall_00.efx"
+        ],
+        "TriggerId": 4294967295,
+        "StopTriggerId": 4294967295,
+        "GUID": "f6d9ab74-5fe8-01e2-1987-7504718c6f8b",
+        "EffectCache": false,
+        "IgnoreEffectCache": false,
+        "NotUseEffectPool": false,
+        "AntiFlickerOffset": false,
+        "GroupInfoList": [
+          {
+            "refInstanceId": 76
+          }
+        ],
+        "RenderOutputID": 31,
+        "AssetGroupNameListLv0": [],
+        "AssetGroupNameListLv1": [],
+        "ID": 19,
+        "RelationType": 0,
+        "InitlizationParentScale": true,
+        "ParentDegree": 0,
+        "RelationChildId": -1,
+        "JointName": "",
+        "UseVirtualSkeletonLocal": false,
+        "UnparentFrame": -1.0,
+        "Offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "RotationOrder": 2,
+        "BaseRotation": 0,
+        "RelationRotationAxis": 0,
+        "Rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "LifeFrame": -1.0,
+        "EndType": 1,
+        "ActionOnProviderDestroy": 1,
+        "ActionOnParentDisappear": 0,
+        "IsCameraDirection": false,
+        "IsVFXRangeTrack_NoEffectWaitIntervalFrame": false,
+        "IsLanding": false,
+        "IsUseTerrainNormal": false,
+        "SearchTerrainDistance": 0.5,
+        "IsIgnoreLanding": false,
+        "IgnoreLandingPosition": false,
+        "LandingCoordinateSystem": 0,
+        "LandingAxis": 4,
+        "LandingRotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CamNodeBillbardSec": 1.0,
+        "SeparateParentScale": false,
+        "DelayFrame": 0.0,
+        "LoopFrame": 0,
+        "LoopDispersionFrame": 1,
+        "PlaySpeed": 1.0,
+        "RelationMotionSpeed": false,
+        "IsDefaultMirror": false,
+        "IsRelationMirror": true,
+        "RelationMirrorReverse": 1,
+        "RelationMirrorMotionBlendType": 0,
+        "ColorEnable": true,
+        "Color": "FFFFFFFF",
+        "MaskEnable": false,
+        "MaskBit": 0,
+        "ActionOnCulling": 0,
+        "_WaterOwner": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternParameters": [],
+        "GroupNameParameters": [
+          {
+            "refInstanceId": 77
+          }
+        ],
+        "CustomLOD": false,
+        "LODLevels": [],
+        "UserBit": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 79,
+      "class": "via.effect.script.EPVStandardData",
+      "classHash": "0xa5e90725",
+      "crc": "0xa052068c",
+      "fields": {
+        "v0": 1,
+        "v1": [
+          {
+            "refInstanceId": 7
+          },
+          {
+            "refInstanceId": 11
+          },
+          {
+            "refInstanceId": 14
+          },
+          {
+            "refInstanceId": 18
+          },
+          {
+            "refInstanceId": 23
+          },
+          {
+            "refInstanceId": 28
+          },
+          {
+            "refInstanceId": 33
+          },
+          {
+            "refInstanceId": 36
+          },
+          {
+            "refInstanceId": 40
+          },
+          {
+            "refInstanceId": 43
+          },
+          {
+            "refInstanceId": 46
+          },
+          {
+            "refInstanceId": 49
+          },
+          {
+            "refInstanceId": 52
+          },
+          {
+            "refInstanceId": 55
+          },
+          {
+            "refInstanceId": 60
+          },
+          {
+            "refInstanceId": 65
+          },
+          {
+            "refInstanceId": 70
+          },
+          {
+            "refInstanceId": 75
+          },
+          {
+            "refInstanceId": 78
+          }
+        ],
+        "Version": 1,
+        "UseVirtualSkeleton": false
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 79,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

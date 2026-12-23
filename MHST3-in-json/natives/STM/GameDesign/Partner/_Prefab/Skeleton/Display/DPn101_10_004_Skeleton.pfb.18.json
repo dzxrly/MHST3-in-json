@@ -1,0 +1,505 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 13,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "Art/Model/character/ch04/705_0000/ch04_705_0000.fbxskel",
+    "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0005/U0005_UI_Bank.motbank",
+    "Art/Model/character/ch02/000_0000/ch02_000_0000_drv.jcns"
+  ],
+  "userdata": [
+    "GameDesign/Partner/PN101_10_004/CommonData/PN101_10_004_BasicParam.user",
+    "Sound/Resouce/snd_Container/cnt_cmn_ingame/cnt_player/snd_cnt_player_cmn_world_display.user",
+    "Sound/Resouce/snd_Container/cnt_cmn_ingame/cnt_human/snd_cnt_human_cmn_world.user"
+  ],
+  "objectTable": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10,
+    11,
+    12,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "DPn101_10_004_Skeleton",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.motion.DummySkeleton",
+      "classHash": "0x645fdb44",
+      "crc": "0x7af11387",
+      "fields": {
+        "v0": "Art/Model/character/ch04/705_0000/ch04_705_0000.fbxskel"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "via.motion.TreeLayer",
+      "classHash": "0xe56de1d9",
+      "crc": "0x95ae7296",
+      "fields": {
+        "Enabled": true,
+        "v1": 0,
+        "AdditionalInterpolationNum": 0,
+        "BlendMode": 0,
+        "BlendRate": 1.0,
+        "WorldRotationBlend": false,
+        "Resource": "",
+        "MotionBankID": 0,
+        "MotionID": 4294967295,
+        "JointMaskID": 0,
+        "JointMaskIDMode": 0,
+        "BaseLayerNo": 0,
+        "WrapMode": 0,
+        "MirrorSymmetry": false,
+        "ShowIntFrame": false,
+        "v15": 1,
+        "v16": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Speed": 1.0,
+        "v18": 0,
+        "v19": 0,
+        "v20": 0,
+        "ContinueSnapshotFromTransform": false,
+        "ContinueCrossFadeRootBlendType": 1,
+        "InterpolationMode": 1,
+        "v24": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v25": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v26": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v27": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "via.motion.Motion",
+      "classHash": "0xf829f958",
+      "crc": "0x61a9ded9",
+      "fields": {
+        "Enabled": true,
+        "PlayState": 0,
+        "PlaySpeed": 1.0,
+        "AfterParentAnimation": false,
+        "AfterParentAnimationOrder": 0,
+        "ExecutePriority": 0,
+        "ParallelAfterParent": false,
+        "ExecuteThread": -1,
+        "PlayReset": false,
+        "RootMotion": 2,
+        "RootScaleDisabled": false,
+        "ExpressionLOD": 0,
+        "StopAtMotionEnd": false,
+        "IntervalUpdateOption": 2,
+        "v14": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0005/U0005_UI_Bank.motbank",
+        "UserVariables": "",
+        "JointMap": "",
+        "JointLODGroup": "",
+        "JointMapExpressionEnabled": true,
+        "EnabledSkeletonMask": true,
+        "JointLODGroupLevel": 0,
+        "JointLODGroupForceSkips": 0,
+        "TargetBankType": 0,
+        "EnableLayerUpdateOrder": false,
+        "Layer": [
+          {
+            "refInstanceId": 4
+          }
+        ],
+        "DynamicMotionBank": [],
+        "MotionBank": [],
+        "LegacyFirstSetupTreeSolver": false,
+        "v28": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "via.motion.JointConstraintsLayer",
+      "classHash": "0x05882a4b",
+      "crc": "0x2079b849",
+      "fields": {
+        "EnabledOverrideUpdateTiming": false,
+        "Pause": false,
+        "v2": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v3": "Art/Model/character/ch02/000_0000/ch02_000_0000_drv.jcns",
+        "OverrideUpdateTiming": 3
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "via.motion.JointConstraints",
+      "classHash": "0xeff0c408",
+      "crc": "0xbeaa1288",
+      "fields": {
+        "Enabled": true,
+        "UpdateMode": 0,
+        "UpdateTiming": 3,
+        "Layer": [
+          {
+            "refInstanceId": 6
+          }
+        ],
+        "EnableShare": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "app.user_data.PartnerBasicParam",
+      "classHash": "0x376dc4f2",
+      "crc": "0x692f8bfd",
+      "fields": {},
+      "userdataPath": "GameDesign/Partner/PN101_10_004/CommonData/PN101_10_004_BasicParam.user"
+    },
+    {
+      "id": 9,
+      "class": "app.DisplayPartnerCharacter",
+      "classHash": "0x288ba5e8",
+      "crc": "0x0e5709d8",
+      "fields": {
+        "v0": 1,
+        "_IsFixedMip": true,
+        "_PartnerBasicParam": {
+          "refInstanceId": 8
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "app.MeshSettingController",
+      "classHash": "0xa693d847",
+      "crc": "0x687db8c7",
+      "fields": {
+        "Enabled": true,
+        "v1": false,
+        "v2": true,
+        "v3": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "app.ChainSettingCollection",
+      "classHash": "0x03dd0b54",
+      "crc": "0xdb4be4bd",
+      "fields": {
+        "Enabled": true,
+        "_MeshBoundary": {
+          "refInstanceId": 0
+        },
+        "v2": 1.0,
+        "v3": 1.0,
+        "STRUCT__WindBias__HasValue": false,
+        "STRUCT__WindBias__Value": 0.0,
+        "v6": false,
+        "v7": true,
+        "v8": true
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 12,
+      "class": "app.StencilUpdater",
+      "classHash": "0xa6562c8b",
+      "crc": "0x54da0259",
+      "fields": {
+        "v0": 1,
+        "_DefaultID": 2
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 13,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_cmn_ingame/cnt_player/snd_cnt_player_cmn_world_display.user"
+    },
+    {
+      "id": 14,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_cmn_ingame/cnt_human/snd_cnt_human_cmn_world.user"
+    },
+    {
+      "id": 15,
+      "class": "soundlib.SoundContainer",
+      "classHash": "0x1f6d61a9",
+      "crc": "0xfb57576c",
+      "fields": {
+        "v0": 1,
+        "_GlobalContainerType": 4,
+        "_UserDataList": [
+          {
+            "refInstanceId": 13
+          },
+          {
+            "refInstanceId": 14
+          }
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 16,
+      "class": "app.SoundMotionSequenceApp",
+      "classHash": "0x16266900",
+      "crc": "0x0204c581",
+      "fields": {
+        "v0": 1,
+        "_MotionStatusSettingListData": {
+          "refInstanceId": 0
+        },
+        "_UpdateSequenceCategoryBits": 2
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 17,
+      "class": "app.MeshInitializer",
+      "classHash": "0x780daf15",
+      "crc": "0xa653e583",
+      "fields": {
+        "v0": 1,
+        "_OutlinePresetID": 0,
+        "_IsBaby": false,
+        "_RenderType": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 18,
+      "class": "app.LightBufferProvider",
+      "classHash": "0x454fda0a",
+      "crc": "0xa7c94f2b",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 19,
+      "class": "app.StreamingController",
+      "classHash": "0xc1cc3bd0",
+      "crc": "0x450f9266",
+      "fields": {
+        "Enabled": true,
+        "_IsSelfProtect": false,
+        "_RequestLODLevel": 4294967295,
+        "_RequestMipLevel": 4294967295,
+        "_IsEventOnly": false
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 4,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v15",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v18",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v19",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v20",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v27",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 9,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 12,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 15,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 16,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 17,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 18,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

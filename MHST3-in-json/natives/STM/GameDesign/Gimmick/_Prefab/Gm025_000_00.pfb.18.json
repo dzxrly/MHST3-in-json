@@ -1,0 +1,3603 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 15,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3,
+        4,
+        7,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        28,
+        30,
+        31
+      ],
+      "childObjectTableIndices": [
+        16,
+        20
+      ]
+    },
+    {
+      "objectTableIndex": 16,
+      "parentObjectTableIndex": 0,
+      "componentCount": 3,
+      "instanceId": 32,
+      "componentInstanceIds": [
+        33,
+        34,
+        48
+      ],
+      "childObjectTableIndices": []
+    },
+    {
+      "objectTableIndex": 20,
+      "parentObjectTableIndex": 0,
+      "componentCount": 2,
+      "instanceId": 49,
+      "componentInstanceIds": [
+        50,
+        51
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "Art/Model/item/it84/00/0000/it8400_0000_0.mesh",
+    "Art/Model/item/it84/00/0000/it8400_0000_0_A.mdf2",
+    "GameDesign/Gimmick/Common/Collision/GmCommonCol.rcol",
+    "GameDesign/Gimmick/Gm025/Gm025_000/Collision/Gm025_000_Body.rcol",
+    "GameDesign/Gimmick/Gm025/Gm025_000/Collision/Gm025_000_Sensor.rcol",
+    "Art/Model/item/it84/00/0000/collision/it8400_0000_0_t.mcol",
+    "System/Collision/Filter/Terrain_Shape/Terrain_Shape_Default.cfil",
+    "Art/Model/item/it84/00/0000/collision/it8400_0000_0_e.mcol",
+    "System/Collision/Filter/EffectTerrain_Shape/EffectTerrain_Shape_Default.cfil",
+    "System/AIMap/Attribute/AIMapAttribute_NaviSurface.aimapattr",
+    "Art/Light/Light_Assets/UserCurve/Blink/Blink_300_CrystalLight00.ucurve",
+    "Art/Model/item/it84/00/0000/it8400_0000_5.mesh",
+    "Art/Model/item/it84/00/0000/it8400_0000_5_A.mdf2"
+  ],
+  "userdata": [
+    "GameDesign/Gimmick/Gm025/Gm025/MiniComponent/Gm025_MiniComponentHolder.user",
+    "GameDesign/Gimmick/Gm025/Gm025_000_00/Gm025_000_00_CommonParam.user",
+    "GameDesign/Gimmick/Gm025/Gm025/UserData/Gm025_InteractData.user"
+  ],
+  "objectTable": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    48,
+    49,
+    50,
+    51
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "Gm025_000_00",
+        "Tag": "Gimmick",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.render.Mesh",
+      "classHash": "0xbe980941",
+      "crc": "0x190ba324",
+      "fields": {
+        "v0": [
+          31,
+          0,
+          0,
+          0
+        ],
+        "Enabled": true,
+        "v2": "Art/Model/item/it84/00/0000/it8400_0000_0.mesh",
+        "v3": "Art/Model/item/it84/00/0000/it8400_0000_0_A.mdf2",
+        "v4": 0,
+        "v5": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v6": 0,
+        "SharedSkeletonGameObject": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "BVHRebuildFactor": 0.25,
+        "BVHCacheStrategy": 2,
+        "BVHCacheProtectFrame": 30,
+        "PreferOpaque": 2,
+        "PreferAlphaMask": 2,
+        "PreferShadowCast": 2,
+        "EnableRebraiding": 2,
+        "v15": 0,
+        "v16": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0,
+          "w": 0.0
+        },
+        "v17": 1,
+        "v18": 0,
+        "v19": 1,
+        "v20": 1,
+        "v21": 0,
+        "v22": 0,
+        "v23": 0,
+        "v24": 1,
+        "v25": 1,
+        "v26": 0,
+        "v27": 0,
+        "v28": 1,
+        "v29": 1,
+        "v30": 0,
+        "v31": 0,
+        "v32": 0,
+        "v33": 0,
+        "v34": 0,
+        "v35": 0,
+        "v36": 0,
+        "v37": 0,
+        "v38": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v39": 1,
+        "v40": 0,
+        "v41": 0,
+        "v42": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "v43": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v44": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v45": 0,
+        "v46": 0,
+        "v47": [],
+        "v48": 0,
+        "v49": 0,
+        "v50": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v51": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v52": 0,
+        "v53": [
+          10,
+          0,
+          0,
+          0
+        ],
+        "v54": 0,
+        "v55": 1,
+        "v56": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v57": 0,
+        "v58": 0,
+        "v59": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v60": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v61": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v62": "00000000-0000-0000-0000-000000000000",
+        "v63": 0,
+        "v64": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "v65": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v66": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v67": 0,
+        "v68": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "v69": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v70": 255,
+        "v71": 255,
+        "v72": 255,
+        "v73": 255,
+        "v74": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "v75": 0,
+        "v76": 1,
+        "v77": 0,
+        "v78": 0,
+        "v79": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v80": 1,
+        "v81": 0,
+        "v82": 1,
+        "v83": [],
+        "v84": 0,
+        "v85": 0,
+        "v86": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "ace.GameMessageReceiver",
+      "classHash": "0xa070bc7f",
+      "crc": "0x5c24cdfe",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "ace.user_data.GimmickMiniComponentHolder",
+      "classHash": "0x19633f57",
+      "crc": "0xcffe7bb1",
+      "fields": {},
+      "userdataPath": "GameDesign/Gimmick/Gm025/Gm025/MiniComponent/Gm025_MiniComponentHolder.user"
+    },
+    {
+      "id": 6,
+      "class": "app.user_data.GimmickCommonParam",
+      "classHash": "0x1264c8d3",
+      "crc": "0x277720e7",
+      "fields": {},
+      "userdataPath": "GameDesign/Gimmick/Gm025/Gm025_000_00/Gm025_000_00_CommonParam.user"
+    },
+    {
+      "id": 7,
+      "class": "app.GimmickAssetHolder",
+      "classHash": "0x551282e2",
+      "crc": "0x9d2d94cb",
+      "fields": {
+        "Enabled": true,
+        "_MiniComponentHolder": {
+          "refInstanceId": 5
+        },
+        "_CommonParam": {
+          "refInstanceId": 6
+        },
+        "_AaaUniqueParam": {
+          "refInstanceId": 0
+        },
+        "_BbbUniqueParam": {
+          "refInstanceId": 0
+        },
+        "_ShellList": {
+          "refInstanceId": 0
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Gimmick/Common/Collision/GmCommonCol.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Gimmick/Gm025/Gm025_000/Collision/Gm025_000_Body.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Gimmick/Gm025/Gm025_000/Collision/Gm025_000_Sensor.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "via.physics.RequestSetCollider",
+      "classHash": "0x669fc998",
+      "crc": "0x1be418e8",
+      "fields": {
+        "Enabled": true,
+        "v1": 1,
+        "v2": [
+          ""
+        ],
+        "Verbose": false,
+        "RequestSetGroups": [
+          {
+            "refInstanceId": 8
+          },
+          {
+            "refInstanceId": 9
+          },
+          {
+            "refInstanceId": 10
+          }
+        ],
+        "BankResource": "",
+        "NumExecuteWorkers": 4,
+        "SkipIdsMask": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 12,
+      "class": "app.MeshSetting",
+      "classHash": "0xbc86cc1f",
+      "crc": "0x5c6a74d1",
+      "fields": {
+        "Enabled": true,
+        "_PartsEnableNum": 0,
+        "_AlphaFade": 0,
+        "_VisibleOverall": true,
+        "_VisibleManager": false,
+        "_CCSPassThroughUpdateFrameCount": true
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 13,
+      "class": "app.HitController",
+      "classHash": "0xeb5b7848",
+      "crc": "0x332da71f",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 14,
+      "class": "ace.ColliderPool",
+      "classHash": "0xe617084e",
+      "crc": "0x59ca7e2e",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 15,
+      "class": "app.ColliderController",
+      "classHash": "0x2ed0d1f6",
+      "crc": "0xc61c2f5a",
+      "fields": {
+        "v0": 1,
+        "_RequestSetCollider": {
+          "refInstanceId": 0
+        },
+        "_HitController": {
+          "refInstanceId": 0
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 16,
+      "class": "app.MarkerDetectionReceiver",
+      "classHash": "0xca0187bb",
+      "crc": "0x7af90cb7",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 17,
+      "class": "app.user_data.InteractData",
+      "classHash": "0xfb218bbf",
+      "crc": "0x1e22ed7e",
+      "fields": {},
+      "userdataPath": "GameDesign/Gimmick/Gm025/Gm025/UserData/Gm025_InteractData.user"
+    },
+    {
+      "id": 18,
+      "class": "app.InteractController",
+      "classHash": "0x4e846ca3",
+      "crc": "0x01f83d6f",
+      "fields": {
+        "v0": 1,
+        "_Data": {
+          "refInstanceId": 17
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 19,
+      "class": "app.Gm025",
+      "classHash": "0xa9a71d99",
+      "crc": "0x68c9691f",
+      "fields": {
+        "v0": 1,
+        "AIMapEffComponentForceEnabled": false,
+        "NoSensorCulling": false,
+        "ViewScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 20,
+      "class": "via.physics.MeshShape",
+      "classHash": "0xd5371785",
+      "crc": "0x52b6fa4f",
+      "fields": {
+        "v0": [
+          200,
+          77,
+          10,
+          193,
+          176,
+          168,
+          76,
+          191,
+          10,
+          41,
+          112,
+          193,
+          0,
+          0,
+          0,
+          0,
+          64,
+          158,
+          9,
+          65,
+          238,
+          49,
+          229,
+          64,
+          80,
+          13,
+          12,
+          64,
+          0,
+          0,
+          0,
+          0
+        ],
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "v3": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v4": "[Pos: 0 0 0]",
+        "v5": "Art/Model/item/it84/00/0000/collision/it8400_0000_0_t.mcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 21,
+      "class": "via.physics.FilterInfo",
+      "classHash": "0x0dd4a871",
+      "crc": "0xfdca9c46",
+      "fields": {
+        "v0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Group": 0,
+        "SubGroup": 0,
+        "IgnoreSubGroup": 0,
+        "MaskBits": 4294967295
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 22,
+      "class": "via.physics.UserData",
+      "classHash": "0xf767c93f",
+      "crc": "0x16593069",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 23,
+      "class": "via.physics.Collider",
+      "classHash": "0x15d3b4ec",
+      "crc": "0xd3ef349d",
+      "fields": {
+        "v0": 1,
+        "v1": 1,
+        "v2": [
+          20,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          21,
+          0,
+          0,
+          0
+        ],
+        "v4": [
+          22,
+          0,
+          0,
+          0
+        ],
+        "v5": "System/Collision/Filter/Terrain_Shape/Terrain_Shape_Default.cfil",
+        "v6": "",
+        "v7": "",
+        "v8": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 24,
+      "class": "via.physics.MeshShape",
+      "classHash": "0xd5371785",
+      "crc": "0x52b6fa4f",
+      "fields": {
+        "v0": [
+          56,
+          136,
+          235,
+          192,
+          248,
+          63,
+          208,
+          190,
+          40,
+          242,
+          74,
+          193,
+          0,
+          0,
+          0,
+          0,
+          154,
+          135,
+          235,
+          64,
+          204,
+          151,
+          3,
+          65,
+          222,
+          177,
+          12,
+          64,
+          0,
+          0,
+          0,
+          0
+        ],
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "v3": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v4": "[Pos: 0 0 0]",
+        "v5": "Art/Model/item/it84/00/0000/collision/it8400_0000_0_e.mcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 25,
+      "class": "via.physics.FilterInfo",
+      "classHash": "0x0dd4a871",
+      "crc": "0xfdca9c46",
+      "fields": {
+        "v0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Group": 0,
+        "SubGroup": 0,
+        "IgnoreSubGroup": 0,
+        "MaskBits": 4294967295
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 26,
+      "class": "via.physics.UserData",
+      "classHash": "0xf767c93f",
+      "crc": "0x16593069",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 27,
+      "class": "via.physics.Collider",
+      "classHash": "0x15d3b4ec",
+      "crc": "0xd3ef349d",
+      "fields": {
+        "v0": 1,
+        "v1": 1,
+        "v2": [
+          24,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          25,
+          0,
+          0,
+          0
+        ],
+        "v4": [
+          26,
+          0,
+          0,
+          0
+        ],
+        "v5": "System/Collision/Filter/EffectTerrain_Shape/EffectTerrain_Shape_Default.cfil",
+        "v6": "",
+        "v7": "",
+        "v8": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 28,
+      "class": "via.physics.Colliders",
+      "classHash": "0x9ab154c4",
+      "crc": "0x78e9a853",
+      "fields": {
+        "Enabled": true,
+        "v1": 1,
+        "v2": [
+          ""
+        ],
+        "v3": 0,
+        "v4": [
+          [
+            23,
+            0,
+            0,
+            0
+          ],
+          [
+            27,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 29,
+      "class": "via.navigation.map.InteractionShapeMeshOutline",
+      "classHash": "0x6d445f35",
+      "crc": "0x1e691f0a",
+      "fields": {
+        "ColliderIndex": 0,
+        "IntersectReduceSize": -1.4950000047683716,
+        "BoundingOBBType": 2
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 30,
+      "class": "via.navigation.AIMapEffector",
+      "classHash": "0x16212ad0",
+      "crc": "0x1438e890",
+      "fields": {
+        "v0": 1,
+        "v1": "",
+        "v2": [],
+        "v3": [],
+        "v4": "System/AIMap/Attribute/AIMapAttribute_NaviSurface.aimapattr",
+        "v5": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v6": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v7": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v8": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "v9": [
+          29,
+          0,
+          0,
+          0
+        ],
+        "v10": 1,
+        "v11": 0,
+        "v12": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "v13": [
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 31,
+      "class": "app.StreamingController",
+      "classHash": "0xc1cc3bd0",
+      "crc": "0x450f9266",
+      "fields": {
+        "Enabled": true,
+        "_IsSelfProtect": true,
+        "_RequestLODLevel": 0,
+        "_RequestMipLevel": 0,
+        "_IsEventOnly": true
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 32,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "Basic00_PointLight",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 33,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 2.670544147491455,
+          "z": -3.7711918354034424
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 34,
+      "class": "via.render.PointLight",
+      "classHash": "0xb4370344",
+      "crc": "0x1293f5a9",
+      "fields": {
+        "Enabled": true,
+        "v1": [
+          0,
+          0,
+          150,
+          67
+        ],
+        "v2": [
+          31,
+          0,
+          0,
+          0
+        ],
+        "v3": {
+          "x": 1.0,
+          "y": 0.1630878448486328,
+          "z": 0.010415195487439632,
+          "w": 0.0
+        },
+        "v4": 0,
+        "v5": [
+          0,
+          0,
+          200,
+          69
+        ],
+        "v6": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v7": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v9": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v10": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v11": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "v12": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "v13": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "v14": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "v15": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v16": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v17": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v18": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v19": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v20": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v21": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v22": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v23": 0,
+        "v24": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v25": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "Radius": 1.0,
+        "v27": [
+          10,
+          215,
+          35,
+          60
+        ],
+        "v28": [
+          0,
+          0,
+          32,
+          65
+        ],
+        "InfluenceRadiusTail": 1.0,
+        "UseCustomAttenuation": false,
+        "v31": "Default",
+        "v32": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v33": [
+          221,
+          88,
+          198,
+          65
+        ],
+        "v34": "",
+        "v35": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v36": 0,
+        "v37": 0,
+        "v38": 0,
+        "v39": 0,
+        "v40": [
+          10,
+          215,
+          35,
+          61
+        ],
+        "v41": [
+          7,
+          0,
+          0,
+          0
+        ],
+        "v42": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v43": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v44": [
+          10,
+          215,
+          35,
+          59
+        ],
+        "v45": [
+          130,
+          168,
+          251,
+          55
+        ],
+        "v46": [
+          82,
+          73,
+          157,
+          57
+        ],
+        "v47": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v48": [
+          0,
+          0,
+          200,
+          66
+        ],
+        "v49": 0,
+        "v50": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "v51": "",
+        "v52": 0,
+        "v53": 1,
+        "v54": 0,
+        "v55": [
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 35,
+      "class": "via.relib.light.LightActionDistanceAttenuation",
+      "classHash": "0xd0c4e2be",
+      "crc": "0x8cbf5b3d",
+      "fields": {
+        "IsDistanceAttenuation": false,
+        "EaseType": 0,
+        "NearFadeOutStartDistance": -1.0,
+        "NearFadeOutEndDistance": 1000.0,
+        "FadeOutStartDistance": -1.0,
+        "FadeOutEndDistance": 1000.0,
+        "IsImprovement": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 36,
+      "class": "via.relib.light.LightActionKillComponent",
+      "classHash": "0x62c69976",
+      "crc": "0x5de3c4a4",
+      "fields": {
+        "IsUpdatePerFrame": true
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 37,
+      "class": "via.relib.light.LightActionDistanceShadow",
+      "classHash": "0xec765be7",
+      "crc": "0x546c0b19",
+      "fields": {
+        "IsDistanceSwitchShadowEnable": false,
+        "ShadowSwitchtShadowEnableStartDistance": -1.0,
+        "ShadowSwitchtBackGroundShadowEnableStartDistance": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 38,
+      "class": "via.relib.light.LightActionControlAOEfficiency",
+      "classHash": "0x8e4d5b79",
+      "crc": "0x7619c585",
+      "fields": {
+        "IsEnable": false,
+        "ShadowOffAOEfficiency": 1.0,
+        "ShadowOnAOEfficiency": 1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 39,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 40,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 41,
+      "class": "via.relib.light.LightDelayPlayer",
+      "classHash": "0x2f846015",
+      "crc": "0x1740fa9b",
+      "fields": {
+        "PowerOn": {
+          "refInstanceId": 39
+        },
+        "PowerOff": {
+          "refInstanceId": 40
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 42,
+      "class": "via.relib.light.LightBlinkUserCurvePlayer",
+      "classHash": "0x6c226040",
+      "crc": "0x4f85780b",
+      "fields": {
+        "BlinkUserCurve": "Art/Light/Light_Assets/UserCurve/Blink/Blink_300_CrystalLight00.ucurve",
+        "_PlayType": 0,
+        "BlinkStartFrame": "Range(0, 300)",
+        "FrameScaleRange": "Range(0.5, 0)",
+        "IntensityScaleRange": "Range(1, 0)",
+        "IntensityRate": 0.8565425872802734,
+        "LightColorCoef": 1.0,
+        "BlinklightColor": "FFFFFFFF",
+        "VolumetricScatteringIntensityCoef": 1.0,
+        "EmissiveColor": "FF000000",
+        "IsLoop": true,
+        "LightDelayPlayer": {
+          "refInstanceId": 41
+        },
+        "MaterialControllParamList": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 43,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 44,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 45,
+      "class": "via.relib.light.LightDelayPlayer",
+      "classHash": "0x2f846015",
+      "crc": "0x1740fa9b",
+      "fields": {
+        "PowerOn": {
+          "refInstanceId": 43
+        },
+        "PowerOff": {
+          "refInstanceId": 44
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 46,
+      "class": "via.relib.light.LightBlinkUserCurveVariationPlayer",
+      "classHash": "0x1d90e094",
+      "crc": "0x82609b1a",
+      "fields": {
+        "BlinkUserCurve": "",
+        "_PlayType": 0,
+        "IntensityRate": 1.0,
+        "LightColorCoef": 1.0,
+        "BlinklightColor": "FFFFFFFF",
+        "VolumetricScatteringIntensityCoef": 1.0,
+        "EmissiveColor": "FF000000",
+        "IsLoop": true,
+        "_VariationIndex": 0,
+        "VariationParamList": [],
+        "LightDelayPlayer": {
+          "refInstanceId": 45
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 47,
+      "class": "via.relib.light.TimelineUserCurvePlayer",
+      "classHash": "0x9cf4692c",
+      "crc": "0x763383c4",
+      "fields": {
+        "IsLoop": true,
+        "TimelineAnimationUserCurve": "",
+        "_TimelinePlayType": 0,
+        "RlinkRateStartAnimationFrame": 0.0,
+        "FrameScale": 1.0,
+        "MaterialControllParamList": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 48,
+      "class": "via.relib.light.ReLibLightBehavior",
+      "classHash": "0x3c58b4ff",
+      "crc": "0x65d1eb17",
+      "fields": {
+        "v0": 1,
+        "_LightActionUpdator": {
+          "refInstanceId": 35
+        },
+        "_DistanceAttenuation": {
+          "refInstanceId": 36
+        },
+        "_KillComponent": {
+          "refInstanceId": 37
+        },
+        "_LightActionDistanceShadow": {
+          "refInstanceId": 38
+        },
+        "MainPlayer": 0,
+        "GlobalParamIndex": -1,
+        "BlinkUserCurvePlayer": {
+          "refInstanceId": 42
+        },
+        "BlinkUserCurveVariationPlayer": {
+          "refInstanceId": 46
+        },
+        "TimelineAnimation": {
+          "refInstanceId": 47
+        },
+        "_EventIntensityRate": 1.0,
+        "_EventEmissiveRate": 1.0,
+        "_IsEventIntensityRate": false,
+        "_EventIdentifyName": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 49,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "it8400_0000_5_A",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 50,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 51,
+      "class": "via.render.Mesh",
+      "classHash": "0xbe980941",
+      "crc": "0x190ba324",
+      "fields": {
+        "v0": [
+          31,
+          0,
+          0,
+          0
+        ],
+        "Enabled": true,
+        "v2": "Art/Model/item/it84/00/0000/it8400_0000_5.mesh",
+        "v3": "Art/Model/item/it84/00/0000/it8400_0000_5_A.mdf2",
+        "v4": 0,
+        "v5": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v6": 0,
+        "SharedSkeletonGameObject": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "BVHRebuildFactor": 0.25,
+        "BVHCacheStrategy": 2,
+        "BVHCacheProtectFrame": 30,
+        "PreferOpaque": 2,
+        "PreferAlphaMask": 2,
+        "PreferShadowCast": 2,
+        "EnableRebraiding": 2,
+        "v15": 0,
+        "v16": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0,
+          "w": 0.0
+        },
+        "v17": 1,
+        "v18": 0,
+        "v19": 1,
+        "v20": 1,
+        "v21": 0,
+        "v22": 0,
+        "v23": 0,
+        "v24": 1,
+        "v25": 1,
+        "v26": 0,
+        "v27": 0,
+        "v28": 1,
+        "v29": 1,
+        "v30": 0,
+        "v31": 0,
+        "v32": 0,
+        "v33": 0,
+        "v34": 0,
+        "v35": 0,
+        "v36": 0,
+        "v37": 0,
+        "v38": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v39": 1,
+        "v40": 0,
+        "v41": 0,
+        "v42": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "v43": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v44": [
+          0,
+          64,
+          28,
+          70
+        ],
+        "v45": 0,
+        "v46": 0,
+        "v47": [],
+        "v48": 0,
+        "v49": 0,
+        "v50": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v51": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v52": 0,
+        "v53": [
+          10,
+          0,
+          0,
+          0
+        ],
+        "v54": 0,
+        "v55": 1,
+        "v56": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v57": 0,
+        "v58": 0,
+        "v59": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v60": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v61": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v62": "00000000-0000-0000-0000-000000000000",
+        "v63": 0,
+        "v64": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "v65": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v66": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v67": 0,
+        "v68": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "v69": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v70": 255,
+        "v71": 255,
+        "v72": 255,
+        "v73": 255,
+        "v74": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "v75": 0,
+        "v76": 1,
+        "v77": 0,
+        "v78": 0,
+        "v79": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v80": 1,
+        "v81": 0,
+        "v82": 1,
+        "v83": [],
+        "v84": 0,
+        "v85": 0,
+        "v86": 0
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 3,
+        "field": "v4",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v6",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v15",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v16",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 3,
+        "field": "v17",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v18",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v19",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v20",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v21",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v22",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v23",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v24",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v25",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v26",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v27",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v28",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v29",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v30",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v31",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v32",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v33",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v34",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v35",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v36",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v37",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v39",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v40",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v41",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v45",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v46",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v48",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v49",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v52",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v54",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v55",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v57",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v58",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v62",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 3,
+        "field": "v63",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v64",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 3,
+        "field": "v67",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v68",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 3,
+        "field": "v70",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v71",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v72",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v73",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v74",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v75",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v76",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v77",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v78",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v80",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v81",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v82",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v84",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v85",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v86",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 11,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 13,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 14,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 15,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 16,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 18,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 19,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 20,
+        "field": "v2",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 20,
+        "field": "v4",
+        "schemaType": "Data",
+        "interpretedType": "Mat4"
+      },
+      {
+        "instanceId": 23,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 23,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v2",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v4",
+        "schemaType": "Data",
+        "interpretedType": "Mat4"
+      },
+      {
+        "instanceId": 27,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 27,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v3",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 30,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 30,
+        "field": "v10",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 30,
+        "field": "v11",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v3",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 34,
+        "field": "v4",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v23",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v36",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v37",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v38",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v39",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v49",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v50",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 34,
+        "field": "v52",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v53",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 34,
+        "field": "v54",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 48,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v4",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v6",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v15",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v16",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 51,
+        "field": "v17",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v18",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v19",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v20",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v21",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v22",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v23",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v24",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v25",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v26",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v27",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v28",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v29",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v30",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v31",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v32",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v33",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v34",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v35",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v36",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v37",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v39",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v40",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v41",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v45",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v46",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v48",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v49",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v52",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v54",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v55",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v57",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v58",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v62",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 51,
+        "field": "v63",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v64",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 51,
+        "field": "v67",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v68",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 51,
+        "field": "v70",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v71",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v72",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v73",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v74",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v75",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v76",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v77",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v78",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v80",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v81",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v82",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v84",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v85",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v86",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

@@ -120,10 +120,15 @@ python .\non-native-dumper.py --out_postfix="mhst3" --natives_path=".\native_lay
 当前仓库已经从单脚本导出工具整理为通用库：核心代码位于PyREUser3 软件包，命令行入口仍然是[main.py](../main.py)。旧教程中提到的
 `user3_exporter.py`已经移除，新项目请统一使用`pyreuser3`。
 
-新的执行逻辑有三个重点：
+> - `readable`：默认导出的只读 JSON 格式（后缀 `.user.3.json`），用于查阅，不可封包。
+> - `repack`：可封包的完整实例表 JSON 格式（后缀 `.user.3.pack.json`），顶层声明 `_format: "re_user3_pack_v4"` 与 `_version: 4`。
+> - `_layout` / `_usr` / `_rsz`：`repack` 文档中记录原始 `.user.3` 物理容器布局与依赖表的元数据字段，修改时需原样保留。
+> - `_roots` / `_instances`：`repack` 文档中的根实例编号数组与稠密实例表（回调和读取根对象字段时使用）。
+
+新的执行逻辑有四个重点：
 
 1. 所有依赖文件都必须显式传入，不会自动寻找`rsz*.json`、`il2cpp_dump.json`或`Enums_Internal.json`；
-2. `.user.3`既可以导出为JSON，也可以由JSON重新封回`.user.3`；
+2. `.user.3` 默认导出为只读 `readable` JSON（`.user.3.json`），不能直接封回；需要封包时，须从原始 `.user.3` 使用 `python -m pyreuser3 export --json-format repack` 专门导出 `.user.3.pack.json`，再执行 `python -m pyreuser3 pack`；
 3. 文件magic不再写死，可以通过命令行参数或类参数覆盖，默认值仍是当前项目使用的`0x00525355`和`0x005A5352`；
 4. 批处理输出使用Rich，底部固定显示进度条，上方滚动输出当前文件、成功和失败日志。
 
@@ -164,7 +169,7 @@ pip install -r requirements.txt
 如果你只想在自己的脚本里导入`pyreuser3`，也可以只安装 PyREUser3：
 
 ```bash
-pip install pyreuser3
+pip install "pyreuser3>=0.10.1"
 ```
 
 如果需要让`main.py export`同时转换`.msg.23`，还需要安装`REMSG_Converter`子模块依赖：
@@ -175,9 +180,9 @@ pip install -r REMSG_Converter/requirements.txt
 
 ### 2.3 导出`.user.3`和`.msg.23`为JSON
 
-`export`命令会递归扫描输入目录：
+`main.py` 仅提供 `export`（可省略子命令），会递归扫描输入目录并输出只读 `readable` 格式：
 
-- `.user.3`由`pyreuser3.User3Exporter`解析为同名`.user.3.json`；
+- `.user.3` 由 [项目导出器](../user3_converter.py) 调用 PyREUser3 解析，输出同名的 `.user.3.json` 文件，供阅读和分析。
 - `.msg.23`由`msg_converter.py`调用`REMSG_Converter`转换为同名`.msg.23.json`；
 - 输出目录会按输入目录的相对路径还原结构。
 
@@ -208,22 +213,34 @@ python main.py -i <解包后的数据根目录> -s <RE_RSZ模板.json> -o <JSON�
 
 ### 2.4 将JSON封回`.user.3`
 
-如果你修改了导出的JSON，可以用`pack`命令重新封包：
+`main.py export` 生成的 `.user.3.json` 是只读 `readable` 格式，不能直接封回。修改并封包须从原始 `.user.3` 执行两步流程（使用相同 RE_RSZ 模板和独立输出目录）：
+
+1. 从原始 `.user.3` 专门导出 `repack` 格式（生成 `.user.3.pack.json`）：
 
 ```bash
-python main.py pack ^
-  -j <JSON文件或JSON目录> ^
+python -m pyreuser3 export --json-format repack ^
+  -i <原始.user.3文件或目录> ^
+  -s <RE_RSZ模板.json> ^
+  -p <il2cpp_dump.json> ^
+  -o <repack输出目录>
+```
+
+2. 按需修改 `.user.3.pack.json` 中 `_instances` 下的字段值（保持 `_format: "re_user3_pack_v4"`、`_version: 4` 及 `_layout`、`_usr`、`_rsz` 原样不变；旧版 pack JSON 须从原始 `.user.3` 重新导出），再封回 `.user.3`：
+
+```bash
+python -m pyreuser3 pack ^
+  -j <repack输出目录或.user.3.pack.json> ^
   -s <RE_RSZ模板.json> ^
   -o <user3输出目录> ^
   -p <il2cpp_dump.json>
 ```
 
-其中`-p`在封包时是可选的，但如果JSON中使用了枚举成员名，建议传入`il2cpp_dump.json`，便于枚举名反查。
+其中`-p`在封包时是可选的，但如果JSON中使用了枚举成员名或需要经校验的原生结构编码，建议传入`il2cpp_dump.json`。
 
 输出命名规则：
 
-- `xxx.user.3.json -> xxx.user.3`
-- `xxx.json -> xxx.user.3`
+- `xxx.user.3.pack.json -> xxx.user.3`（目录扫描也会识别顶层声明 `re_user3_pack_v4` 且含 `_instances` 对象的 `.json`，但跳过只读 `.user.3.json`）
+- `xxx.user.3.*.pack.json -> xxx.user.3.*`
 - 输入目录会保持相对目录结构输出。
 
 ### 2.5 在其他项目中快速调用
@@ -236,18 +253,26 @@ converter = REUser3Converter(
     il2cpp_dump_path="D:/game/il2cpp_dump.json",
 )
 
+# 只读导出（默认 readable，不可封包）
 converter.export_file(
-    "D:/game_dump/OtomonData.user.3",
-    "D:/json_out/OtomonData.user.3.json",
+    user3_path="D:/game_dump/OtomonData.user.3",
+    json_path="D:/json_out/OtomonData.user.3.json",
+)
+
+# 可封包导出（repack 格式，生成 .user.3.pack.json）
+converter.export_file(
+    user3_path="D:/game_dump/OtomonData.user.3",
+    json_path="D:/repack_out/OtomonData.user.3.pack.json",
+    json_format="repack",
 )
 
 converter.pack_file(
-    "D:/json_out/OtomonData.user.3.json",
-    "D:/mod_natives/OtomonData.user.3",
+    json_path="D:/repack_out/OtomonData.user.3.pack.json",
+    user3_path="D:/mod_natives/OtomonData.user.3",
 )
 ```
 
-如果想在找到指定`.user.3`后直接修改JSON并自动封回，可以使用callback工作流：
+如果想在找到指定`.user.3`后直接修改JSON并自动封回，可以使用callback工作流（传入的 `data` 为 `repack` 完整实例表）：
 
 ```python
 from pathlib import Path
@@ -259,14 +284,14 @@ converter = REUser3Converter(
 )
 
 def edit_data(data, source_path: Path):
-    root = data[0]["app.user_data.OtomonBasicParam"]
+    root = data["_instances"][str(data["_roots"][0])]["fields"]
     root["_BodyScale"] = 1.0
     return data
 
 converter.patch_directory(
     user3_root="D:/game_dump/natives",
     output_root="D:/mod_natives",
-    include_regexes=[r"Ot0160_BasicParam\.user\.3$"],
+    include_regexes=[r"(^|/)Ot0160_BasicParam\.user\.3$"],
     callback=edit_data,
 )
 ```

@@ -1,0 +1,303 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 3,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3,
+        14
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "GUI/ui050000/ui050500/ui050501.gui"
+  ],
+  "userdata": [],
+  "objectTable": [
+    1,
+    2,
+    3,
+    14
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "GUI050501",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.gui.GUI",
+      "classHash": "0x25f55eb4",
+      "crc": "0x6dc8dfbe",
+      "fields": {
+        "v0": 1,
+        "v1": "GUI/ui050000/ui050500/ui050501.gui",
+        "v2": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v3": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "SoftParticleDist": 0.0,
+        "v6": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v7": "",
+        "v8": 1,
+        "v9": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "app.GUIFlowDressUp.cContext",
+      "classHash": "0xb219a9ec",
+      "crc": "0x2c9d3a38",
+      "fields": {
+        "State": 0,
+        "IsCancel": false,
+        "IsDecide": false,
+        "Type": 0,
+        "DressUpPartnerList": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "app.GUI050501.cLayeredArmorInfo",
+      "classHash": "0x3094968b",
+      "crc": "0x24af2ef9",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "System.Collections.Generic.Dictionary`2<System.Int32,via.gui.Panel>",
+      "classHash": "0xf2d44809",
+      "crc": "0xd1d0c975",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "ace.cGUIInputCtrl`2<app.GUIID.ID,app.GUIKey.TYPE>",
+      "classHash": "0xafc2be52",
+      "crc": "0x58553555",
+      "fields": {
+        "STRUCT__InputBit__Value": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "app.GUI050501.cLayeredArmorInfo",
+      "classHash": "0x3094968b",
+      "crc": "0x24af2ef9",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "app.cGUI050501_LayeredArmorBaseColorCtrl",
+      "classHash": "0xf787f385",
+      "crc": "0x520d0eab",
+      "fields": {
+        "DicGuiKeyPanel": {
+          "refInstanceId": 6
+        },
+        "InputOtherCtrl": {
+          "refInstanceId": 7
+        },
+        "OwnerApp": {
+          "refInstanceId": 0
+        },
+        "DefaultColor": "00000000",
+        "DecideColor": "00000000",
+        "LayeredArmorInfo": {
+          "refInstanceId": 8
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "System.Collections.Generic.Dictionary`2<System.Int32,via.gui.Panel>",
+      "classHash": "0xf2d44809",
+      "crc": "0xd1d0c975",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "ace.cGUIInputCtrl`2<app.GUIID.ID,app.GUIKey.TYPE>",
+      "classHash": "0xafc2be52",
+      "crc": "0x58553555",
+      "fields": {
+        "STRUCT__InputBit__Value": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 12,
+      "class": "app.GUI050501.cLayeredArmorInfo",
+      "classHash": "0x3094968b",
+      "crc": "0x24af2ef9",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 13,
+      "class": "app.cGUI050501_LayeredArmorSubColorCtrl",
+      "classHash": "0x940b58d0",
+      "crc": "0x2fb7afb7",
+      "fields": {
+        "DicGuiKeyPanel": {
+          "refInstanceId": 10
+        },
+        "InputOtherCtrl": {
+          "refInstanceId": 11
+        },
+        "OwnerApp": {
+          "refInstanceId": 0
+        },
+        "DefaultColor": "00000000",
+        "DecideColor": "00000000",
+        "LayeredArmorInfo": {
+          "refInstanceId": 12
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 14,
+      "class": "app.GUI050501",
+      "classHash": "0xb8e6e93a",
+      "crc": "0x2fddb4ed",
+      "fields": {
+        "v0": 1,
+        "v1": false,
+        "FlowContext": {
+          "refInstanceId": 4
+        },
+        "LayeredArmorList": [],
+        "DecideLayterdArmor": {
+          "refInstanceId": 5
+        },
+        "ArmorBaseColorIndex": 0,
+        "ArmorSubColorIndex": 0,
+        "IsVisibleHelm": false,
+        "LayeredArmorBaseColorCtrl": {
+          "refInstanceId": 9
+        },
+        "LayeredArmorSubColorCtrl": {
+          "refInstanceId": 13
+        }
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 3,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v8",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 14,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 3,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3,
+        25
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "GUI/ui050000/ui050400/ui050400.gui"
+  ],
+  "userdata": [],
+  "objectTable": [
+    1,
+    2,
+    3,
+    25
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "GUI050400",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.gui.GUI",
+      "classHash": "0x25f55eb4",
+      "crc": "0x6dc8dfbe",
+      "fields": {
+        "v0": 1,
+        "v1": "GUI/ui050000/ui050400/ui050400.gui",
+        "v2": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v3": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "SoftParticleDist": 0.0,
+        "v6": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v7": "",
+        "v8": 1,
+        "v9": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "System.Collections.Generic.Dictionary`2<System.Int32,via.gui.Panel>",
+      "classHash": "0xf2d44809",
+      "crc": "0xd1d0c975",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "ace.cGUIInputCtrl`2<app.GUIID.ID,app.GUIKey.TYPE>",
+      "classHash": "0xafc2be52",
+      "crc": "0x58553555",
+      "fields": {
+        "STRUCT__InputBit__Value": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "app.GUI050400BaseMealList",
+      "classHash": "0xe82735af",
+      "crc": "0xd0ea0d62",
+      "fields": {
+        "DicGuiKeyPanel": {
+          "refInstanceId": 4
+        },
+        "InputOtherCtrl": {
+          "refInstanceId": 5
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "System.Collections.Generic.Dictionary`2<System.Int32,via.gui.Panel>",
+      "classHash": "0xf2d44809",
+      "crc": "0xd1d0c975",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "ace.cGUIInputCtrl`2<app.GUIID.ID,app.GUIKey.TYPE>",
+      "classHash": "0xafc2be52",
+      "crc": "0x58553555",
+      "fields": {
+        "STRUCT__InputBit__Value": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "app.GUI050400MealList",
+      "classHash": "0x88492586",
+      "crc": "0x0cf49d70",
+      "fields": {
+        "DicGuiKeyPanel": {
+          "refInstanceId": 7
+        },
+        "InputOtherCtrl": {
+          "refInstanceId": 8
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "System.Collections.Generic.Dictionary`2<System.Int32,via.gui.Panel>",
+      "classHash": "0xf2d44809",
+      "crc": "0xd1d0c975",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "ace.cGUIInputCtrl`2<app.GUIID.ID,app.GUIKey.TYPE>",
+      "classHash": "0xafc2be52",
+      "crc": "0x58553555",
+      "fields": {
+        "STRUCT__InputBit__Value": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 12,
+      "class": "app.GUI050400MealDetail",
+      "classHash": "0x4310c2dc",
+      "crc": "0x5ec9bb06",
+      "fields": {
+        "DicGuiKeyPanel": {
+          "refInstanceId": 10
+        },
+        "InputOtherCtrl": {
+          "refInstanceId": 11
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 13,
+      "class": "System.Collections.Generic.Dictionary`2<System.Int32,via.gui.Panel>",
+      "classHash": "0xf2d44809",
+      "crc": "0xd1d0c975",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 14,
+      "class": "ace.cGUIInputCtrl`2<app.GUIID.ID,app.GUIKey.TYPE>",
+      "classHash": "0xafc2be52",
+      "crc": "0x58553555",
+      "fields": {
+        "STRUCT__InputBit__Value": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 15,
+      "class": "app.GUI050400ConfirmWindow",
+      "classHash": "0x14d79ca1",
+      "crc": "0x1a119604",
+      "fields": {
+        "DicGuiKeyPanel": {
+          "refInstanceId": 13
+        },
+        "InputOtherCtrl": {
+          "refInstanceId": 14
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 16,
+      "class": "System.Collections.Generic.Dictionary`2<System.Int32,via.gui.Panel>",
+      "classHash": "0xf2d44809",
+      "crc": "0xd1d0c975",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 17,
+      "class": "ace.cGUIInputCtrl`2<app.GUIID.ID,app.GUIKey.TYPE>",
+      "classHash": "0xafc2be52",
+      "crc": "0x58553555",
+      "fields": {
+        "STRUCT__InputBit__Value": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 18,
+      "class": "app.GUI050400ResultParts",
+      "classHash": "0xa109bd30",
+      "crc": "0xca930eaa",
+      "fields": {
+        "DicGuiKeyPanel": {
+          "refInstanceId": 16
+        },
+        "InputOtherCtrl": {
+          "refInstanceId": 17
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 19,
+      "class": "System.Collections.Generic.Dictionary`2<System.Int32,via.gui.Panel>",
+      "classHash": "0xf2d44809",
+      "crc": "0xd1d0c975",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 20,
+      "class": "ace.cGUIInputCtrl`2<app.GUIID.ID,app.GUIKey.TYPE>",
+      "classHash": "0xafc2be52",
+      "crc": "0x58553555",
+      "fields": {
+        "STRUCT__InputBit__Value": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 21,
+      "class": "app.GUI050400MealBuffWindowParts",
+      "classHash": "0x956733cb",
+      "crc": "0x11455c81",
+      "fields": {
+        "DicGuiKeyPanel": {
+          "refInstanceId": 19
+        },
+        "InputOtherCtrl": {
+          "refInstanceId": 20
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 22,
+      "class": "System.Collections.Generic.Dictionary`2<System.Int32,via.gui.Panel>",
+      "classHash": "0xf2d44809",
+      "crc": "0xd1d0c975",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 23,
+      "class": "ace.cGUIInputCtrl`2<app.GUIID.ID,app.GUIKey.TYPE>",
+      "classHash": "0xafc2be52",
+      "crc": "0x58553555",
+      "fields": {
+        "STRUCT__InputBit__Value": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 24,
+      "class": "app.GUI050400FirstTasteWindowParts",
+      "classHash": "0xb6c8a6ca",
+      "crc": "0x23da1c9d",
+      "fields": {
+        "DicGuiKeyPanel": {
+          "refInstanceId": 22
+        },
+        "InputOtherCtrl": {
+          "refInstanceId": 23
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 25,
+      "class": "app.GUI050400",
+      "classHash": "0x5699c9dd",
+      "crc": "0xceef742d",
+      "fields": {
+        "v0": 1,
+        "v1": false,
+        "BaseMealListParts": {
+          "refInstanceId": 6
+        },
+        "MealListParts": {
+          "refInstanceId": 9
+        },
+        "MealDetailParts": {
+          "refInstanceId": 12
+        },
+        "ConfirmWindowParts": {
+          "refInstanceId": 15
+        },
+        "ResultParts": {
+          "refInstanceId": 18
+        },
+        "BuffWindowParts": {
+          "refInstanceId": 21
+        },
+        "FirstTasteWindowParts": {
+          "refInstanceId": 24
+        },
+        "SelectBaseMealID": 0,
+        "SelectMealID": 0,
+        "OpenRequest": false
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 3,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v8",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 25,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

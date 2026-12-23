@@ -1,0 +1,2194 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 43,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3,
+        6,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        27,
+        28,
+        30,
+        31,
+        32,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        45,
+        47,
+        48,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        57,
+        60,
+        62,
+        63,
+        64
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "Art/Model/character/ch91/026_0000/ch91_026_0000.fbxskel",
+    "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Attack.rcol",
+    "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Damage.rcol",
+    "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Sensor.rcol",
+    "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Zone.rcol",
+    "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Body.rcol",
+    "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyColliderBank.ccbk",
+    "System/Collision/Filter/Terrain_Character/Terrain_Character_Enemy.cfil",
+    "GameDesign/Enemy/_Prefab/Other/WorldEnemyVirtualSlope.pfb",
+    "Art/Effect/20_mo/mo1026_efd/mo1026_fi/fi_mo1026_Ref.pfb",
+    "Art/Effect/70_Virtual_skeleton/mo1026_refskeleton.refskel",
+    "Art/Model/character/ch91/026_0000/ch91_026_0000.mesh",
+    "Art/Model/character/ch91/026_0000/ch91_026_0000_Red.mdf2",
+    "Art/Model/character/common/meshEmitterTexture/meshEmitterCommon_MEC_MSK4.tex"
+  ],
+  "userdata": [
+    "GameDesign/AI/World/Navigation/Enemy/NavUserDataList_Enemy.user",
+    "Sound/Resouce/snd_Container/cnt_cmn_ingame/cnt_monster/snd_cnt_monster_enemy_cmn_world.user",
+    "Sound/Resouce/snd_Container/cnt_character/cnt_monster/cnt_mo1026/snd_cnt_mo1026_sfx.user",
+    "Sound/Resouce/snd_Container/cnt_character/cnt_monster/cnt_mo1026/snd_cnt_mo1026_vo.user",
+    "Sound/Resouce/snd_UserData/SE_UserData/ud_action_sequence/snd_ud_act_seq_world_enemy_general.user",
+    "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_MonsterS.user",
+    "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyParam.user",
+    "GameDesign/Enemy/Em1026/00/WorldData/WEm1026_00_ParamPack.user"
+  ],
+  "objectTable": [
+    1,
+    2,
+    3,
+    6,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    27,
+    28,
+    30,
+    31,
+    32,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    47,
+    48,
+    50,
+    51,
+    52,
+    53,
+    55,
+    56,
+    57,
+    60,
+    62,
+    63,
+    64
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "WEm1026_00_01_Skeleton",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.motion.DummySkeleton",
+      "classHash": "0x645fdb44",
+      "crc": "0x7af11387",
+      "fields": {
+        "v0": "Art/Model/character/ch91/026_0000/ch91_026_0000.fbxskel"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "via.motion.TreeLayer",
+      "classHash": "0xe56de1d9",
+      "crc": "0x95ae7296",
+      "fields": {
+        "Enabled": true,
+        "v1": 0,
+        "AdditionalInterpolationNum": 0,
+        "BlendMode": 0,
+        "BlendRate": 1.0,
+        "WorldRotationBlend": false,
+        "Resource": "",
+        "MotionBankID": 0,
+        "MotionID": 4294967295,
+        "JointMaskID": 0,
+        "JointMaskIDMode": 0,
+        "BaseLayerNo": 0,
+        "WrapMode": 0,
+        "MirrorSymmetry": false,
+        "ShowIntFrame": false,
+        "v15": 0,
+        "v16": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Speed": 1.0,
+        "v18": 0,
+        "v19": 0,
+        "v20": 0,
+        "ContinueSnapshotFromTransform": false,
+        "ContinueCrossFadeRootBlendType": 1,
+        "InterpolationMode": 1,
+        "v24": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v25": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v26": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v27": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "via.motion.TreeLayer",
+      "classHash": "0xe56de1d9",
+      "crc": "0x95ae7296",
+      "fields": {
+        "Enabled": true,
+        "v1": 0,
+        "AdditionalInterpolationNum": 0,
+        "BlendMode": 1,
+        "BlendRate": 1.0,
+        "WorldRotationBlend": false,
+        "Resource": "",
+        "MotionBankID": 0,
+        "MotionID": 4294967295,
+        "JointMaskID": 0,
+        "JointMaskIDMode": 0,
+        "BaseLayerNo": 0,
+        "WrapMode": 0,
+        "MirrorSymmetry": false,
+        "ShowIntFrame": false,
+        "v15": 0,
+        "v16": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Speed": 1.0,
+        "v18": 0,
+        "v19": 0,
+        "v20": 0,
+        "ContinueSnapshotFromTransform": false,
+        "ContinueCrossFadeRootBlendType": 1,
+        "InterpolationMode": 1,
+        "v24": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v25": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v26": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v27": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "via.motion.Motion",
+      "classHash": "0xf829f958",
+      "crc": "0x61a9ded9",
+      "fields": {
+        "Enabled": true,
+        "PlayState": 0,
+        "PlaySpeed": 1.0,
+        "AfterParentAnimation": false,
+        "AfterParentAnimationOrder": 0,
+        "ExecutePriority": 150,
+        "ParallelAfterParent": false,
+        "ExecuteThread": -1,
+        "PlayReset": false,
+        "RootMotion": 2,
+        "RootScaleDisabled": false,
+        "ExpressionLOD": 0,
+        "StopAtMotionEnd": false,
+        "IntervalUpdateOption": 2,
+        "v14": "",
+        "UserVariables": "",
+        "JointMap": "",
+        "JointLODGroup": "",
+        "JointMapExpressionEnabled": true,
+        "EnabledSkeletonMask": true,
+        "JointLODGroupLevel": 0,
+        "JointLODGroupForceSkips": 0,
+        "TargetBankType": 0,
+        "EnableLayerUpdateOrder": false,
+        "Layer": [
+          {
+            "refInstanceId": 4
+          },
+          {
+            "refInstanceId": 5
+          }
+        ],
+        "DynamicMotionBank": [],
+        "MotionBank": [],
+        "LegacyFirstSetupTreeSolver": false,
+        "v28": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Attack.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Damage.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Sensor.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Zone.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "via.physics.RequestSetCollider.RequestSetGroup",
+      "classHash": "0x7c0c2e30",
+      "crc": "0x81d1ec59",
+      "fields": {
+        "Resource": "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyCollider_Body.rcol"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 12,
+      "class": "via.physics.RequestSetCollider",
+      "classHash": "0x669fc998",
+      "crc": "0x1be418e8",
+      "fields": {
+        "Enabled": true,
+        "v1": 1,
+        "v2": [
+          ""
+        ],
+        "Verbose": false,
+        "RequestSetGroups": [
+          {
+            "refInstanceId": 7
+          },
+          {
+            "refInstanceId": 8
+          },
+          {
+            "refInstanceId": 9
+          },
+          {
+            "refInstanceId": 10
+          },
+          {
+            "refInstanceId": 11
+          }
+        ],
+        "BankResource": "GameDesign/Enemy/CommonData/Collision/Symbol/WorldSymbolEnemyColliderBank.ccbk",
+        "NumExecuteWorkers": 4,
+        "SkipIdsMask": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 13,
+      "class": "ace.ColliderPool",
+      "classHash": "0xe617084e",
+      "crc": "0x59ca7e2e",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 14,
+      "class": "app.PressController_WorldEnemy",
+      "classHash": "0x32db2619",
+      "crc": "0xcee5d45c",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 15,
+      "class": "app.HitController",
+      "classHash": "0xeb5b7848",
+      "crc": "0x332da71f",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 16,
+      "class": "app.ColliderController",
+      "classHash": "0x2ed0d1f6",
+      "crc": "0xc61c2f5a",
+      "fields": {
+        "v0": 1,
+        "_RequestSetCollider": {
+          "refInstanceId": 0
+        },
+        "_HitController": {
+          "refInstanceId": 0
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 17,
+      "class": "app.SensorController",
+      "classHash": "0x148c32b2",
+      "crc": "0x884c646d",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 18,
+      "class": "app.MarkerDetectionReceiver",
+      "classHash": "0xca0187bb",
+      "crc": "0x7af90cb7",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 19,
+      "class": "via.physics.CharacterController",
+      "classHash": "0x996ea3bd",
+      "crc": "0x271ef038",
+      "fields": {
+        "Enabled": true,
+        "v1": 1,
+        "v2": [
+          ""
+        ],
+        "GravityDirection": {
+          "x": 0.0,
+          "y": -1.0,
+          "z": 0.0
+        },
+        "GroupId": 31,
+        "AbortThreshold": -0.699999988079071,
+        "LocalMode": false,
+        "IgnoreRotation": true,
+        "IgnoreParentRotation": true,
+        "AdsorbMode": false,
+        "v10": {
+          "x": 0.0,
+          "y": 1.401298464324817e-43
+        },
+        "OverwritePosition": true,
+        "LocalOffsetPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Height": 1.600000023841858,
+        "Radius": 0.800000011920929,
+        "SlopeLimit": 60.0,
+        "VolumeGrowth": 0.20000000298023224,
+        "MovementThreshold": 0.0010000000474974513,
+        "SlideMovementLimit": 1000.0,
+        "v19": 0,
+        "v20": 0,
+        "IgnoreBackfaceTriangle": true,
+        "FilterResource": "System/Collision/Filter/Terrain_Character/Terrain_Character_Enemy.cfil"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 20,
+      "class": "app.WorldEnemyAccessor",
+      "classHash": "0x05a7ab60",
+      "crc": "0x330b6f83",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 21,
+      "class": "via.navigation.NavigationSurface",
+      "classHash": "0xe23a44c6",
+      "crc": "0x98e6ffcc",
+      "fields": {
+        "v0": 0,
+        "MapName": "",
+        "Speed": 1.0,
+        "EnabledAgentOffsetPosition": false,
+        "AgentOffsetPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "TargetPos": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "TargetObject": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "v7": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "Filters": [],
+        "FilterGroups": [],
+        "NavigationFilterTarget": 0,
+        "NavigationFilterGroup": 0,
+        "CostValueType": 1,
+        "EnableAutoFollow": true,
+        "EnableAutoFollowOnPathAdjustment": false,
+        "EnableAutoModify": true,
+        "EnableRecalcPathOut": true,
+        "EnableRecalcPathOutOnPathAdjustment": true,
+        "NoStartNodeSearch": 0,
+        "StartNodeSearchRange": 0.0,
+        "NoEndNodeSearch": 0,
+        "EndNodeSearchRange": 0.0,
+        "TryPossibleNearNavigation": false,
+        "ApplySmoothing": false,
+        "CheckAroundTargetBack": false,
+        "PortalThroughSizeRatio": 1.0,
+        "EnabledObstacleAvoidance": true,
+        "IsObstacle": true,
+        "ObstacleAvoidanceRange": 10.0,
+        "ObstacleAvoidanceMaxAccel": 15.0,
+        "ObstacleAvoidanceMinAccel": 2.0,
+        "ObstacleFilterGroups": [],
+        "NavigationObstacleFilterGroup": 0,
+        "SubRegions": [],
+        "UseFindTimeLimit": false,
+        "FindTimeLimit": 10,
+        "OnFindingNavigationType": 0,
+        "NoMapAction": 1,
+        "AgentRad": 0.5,
+        "AgentHeight": 2.0,
+        "UnderSearchLength": 1.0,
+        "IgnoreAgentRotation": false,
+        "IgnoreTargetRotation": false,
+        "AgentDetectRad": 0.6000000238418579,
+        "UseAgentDetectHeight": false,
+        "AgentDetectHeight": 2.0,
+        "DetectBase": 0,
+        "UseDetectAccuracy": true,
+        "DetectAccuracy": 1.0,
+        "v49": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "NotifyVerticalEdgeDistance": 0.10000000149011612,
+        "StartNodePickPriority": 0,
+        "EndNodePickPriority": 0,
+        "TraceAlgorithm": 0,
+        "LineOptimizeTiming": 0,
+        "UseCustomCornerCloseRad": false,
+        "CornerCloseRad": 0.0,
+        "CullingBack": false,
+        "UseLowerOnly": false,
+        "AvoidSideSmallNode": false,
+        "DisableUseWallSameLevel": false,
+        "LineAdjustSide": 0,
+        "ObstacleAvoidanceExtendRad": 0.0,
+        "CheckWallNodeStuck": false,
+        "CheckStuckRadRatio": 1.0,
+        "GroundBase": true
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 22,
+      "class": "ace.user_data.NavUserDataList",
+      "classHash": "0x547c8138",
+      "crc": "0xe3fbf995",
+      "fields": {},
+      "userdataPath": "GameDesign/AI/World/Navigation/Enemy/NavUserDataList_Enemy.user"
+    },
+    {
+      "id": 23,
+      "class": "ace.navigation.NavUserDataHolder",
+      "classHash": "0xadbcd04a",
+      "crc": "0xeb0068d8",
+      "fields": {
+        "v0": 1,
+        "_Data": {
+          "refInstanceId": 22
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 24,
+      "class": "app.WallCheckUpdater_StepWall",
+      "classHash": "0x0ab47cdf",
+      "crc": "0xc13c39c0",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 25,
+      "class": "app.VirtualSlopeController",
+      "classHash": "0x56aeba57",
+      "crc": "0x15d365c7",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 26,
+      "class": "via.Prefab",
+      "classHash": "0xf53c28f9",
+      "crc": "0xa0e05e19",
+      "fields": {
+        "Standby": true,
+        "Path": "GameDesign/Enemy/_Prefab/Other/WorldEnemyVirtualSlope.pfb"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 27,
+      "class": "app.VirtualSlopeCreator",
+      "classHash": "0xc38cbb92",
+      "crc": "0x0e0a16d9",
+      "fields": {
+        "v0": 1,
+        "Slope": {
+          "refInstanceId": 26
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 28,
+      "class": "via.motion.IkLegSpine",
+      "classHash": "0x53d6e2d9",
+      "crc": "0xcab66e14",
+      "fields": {
+        "Enabled": true,
+        "v1": 0,
+        "UpdateTiming": 3,
+        "Priority": 0,
+        "v4": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v5": "",
+        "v6": 1,
+        "v7": 1,
+        "v8": 0,
+        "v9": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v10": 0,
+        "v11": 0,
+        "v12": [
+          10,
+          215,
+          35,
+          60
+        ],
+        "v13": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v14": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v15": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v16": 0,
+        "v17": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v18": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v19": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v20": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v21": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v22": [
+          0,
+          0,
+          128,
+          191
+        ],
+        "v23": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v24": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v25": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v26": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v27": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v28": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v29": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v30": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v31": 0,
+        "v32": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v33": 0,
+        "v34": 0,
+        "v35": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v36": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v37": 0,
+        "v38": 0,
+        "v39": 0,
+        "v40": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v41": 1,
+        "v42": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v43": 0,
+        "v44": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v45": 0,
+        "v46": 0,
+        "v47": [
+          154,
+          153,
+          153,
+          62
+        ],
+        "v48": 0,
+        "v49": [
+          154,
+          153,
+          153,
+          62
+        ],
+        "v50": [
+          154,
+          153,
+          153,
+          62
+        ],
+        "v51": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v52": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "v53": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v54": 0,
+        "v55": 0,
+        "v56": 0,
+        "v57": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v58": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v59": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v60": 0,
+        "v61": 0,
+        "v62": 0,
+        "v63": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v64": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v65": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v66": 0,
+        "v67": [
+          10,
+          215,
+          35,
+          60
+        ],
+        "v68": 0,
+        "v69": 1,
+        "v70": [
+          10,
+          215,
+          163,
+          60
+        ],
+        "v71": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v72": [
+          82,
+          184,
+          126,
+          63
+        ],
+        "v73": [
+          0,
+          0,
+          0,
+          63
+        ],
+        "v74": 0,
+        "v75": [
+          0,
+          0,
+          128,
+          191
+        ],
+        "v76": [
+          0,
+          0,
+          128,
+          191
+        ],
+        "v77": [
+          0,
+          0,
+          128,
+          191
+        ],
+        "v78": [
+          0,
+          0,
+          128,
+          191
+        ],
+        "v79": [
+          0,
+          0,
+          128,
+          191
+        ],
+        "v80": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v81": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v82": 0,
+        "v83": "empty",
+        "v84": "empty",
+        "v85": "empty",
+        "v86": "empty"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 29,
+      "class": "via.Prefab",
+      "classHash": "0xf53c28f9",
+      "crc": "0xa0e05e19",
+      "fields": {
+        "Standby": true,
+        "Path": "Art/Effect/20_mo/mo1026_efd/mo1026_fi/fi_mo1026_Ref.pfb"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 30,
+      "class": "via.effect.script.ObjectEffectManager2",
+      "classHash": "0x2609fe06",
+      "crc": "0xc93c5e94",
+      "fields": {
+        "v0": 1,
+        "v1": false,
+        "v2": false,
+        "FilterParameterWLock": false,
+        "DataContainer": {
+          "refInstanceId": 29
+        },
+        "ExternalDataContainers": [],
+        "TargetGameObject": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "ExternalPropertys": [],
+        "disableVFXTriggerTrack": false,
+        "disableVFXRangeTrack": false,
+        "disableMotionJackCheck": false,
+        "_VFXTriggerTrackUseHighestWeight": false,
+        "_VFXRangeTrackUseHighestWeight": false,
+        "_StaticDataContainer": false,
+        "_DisableByEmptyDataContainer": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 31,
+      "class": "via.motion.VirtualSkeleton",
+      "classHash": "0x0f08c67d",
+      "crc": "0x25c81f79",
+      "fields": {
+        "SkeletonAsset": "Art/Effect/70_Virtual_skeleton/mo1026_refskeleton.refskel"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 32,
+      "class": "app.SequenceEffectManager",
+      "classHash": "0x4f5a090b",
+      "crc": "0xcad24d3b",
+      "fields": {
+        "v0": 1,
+        "_DisableSeqCtrlList": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 33,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_cmn_ingame/cnt_monster/snd_cnt_monster_enemy_cmn_world.user"
+    },
+    {
+      "id": 34,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_character/cnt_monster/cnt_mo1026/snd_cnt_mo1026_sfx.user"
+    },
+    {
+      "id": 35,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_character/cnt_monster/cnt_mo1026/snd_cnt_mo1026_vo.user"
+    },
+    {
+      "id": 36,
+      "class": "soundlib.SoundContainer",
+      "classHash": "0x1f6d61a9",
+      "crc": "0xfb57576c",
+      "fields": {
+        "v0": 1,
+        "_GlobalContainerType": 4,
+        "_UserDataList": [
+          {
+            "refInstanceId": 33
+          },
+          {
+            "refInstanceId": 34
+          },
+          {
+            "refInstanceId": 35
+          },
+          {
+            "refInstanceId": 0
+          },
+          {
+            "refInstanceId": 0
+          }
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 37,
+      "class": "app.SoundMotionSequenceApp",
+      "classHash": "0x16266900",
+      "crc": "0x0204c581",
+      "fields": {
+        "v0": 1,
+        "_MotionStatusSettingListData": {
+          "refInstanceId": 0
+        },
+        "_UpdateSequenceCategoryBits": 2
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 38,
+      "class": "app.WorldVoxelUpdater",
+      "classHash": "0x5c7d4d64",
+      "crc": "0xfd879bc5",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 39,
+      "class": "app.StencilUpdater",
+      "classHash": "0xa6562c8b",
+      "crc": "0x54da0259",
+      "fields": {
+        "v0": 1,
+        "_DefaultID": 2
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 40,
+      "class": "app.MeshSettingController",
+      "classHash": "0xa693d847",
+      "crc": "0x687db8c7",
+      "fields": {
+        "Enabled": true,
+        "v1": false,
+        "v2": true,
+        "v3": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 41,
+      "class": "app.LightBufferProvider",
+      "classHash": "0x454fda0a",
+      "crc": "0xa7c94f2b",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 42,
+      "class": "via.motion.IkMultiLookAt2.LookAtLayer",
+      "classHash": "0x4658d8de",
+      "crc": "0x4ca12a2b",
+      "fields": {
+        "v0": "",
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v4": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 43,
+      "class": "via.motion.IkMultiLookAt2",
+      "classHash": "0x5f6c9922",
+      "crc": "0xab89cca1",
+      "fields": {
+        "Enabled": true,
+        "v1": 0,
+        "UpdateTiming": 5,
+        "Priority": 0,
+        "v4": [
+          [
+            42,
+            0,
+            0,
+            0
+          ]
+        ],
+        "v5": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "v6": [
+          255,
+          255,
+          255,
+          255,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 44,
+      "class": "via.motion.IkSpineBend",
+      "classHash": "0x20c3a0bd",
+      "crc": "0xcde533cd",
+      "fields": {
+        "Enabled": true,
+        "v1": 0,
+        "UpdateTiming": 3,
+        "Priority": 0,
+        "v4": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "v5": "Head",
+        "v6": "Hip",
+        "v7": "Tail",
+        "v8": [],
+        "v9": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 45,
+      "class": "app.MeshInitializer",
+      "classHash": "0x780daf15",
+      "crc": "0xa653e583",
+      "fields": {
+        "v0": 1,
+        "_OutlinePresetID": 1,
+        "_IsBaby": false,
+        "_RenderType": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 46,
+      "class": "via.motion.JointConstraintsLayer",
+      "classHash": "0x05882a4b",
+      "crc": "0x2079b849",
+      "fields": {
+        "EnabledOverrideUpdateTiming": false,
+        "Pause": false,
+        "v2": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v3": "",
+        "OverrideUpdateTiming": 3
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 47,
+      "class": "via.motion.JointConstraints",
+      "classHash": "0xeff0c408",
+      "crc": "0xbeaa1288",
+      "fields": {
+        "Enabled": true,
+        "UpdateMode": 0,
+        "UpdateTiming": 3,
+        "Layer": [
+          {
+            "refInstanceId": 46
+          }
+        ],
+        "EnableShare": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 48,
+      "class": "app.ChainSetting",
+      "classHash": "0x4d94fbe4",
+      "crc": "0x073ce35c",
+      "fields": {
+        "Enabled": true,
+        "_MeshBoundary": "",
+        "_WindAssetOverwrite": "",
+        "_WindAssetOverwrite2": {
+          "refInstanceId": 0
+        },
+        "_ObjectRegisterHandle": 1.0,
+        "_WindBias": 1.0,
+        "v6": false,
+        "_IsUpdateRequest": true,
+        "v8": true
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 49,
+      "class": "via.motion.ChainWind",
+      "classHash": "0xfdcea1a0",
+      "crc": "0x3ba977dd",
+      "fields": {
+        "v0": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 50,
+      "class": "via.motion.Chain2",
+      "classHash": "0x45301b93",
+      "crc": "0x1b00fa6c",
+      "fields": {
+        "Enabled": true,
+        "v1": 0,
+        "UpdateTiming": 3,
+        "Priority": 0,
+        "v4": "",
+        "v5": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "AutoMotionBlendEnabled": false,
+        "v7": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "GroupPresetLerpFrame": 20.0,
+        "v9": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "CollisionPresetLerpFrame": 20.0,
+        "v11": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v12": [
+          49,
+          0,
+          0,
+          0
+        ],
+        "v13": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v14": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "UpdateIntervalMode": 0,
+        "UpdateInterval": 0,
+        "StabilaizeNum": 20,
+        "EnableWindStabilizing": true,
+        "EnabledVirtualFloor": true,
+        "VirtualGroundTargetHeight": 0.0,
+        "CollisionTarget": 0,
+        "GravityCoord": 0,
+        "EnabledAngleLimit": true,
+        "EnabledCollision": true,
+        "EnabledNoise": true,
+        "EnabledDynamicScaling": false,
+        "EnabledStrictScale": false,
+        "ReduceParentObject": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "v29": [
+          0,
+          0,
+          32,
+          65
+        ],
+        "v30": [
+          0,
+          0,
+          240,
+          66
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 51,
+      "class": "app.AppObjectEffectManager",
+      "classHash": "0xd1d29bd6",
+      "crc": "0xd76e6738",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 52,
+      "class": "ace.GameMessageReceiver",
+      "classHash": "0xa070bc7f",
+      "crc": "0x5c24cdfe",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 53,
+      "class": "via.effect.MeshMaterialEmitter",
+      "classHash": "0xc683a956",
+      "crc": "0xb8847367",
+      "fields": {
+        "v0": "Art/Model/character/ch91/026_0000/ch91_026_0000.mesh",
+        "v1": "Art/Model/character/ch91/026_0000/ch91_026_0000_Red.mdf2",
+        "v2": "Art/Model/character/common/meshEmitterTexture/meshEmitterCommon_MEC_MSK4.tex"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 54,
+      "class": "app.snd_user_data.SoundActionUserCurveListData",
+      "classHash": "0xf3aeb280",
+      "crc": "0x12fd714c",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_UserData/SE_UserData/ud_action_sequence/snd_ud_act_seq_world_enemy_general.user"
+    },
+    {
+      "id": 55,
+      "class": "app.SoundActionSequence",
+      "classHash": "0xef31bb6a",
+      "crc": "0x92687dd9",
+      "fields": {
+        "v0": 1,
+        "_ActionControllerList": [
+          {
+            "refInstanceId": 54
+          },
+          {
+            "refInstanceId": 0
+          }
+        ],
+        "_SubActionExitHandler": [],
+        "_SubActionExitEventHandler": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 56,
+      "class": "app.WorldCharacterVolumeOccludeeController",
+      "classHash": "0xbd4058e2",
+      "crc": "0x9cc0155c",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 57,
+      "class": "via.render.VolumeOccludee",
+      "classHash": "0x88fafdb5",
+      "crc": "0xc54394f6",
+      "fields": {
+        "v0": 1,
+        "SecondVolumeEnabled": false,
+        "TransformInherited": false,
+        "v3": "[Pos: 0 0 0, Extent: <1, 1, 1>]",
+        "v4": "[Pos: 0 0 0, Extent: <1, 1, 1>]",
+        "Culled": false,
+        "ManualDisableDrawControl": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 58,
+      "class": "app.user_data.AppCameraOverlapTransparencyCondition",
+      "classHash": "0x117142c4",
+      "crc": "0xa7b629db",
+      "fields": {},
+      "userdataPath": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_MonsterS.user"
+    },
+    {
+      "id": 59,
+      "class": "app.user_data.AppCameraOverlapTransparencyParam",
+      "classHash": "0x3a54f9f3",
+      "crc": "0x3feb3867",
+      "fields": {},
+      "userdataPath": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyParam.user"
+    },
+    {
+      "id": 60,
+      "class": "app.CameraOverlapTransparencyController_Enemy",
+      "classHash": "0x76ccba44",
+      "crc": "0x3f054405",
+      "fields": {
+        "v0": 1,
+        "_Condition": {
+          "refInstanceId": 58
+        },
+        "_TransparencyParam": {
+          "refInstanceId": 59
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 61,
+      "class": "app.user_data.WorldEnemyParamPack",
+      "classHash": "0xae0ceecf",
+      "crc": "0xce7bfae2",
+      "fields": {},
+      "userdataPath": "GameDesign/Enemy/Em1026/00/WorldData/WEm1026_00_ParamPack.user"
+    },
+    {
+      "id": 62,
+      "class": "app.WorldSymbolEnemyCharacter",
+      "classHash": "0x593f399c",
+      "crc": "0xd9ae5508",
+      "fields": {
+        "v0": 1,
+        "_ActionCharacterParamPack": {
+          "refInstanceId": 61
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 63,
+      "class": "app.WorldSymbolEnemyController",
+      "classHash": "0x024fe603",
+      "crc": "0x10a99d18",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 64,
+      "class": "app.TerritoryZoneController",
+      "classHash": "0x468baf6e",
+      "crc": "0x79fcf2c4",
+      "fields": {
+        "v0": 1,
+        "_Type": 2,
+        "_IsPlayer": false
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 4,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v15",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v18",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v19",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v20",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 4,
+        "field": "v27",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v15",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v18",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v19",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v20",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 5,
+        "field": "v27",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 12,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 13,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 14,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 15,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 16,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 17,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 18,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 19,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 19,
+        "field": "v10",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 19,
+        "field": "v19",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 19,
+        "field": "v20",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 20,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 21,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 23,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 25,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 27,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v6",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v7",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v8",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v10",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v11",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v16",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v31",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v33",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v34",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v35",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 28,
+        "field": "v36",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 28,
+        "field": "v37",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v38",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v39",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v41",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v43",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v45",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v46",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v48",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v54",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v55",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v56",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v57",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 28,
+        "field": "v58",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 28,
+        "field": "v60",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v61",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v62",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v63",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 28,
+        "field": "v66",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v68",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v69",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v74",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 28,
+        "field": "v82",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 30,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 32,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 36,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 37,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 38,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 39,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 41,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 43,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 44,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 45,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 50,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 51,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 55,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 56,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 57,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 57,
+        "field": "v3",
+        "schemaType": "Data",
+        "interpretedType": "OBB"
+      },
+      {
+        "instanceId": 57,
+        "field": "v4",
+        "schemaType": "Data",
+        "interpretedType": "OBB"
+      },
+      {
+        "instanceId": 60,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 62,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 63,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 64,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

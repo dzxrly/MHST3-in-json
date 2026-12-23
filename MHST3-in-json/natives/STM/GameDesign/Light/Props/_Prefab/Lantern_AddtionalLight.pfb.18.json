@@ -1,0 +1,1438 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 2,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        3
+      ],
+      "childObjectTableIndices": [
+        3,
+        8
+      ]
+    },
+    {
+      "objectTableIndex": 3,
+      "parentObjectTableIndex": 0,
+      "componentCount": 4,
+      "instanceId": 4,
+      "componentInstanceIds": [
+        5,
+        6,
+        7,
+        21
+      ],
+      "childObjectTableIndices": []
+    },
+    {
+      "objectTableIndex": 8,
+      "parentObjectTableIndex": 0,
+      "componentCount": 3,
+      "instanceId": 22,
+      "componentInstanceIds": [
+        23,
+        24,
+        38
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "Art/Light/Light_Assets/IES/IES_Lantern00.ies"
+  ],
+  "userdata": [],
+  "objectTable": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    21,
+    22,
+    23,
+    24,
+    38
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "Lantern_AddtionalLight",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.motion.ConstraintParent",
+      "classHash": "0xf53d7bfb",
+      "crc": "0xd226fb1a",
+      "fields": {
+        "Enabled": true,
+        "UpdateMode": 0,
+        "UpdateTiming": 1,
+        "v3": "00000000-0000-0000-0000-000000000000",
+        "v4": "",
+        "v5": "",
+        "v6": "",
+        "v7": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "v8": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "v9": 1,
+        "v10": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "Basic00_ToonPointLight",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.5,
+          "y": 1.2000000476837158,
+          "z": 0.30000001192092896
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "app.ToonPointLight",
+      "classHash": "0x9677ba4d",
+      "crc": "0x04687d64",
+      "fields": {
+        "v0": 1,
+        "_Light": 500.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "via.render.PointLight",
+      "classHash": "0xb4370344",
+      "crc": "0x1293f5a9",
+      "fields": {
+        "Enabled": true,
+        "v1": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v2": [
+          31,
+          0,
+          0,
+          0
+        ],
+        "v3": {
+          "x": 0.612500011920929,
+          "y": 0.8598541617393494,
+          "z": 1.0,
+          "w": 0.0
+        },
+        "v4": 0,
+        "v5": [
+          0,
+          0,
+          200,
+          69
+        ],
+        "v6": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v7": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v9": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v10": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "v11": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "v12": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "v13": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "v14": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "v15": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v16": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v17": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v18": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v19": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v20": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v21": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v22": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v23": 0,
+        "v24": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v25": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "Radius": 1.0,
+        "v27": [
+          10,
+          215,
+          35,
+          60
+        ],
+        "v28": [
+          0,
+          0,
+          192,
+          63
+        ],
+        "InfluenceRadiusTail": 1.0,
+        "UseCustomAttenuation": true,
+        "v31": "Linear",
+        "v32": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v33": [
+          111,
+          18,
+          131,
+          58
+        ],
+        "v34": "",
+        "v35": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v36": 0,
+        "v37": 0,
+        "v38": 0,
+        "v39": 0,
+        "v40": [
+          10,
+          215,
+          35,
+          61
+        ],
+        "v41": [
+          7,
+          0,
+          0,
+          0
+        ],
+        "v42": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v43": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v44": [
+          111,
+          18,
+          131,
+          59
+        ],
+        "v45": [
+          189,
+          55,
+          134,
+          53
+        ],
+        "v46": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v47": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v48": [
+          0,
+          0,
+          200,
+          66
+        ],
+        "v49": 0,
+        "v50": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "v51": "",
+        "v52": 0,
+        "v53": 1,
+        "v54": 0,
+        "v55": [
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "via.relib.light.LightActionDistanceAttenuation",
+      "classHash": "0xd0c4e2be",
+      "crc": "0x8cbf5b3d",
+      "fields": {
+        "IsDistanceAttenuation": false,
+        "EaseType": 0,
+        "NearFadeOutStartDistance": -1.0,
+        "NearFadeOutEndDistance": 1000.0,
+        "FadeOutStartDistance": -1.0,
+        "FadeOutEndDistance": 1000.0,
+        "IsImprovement": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "via.relib.light.LightActionKillComponent",
+      "classHash": "0x62c69976",
+      "crc": "0x5de3c4a4",
+      "fields": {
+        "IsUpdatePerFrame": true
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "via.relib.light.LightActionDistanceShadow",
+      "classHash": "0xec765be7",
+      "crc": "0x546c0b19",
+      "fields": {
+        "IsDistanceSwitchShadowEnable": false,
+        "ShadowSwitchtShadowEnableStartDistance": -1.0,
+        "ShadowSwitchtBackGroundShadowEnableStartDistance": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "via.relib.light.LightActionControlAOEfficiency",
+      "classHash": "0x8e4d5b79",
+      "crc": "0x7619c585",
+      "fields": {
+        "IsEnable": false,
+        "ShadowOffAOEfficiency": 1.0,
+        "ShadowOnAOEfficiency": 1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 12,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 13,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 14,
+      "class": "via.relib.light.LightDelayPlayer",
+      "classHash": "0x2f846015",
+      "crc": "0x1740fa9b",
+      "fields": {
+        "PowerOn": {
+          "refInstanceId": 12
+        },
+        "PowerOff": {
+          "refInstanceId": 13
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 15,
+      "class": "via.relib.light.LightBlinkUserCurvePlayer",
+      "classHash": "0x6c226040",
+      "crc": "0x4f85780b",
+      "fields": {
+        "BlinkUserCurve": "",
+        "_PlayType": 0,
+        "BlinkStartFrame": "Range(0, 0)",
+        "FrameScaleRange": "Range(1, 0)",
+        "IntensityScaleRange": "Range(1, 0)",
+        "IntensityRate": 1.0,
+        "LightColorCoef": 1.0,
+        "BlinklightColor": "FF000000",
+        "VolumetricScatteringIntensityCoef": 1.0,
+        "EmissiveColor": "FF000000",
+        "IsLoop": true,
+        "LightDelayPlayer": {
+          "refInstanceId": 14
+        },
+        "MaterialControllParamList": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 16,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 17,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 18,
+      "class": "via.relib.light.LightDelayPlayer",
+      "classHash": "0x2f846015",
+      "crc": "0x1740fa9b",
+      "fields": {
+        "PowerOn": {
+          "refInstanceId": 16
+        },
+        "PowerOff": {
+          "refInstanceId": 17
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 19,
+      "class": "via.relib.light.LightBlinkUserCurveVariationPlayer",
+      "classHash": "0x1d90e094",
+      "crc": "0x82609b1a",
+      "fields": {
+        "BlinkUserCurve": "",
+        "_PlayType": 0,
+        "IntensityRate": 1.0,
+        "LightColorCoef": 1.0,
+        "BlinklightColor": "FFFFFFFF",
+        "VolumetricScatteringIntensityCoef": 1.0,
+        "EmissiveColor": "FF000000",
+        "IsLoop": true,
+        "_VariationIndex": 0,
+        "VariationParamList": [],
+        "LightDelayPlayer": {
+          "refInstanceId": 18
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 20,
+      "class": "via.relib.light.TimelineUserCurvePlayer",
+      "classHash": "0x9cf4692c",
+      "crc": "0x763383c4",
+      "fields": {
+        "IsLoop": true,
+        "TimelineAnimationUserCurve": "",
+        "_TimelinePlayType": 0,
+        "RlinkRateStartAnimationFrame": 0.0,
+        "FrameScale": 1.0,
+        "MaterialControllParamList": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 21,
+      "class": "app.ToonAdditionalLightBehavior",
+      "classHash": "0x73e8180e",
+      "crc": "0xe806deb0",
+      "fields": {
+        "v0": 0,
+        "_LightActionUpdator": {
+          "refInstanceId": 8
+        },
+        "_DistanceAttenuation": {
+          "refInstanceId": 9
+        },
+        "_KillComponent": {
+          "refInstanceId": 10
+        },
+        "_LightActionDistanceShadow": {
+          "refInstanceId": 11
+        },
+        "MainPlayer": 0,
+        "GlobalParamIndex": -1,
+        "BlinkUserCurvePlayer": {
+          "refInstanceId": 15
+        },
+        "BlinkUserCurveVariationPlayer": {
+          "refInstanceId": 19
+        },
+        "TimelineAnimation": {
+          "refInstanceId": 20
+        },
+        "_EventIntensityRate": 1.0,
+        "_EventEmissiveRate": 1.0,
+        "_IsEventIntensityRate": false,
+        "_EventIdentifyName": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 22,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "Basic00_PointLight",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 23,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 1.100000023841858,
+          "z": 0.5
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 24,
+      "class": "via.render.PointLight",
+      "classHash": "0xb4370344",
+      "crc": "0x1293f5a9",
+      "fields": {
+        "Enabled": true,
+        "v1": [
+          0,
+          0,
+          22,
+          67
+        ],
+        "v2": [
+          31,
+          0,
+          0,
+          0
+        ],
+        "v3": {
+          "x": 0.24250000715255737,
+          "y": 0.6742749810218811,
+          "z": 1.0,
+          "w": 0.0
+        },
+        "v4": 0,
+        "v5": [
+          0,
+          0,
+          200,
+          69
+        ],
+        "v6": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v7": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v8": [
+          0,
+          0,
+          0,
+          63
+        ],
+        "v9": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v10": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "v11": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "v12": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "v13": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "v14": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "v15": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v16": [
+          0,
+          0,
+          128,
+          63
+        ],
+        "v17": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v18": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v19": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v20": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v21": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v22": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v23": 0,
+        "v24": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v25": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "Radius": 1.0,
+        "v27": [
+          10,
+          215,
+          35,
+          60
+        ],
+        "v28": [
+          0,
+          0,
+          160,
+          65
+        ],
+        "InfluenceRadiusTail": 1.0,
+        "UseCustomAttenuation": true,
+        "v31": "Quadratic",
+        "v32": [
+          0,
+          0,
+          160,
+          64
+        ],
+        "v33": [
+          221,
+          88,
+          198,
+          65
+        ],
+        "v34": "Art/Light/Light_Assets/IES/IES_Lantern00.ies",
+        "v35": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v36": 0,
+        "v37": 0,
+        "v38": 0,
+        "v39": 0,
+        "v40": [
+          10,
+          215,
+          35,
+          61
+        ],
+        "v41": [
+          7,
+          0,
+          0,
+          0
+        ],
+        "v42": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v43": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v44": [
+          10,
+          215,
+          35,
+          59
+        ],
+        "v45": [
+          130,
+          168,
+          251,
+          55
+        ],
+        "v46": [
+          82,
+          73,
+          157,
+          57
+        ],
+        "v47": [
+          205,
+          204,
+          204,
+          61
+        ],
+        "v48": [
+          0,
+          0,
+          200,
+          66
+        ],
+        "v49": 0,
+        "v50": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "v51": "",
+        "v52": 0,
+        "v53": 1,
+        "v54": 0,
+        "v55": [
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 25,
+      "class": "via.relib.light.LightActionDistanceAttenuation",
+      "classHash": "0xd0c4e2be",
+      "crc": "0x8cbf5b3d",
+      "fields": {
+        "IsDistanceAttenuation": false,
+        "EaseType": 0,
+        "NearFadeOutStartDistance": -1.0,
+        "NearFadeOutEndDistance": 1000.0,
+        "FadeOutStartDistance": -1.0,
+        "FadeOutEndDistance": 1000.0,
+        "IsImprovement": false
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 26,
+      "class": "via.relib.light.LightActionKillComponent",
+      "classHash": "0x62c69976",
+      "crc": "0x5de3c4a4",
+      "fields": {
+        "IsUpdatePerFrame": true
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 27,
+      "class": "via.relib.light.LightActionDistanceShadow",
+      "classHash": "0xec765be7",
+      "crc": "0x546c0b19",
+      "fields": {
+        "IsDistanceSwitchShadowEnable": false,
+        "ShadowSwitchtShadowEnableStartDistance": -1.0,
+        "ShadowSwitchtBackGroundShadowEnableStartDistance": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 28,
+      "class": "via.relib.light.LightActionControlAOEfficiency",
+      "classHash": "0x8e4d5b79",
+      "crc": "0x7619c585",
+      "fields": {
+        "IsEnable": false,
+        "ShadowOffAOEfficiency": 1.0,
+        "ShadowOnAOEfficiency": 1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 29,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 30,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 31,
+      "class": "via.relib.light.LightDelayPlayer",
+      "classHash": "0x2f846015",
+      "crc": "0x1740fa9b",
+      "fields": {
+        "PowerOn": {
+          "refInstanceId": 29
+        },
+        "PowerOff": {
+          "refInstanceId": 30
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 32,
+      "class": "via.relib.light.LightBlinkUserCurvePlayer",
+      "classHash": "0x6c226040",
+      "crc": "0x4f85780b",
+      "fields": {
+        "BlinkUserCurve": "",
+        "_PlayType": 0,
+        "BlinkStartFrame": "Range(0, 0)",
+        "FrameScaleRange": "Range(1, 0)",
+        "IntensityScaleRange": "Range(1, 0)",
+        "IntensityRate": 1.0,
+        "LightColorCoef": 1.0,
+        "BlinklightColor": "FF000000",
+        "VolumetricScatteringIntensityCoef": 1.0,
+        "EmissiveColor": "FF000000",
+        "IsLoop": true,
+        "LightDelayPlayer": {
+          "refInstanceId": 31
+        },
+        "MaterialControllParamList": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 33,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 34,
+      "class": "via.relib.light.LightDelayPlayer.DelayParam",
+      "classHash": "0x917c4788",
+      "crc": "0xd81f6040",
+      "fields": {
+        "EnableDelay": false,
+        "DelayUserCurve": "",
+        "_UseEmissiveDelayTracks": false,
+        "FrameScaleRange": "Range(1, 0)"
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 35,
+      "class": "via.relib.light.LightDelayPlayer",
+      "classHash": "0x2f846015",
+      "crc": "0x1740fa9b",
+      "fields": {
+        "PowerOn": {
+          "refInstanceId": 33
+        },
+        "PowerOff": {
+          "refInstanceId": 34
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 36,
+      "class": "via.relib.light.LightBlinkUserCurveVariationPlayer",
+      "classHash": "0x1d90e094",
+      "crc": "0x82609b1a",
+      "fields": {
+        "BlinkUserCurve": "",
+        "_PlayType": 0,
+        "IntensityRate": 1.0,
+        "LightColorCoef": 1.0,
+        "BlinklightColor": "FFFFFFFF",
+        "VolumetricScatteringIntensityCoef": 1.0,
+        "EmissiveColor": "FF000000",
+        "IsLoop": true,
+        "_VariationIndex": 0,
+        "VariationParamList": [],
+        "LightDelayPlayer": {
+          "refInstanceId": 35
+        }
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 37,
+      "class": "via.relib.light.TimelineUserCurvePlayer",
+      "classHash": "0x9cf4692c",
+      "crc": "0x763383c4",
+      "fields": {
+        "IsLoop": true,
+        "TimelineAnimationUserCurve": "",
+        "_TimelinePlayType": 0,
+        "RlinkRateStartAnimationFrame": 0.0,
+        "FrameScale": 1.0,
+        "MaterialControllParamList": []
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 38,
+      "class": "via.relib.light.ReLibLightBehavior",
+      "classHash": "0x3c58b4ff",
+      "crc": "0x65d1eb17",
+      "fields": {
+        "v0": 0,
+        "_LightActionUpdator": {
+          "refInstanceId": 25
+        },
+        "_DistanceAttenuation": {
+          "refInstanceId": 26
+        },
+        "_KillComponent": {
+          "refInstanceId": 27
+        },
+        "_LightActionDistanceShadow": {
+          "refInstanceId": 28
+        },
+        "MainPlayer": 0,
+        "GlobalParamIndex": -1,
+        "BlinkUserCurvePlayer": {
+          "refInstanceId": 32
+        },
+        "BlinkUserCurveVariationPlayer": {
+          "refInstanceId": 36
+        },
+        "TimelineAnimation": {
+          "refInstanceId": 37
+        },
+        "_EventIntensityRate": 1.0,
+        "_EventEmissiveRate": 1.0,
+        "_IsEventIntensityRate": false,
+        "_EventIdentifyName": ""
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 3,
+        "field": "v3",
+        "schemaType": "Data",
+        "interpretedType": "Guid"
+      },
+      {
+        "instanceId": 3,
+        "field": "v7",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 3,
+        "field": "v8",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 3,
+        "field": "v9",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 3,
+        "field": "v10",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 6,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v3",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 7,
+        "field": "v4",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v23",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v36",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v37",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v38",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v39",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v49",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v50",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 7,
+        "field": "v52",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v53",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 7,
+        "field": "v54",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 21,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v3",
+        "schemaType": "Data",
+        "interpretedType": "Vec4"
+      },
+      {
+        "instanceId": 24,
+        "field": "v4",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v23",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v36",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v37",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v38",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v39",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v49",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v50",
+        "schemaType": "Data",
+        "interpretedType": "Vec2"
+      },
+      {
+        "instanceId": 24,
+        "field": "v52",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v53",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 24,
+        "field": "v54",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 38,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}

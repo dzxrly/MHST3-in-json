@@ -1,0 +1,199 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 2,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2,
+        9
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/03_Sit_Job/021_Nurse/Male_Sit_Job_Nurse.motbank"
+  ],
+  "userdata": [
+    "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/03_Sit_Job/021_Nurse/Male_Sit_Job_Nurse_meb.user",
+    "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/03_Sit_Job/021_Nurse/Male_Sit_Job_Nurse_mcb.user"
+  ],
+  "objectTable": [
+    1,
+    2,
+    9
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "Male_St_Nurse",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "ace.user_data.MotionExtendBank",
+      "classHash": "0xf5aeceea",
+      "crc": "0x6f326c4c",
+      "fields": {},
+      "userdataPath": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/03_Sit_Job/021_Nurse/Male_Sit_Job_Nurse_meb.user"
+    },
+    {
+      "id": 4,
+      "class": "ace.user_data.MotionConnectBank",
+      "classHash": "0xd70db2dc",
+      "crc": "0x54bb7491",
+      "fields": {},
+      "userdataPath": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/03_Sit_Job/021_Nurse/Male_Sit_Job_Nurse_mcb.user"
+    },
+    {
+      "id": 5,
+      "class": "app.cMotionBankAssets",
+      "classHash": "0x9bb479ae",
+      "crc": "0x06bdd6de",
+      "fields": {
+        "_MotionBank": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/03_Sit_Job/021_Nurse/Male_Sit_Job_Nurse.motbank",
+        "_MotionExtendBank": {
+          "refInstanceId": 3
+        },
+        "_MotionConnectBank": {
+          "refInstanceId": 4
+        },
+        "_Order": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "app.cMotionBankAssets",
+      "classHash": "0x9bb479ae",
+      "crc": "0x06bdd6de",
+      "fields": {
+        "_MotionBank": "",
+        "_MotionExtendBank": {
+          "refInstanceId": 0
+        },
+        "_MotionConnectBank": {
+          "refInstanceId": 0
+        },
+        "_Order": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "app.cMotionBankAssets",
+      "classHash": "0x9bb479ae",
+      "crc": "0x06bdd6de",
+      "fields": {
+        "_MotionBank": "",
+        "_MotionExtendBank": {
+          "refInstanceId": 0
+        },
+        "_MotionConnectBank": {
+          "refInstanceId": 0
+        },
+        "_Order": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "app.cMotionBankAssets",
+      "classHash": "0x9bb479ae",
+      "crc": "0x06bdd6de",
+      "fields": {
+        "_MotionBank": "",
+        "_MotionExtendBank": {
+          "refInstanceId": 0
+        },
+        "_MotionConnectBank": {
+          "refInstanceId": 0
+        },
+        "_Order": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "app.NpcJobMotionListHolder",
+      "classHash": "0xef7eb0f5",
+      "crc": "0xbd5f776c",
+      "fields": {
+        "_JobMotionBank": {
+          "refInstanceId": 5
+        },
+        "_JobItemMotionBank": {
+          "refInstanceId": 6
+        },
+        "_JobItemMotionBank_2": {
+          "refInstanceId": 7
+        },
+        "_JobItemMotionBank_3": {
+          "refInstanceId": 8
+        }
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": []
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "_format": "mhws_pfb_v1",
+  "version": 18,
+  "gameObjects": [
+    {
+      "objectTableIndex": 0,
+      "parentObjectTableIndex": -1,
+      "componentCount": 1,
+      "instanceId": 1,
+      "componentInstanceIds": [
+        2
+      ],
+      "childObjectTableIndices": [
+        2
+      ]
+    },
+    {
+      "objectTableIndex": 2,
+      "parentObjectTableIndex": 0,
+      "componentCount": 6,
+      "instanceId": 3,
+      "componentInstanceIds": [
+        4,
+        5,
+        12,
+        14,
+        15,
+        16
+      ],
+      "childObjectTableIndices": [
+        9
+      ]
+    },
+    {
+      "objectTableIndex": 9,
+      "parentObjectTableIndex": 2,
+      "componentCount": 2,
+      "instanceId": 17,
+      "componentInstanceIds": [
+        18,
+        19
+      ],
+      "childObjectTableIndices": []
+    }
+  ],
+  "gameObjectReferences": [],
+  "resources": [
+    "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil"
+  ],
+  "userdata": [
+    "Sound/Resouce/snd_Container/cnt_stage/cnt_dg301/snd_cnt_dg301_amb.user"
+  ],
+  "objectTable": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "instances": [
+    {
+      "id": 0,
+      "class": "",
+      "classHash": "0x00000000",
+      "crc": "0x00000000",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 1,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "snd_prefab_cbms_dg301",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 2,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 3,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "zgn_SND_ZONE_DG301_AMB_SET_SANDSTORM_ROAD_ST_LP",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 4,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 5,
+      "class": "via.physics.ZoneGroup",
+      "classHash": "0xe7c98aff",
+      "crc": "0x32a6b908",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 6,
+      "class": "via.physics.CapsuleShape",
+      "classHash": "0x864a4a8e",
+      "crc": "0xc8a0bae9",
+      "fields": {
+        "v0": [
+          255,
+          255,
+          127,
+          127,
+          255,
+          255,
+          127,
+          127,
+          255,
+          255,
+          127,
+          127,
+          0,
+          0,
+          0,
+          0,
+          255,
+          255,
+          127,
+          255,
+          255,
+          255,
+          127,
+          255,
+          255,
+          255,
+          127,
+          255,
+          0,
+          0,
+          0,
+          0
+        ],
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          77,
+          181,
+          0,
+          67,
+          216,
+          79,
+          234,
+          194,
+          6,
+          231,
+          130,
+          195,
+          0,
+          0,
+          0,
+          0,
+          135,
+          166,
+          166,
+          66,
+          105,
+          24,
+          2,
+          195,
+          102,
+          216,
+          165,
+          195,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          72,
+          66,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 7,
+      "class": "via.physics.StaticCompoundShape.Instance",
+      "classHash": "0xb3ebfd02",
+      "crc": "0xc1a2bc99",
+      "fields": {
+        "Shape": {
+          "refInstanceId": 6
+        },
+        "MaskBits": 4294967295,
+        "Type": 0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 8,
+      "class": "via.physics.StaticCompoundShape",
+      "classHash": "0x14f90405",
+      "crc": "0x2f692a83",
+      "fields": {
+        "v0": [
+          255,
+          255,
+          127,
+          127,
+          255,
+          255,
+          127,
+          127,
+          255,
+          255,
+          127,
+          127,
+          0,
+          0,
+          0,
+          0,
+          255,
+          255,
+          127,
+          255,
+          255,
+          255,
+          127,
+          255,
+          255,
+          255,
+          127,
+          255,
+          0,
+          0,
+          0,
+          0
+        ],
+        "v1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "v2": [
+          [
+            7,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 9,
+      "class": "via.physics.FilterInfo",
+      "classHash": "0x0dd4a871",
+      "crc": "0xfdca9c46",
+      "fields": {
+        "v0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Group": 0,
+        "SubGroup": 0,
+        "IgnoreSubGroup": 0,
+        "MaskBits": 4294967295
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 10,
+      "class": "via.physics.UserData",
+      "classHash": "0xf767c93f",
+      "crc": "0x16593069",
+      "fields": {},
+      "userdataPath": null
+    },
+    {
+      "id": 11,
+      "class": "via.physics.Collider",
+      "classHash": "0x15d3b4ec",
+      "crc": "0xd3ef349d",
+      "fields": {
+        "v0": 1,
+        "v1": 1,
+        "v2": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "v3": [
+          9,
+          0,
+          0,
+          0
+        ],
+        "v4": [
+          10,
+          0,
+          0,
+          0
+        ],
+        "v5": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
+        "v6": "",
+        "v7": "",
+        "v8": ""
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 12,
+      "class": "via.physics.Colliders",
+      "classHash": "0x9ab154c4",
+      "crc": "0x78e9a853",
+      "fields": {
+        "Enabled": true,
+        "v1": 1,
+        "v2": [
+          ""
+        ],
+        "v3": 1,
+        "v4": [
+          [
+            11,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 13,
+      "class": "soundlib.SoundContainerListData",
+      "classHash": "0xc4af76a2",
+      "crc": "0x9b4a1c9f",
+      "fields": {},
+      "userdataPath": "Sound/Resouce/snd_Container/cnt_stage/cnt_dg301/snd_cnt_dg301_amb.user"
+    },
+    {
+      "id": 14,
+      "class": "soundlib.SoundContainer",
+      "classHash": "0x1f6d61a9",
+      "crc": "0xfb57576c",
+      "fields": {
+        "v0": 1,
+        "_GlobalContainerType": 4,
+        "_UserDataList": [
+          {
+            "refInstanceId": 13
+          }
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 15,
+      "class": "app.SoundGenerator",
+      "classHash": "0x4f64d7b8",
+      "crc": "0x6588fd7b",
+      "fields": {
+        "v0": 1,
+        "_TriggerIds": [
+          35581777
+        ],
+        "_StopTriggerIds": [],
+        "_PlayOnStart": true,
+        "_UpdateClosest": true,
+        "_FadeOutTime": 2500
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 16,
+      "class": "soundlib.SoundZoneGeneratorColliders",
+      "classHash": "0x196c1d9d",
+      "crc": "0x6832c03f",
+      "fields": {
+        "v0": 1
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 17,
+      "class": "via.GameObject",
+      "classHash": "0xc902a417",
+      "crc": "0xf24c1ee2",
+      "fields": {
+        "Name": "snd_pos",
+        "Tag": "",
+        "UpdateSelf": true,
+        "DrawSelf": true,
+        "TimeScale": -1.0
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 18,
+      "class": "via.Transform",
+      "classHash": "0xdfac3046",
+      "crc": "0x4fededa7",
+      "fields": {
+        "LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "ParentJoint": "",
+        "SameJointsConstraint": false,
+        "AbsoluteScaling": false,
+        "JointSegmentScale": false,
+        "JointFastLockScene": false,
+        "v8": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "userdataPath": null
+    },
+    {
+      "id": 19,
+      "class": "soundlib.SoundCapsule",
+      "classHash": "0x09d4871b",
+      "crc": "0x8890e24b",
+      "fields": {
+        "_Capsule": "Capsule(P1=<128.7082, -110, -261.80487>, P2=<79.19749, -125.96803, -320.37573>, R=0.25)"
+      },
+      "userdataPath": null
+    }
+  ],
+  "diagnostics": {
+    "nativeDataInference": false,
+    "interpretedFields": [
+      {
+        "instanceId": 11,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 11,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 12,
+        "field": "v1",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 12,
+        "field": "v3",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 14,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 15,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      },
+      {
+        "instanceId": 16,
+        "field": "v0",
+        "schemaType": "Data",
+        "interpretedType": "U8"
+      }
+    ]
+  }
+}
