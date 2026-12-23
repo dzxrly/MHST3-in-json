@@ -11,9 +11,10 @@ import argparse
 import json
 import sys
 
-from pyreuser3 import User3Exporter
 from pyreuser3.core import RSZ_MAGIC, USR_MAGIC
 from pyreuser3.rich_ui import get_console
+
+from user3_converter import MHST3Exporter
 
 
 def configure_utf8_stdio() -> None:
@@ -132,7 +133,7 @@ def run_export(argv: list[str] | None = None) -> None:
     # 再导出 `.user.3`。schema 与 il2cpp_dump 都必须由用户显式传入，
     # 这里不做任何自动查找，避免在多游戏项目中误用旧依赖文件。
     console.log("Exporting .user.3 files to JSON...")
-    exporter = User3Exporter(
+    exporter = MHST3Exporter(
         user3_root=args.input_dir,
         schema_dir=args.schema_path,
         output_root=args.output_dir,
@@ -146,6 +147,8 @@ def run_export(argv: list[str] | None = None) -> None:
     console.log(
         "Exported .user.3 files to JSON. Done:", json.dumps(result, ensure_ascii=False)
     )
+    if msg_result["failed"] > 0 or result["failed"] > 0:
+        raise SystemExit(1)
 
 
 def main() -> None:
@@ -159,7 +162,9 @@ def main() -> None:
         if argv[0] == "export":
             run_export(argv[1:])
             return
-        raise SystemExit(f"Unsupported command {argv[0]!r}; only 'export' is available.")
+        raise SystemExit(
+            f"Unsupported command {argv[0]!r}; only 'export' is available."
+        )
     run_export(argv)
 
 

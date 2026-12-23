@@ -2,13 +2,18 @@
 
 这个项目用于在 RE Engine 游戏的 `.user.3` 数据库文件和 JSON 之间互相转换。核心代码已经整理为可复用的 `pyreuser3` 软件包，方便在不同 RE Engine 游戏或其他项目中直接调用。
 
+> - `readable`：默认导出的只读 JSON 格式（后缀 `.user.3.json`），用于查阅与解析，不可封包。
+> - `repack`：可封包的完整实例表 JSON 格式（后缀 `.user.3.pack.json`），顶层声明 `_format: "re_user3_pack_v4"` 与 `_version: 4`。
+> - `_layout` / `_usr` / `_rsz`：`repack` 文档中记录原始 `.user.3` 物理容器布局与依赖表的元数据字段，修改数据时需原样保留。
+> - `_roots` / `_instances` / `ref_instance_id`：`repack` 文档中的根实例编号数组、稠密实例表（含 `"0"` 空槽位）和实例引用标记。
+
 当前能力：
 
-- `.user.3 -> JSON`：按 RE_RSZ 模板解析二进制数据库；
-- `JSON -> .user.3`：将本项目导出的 JSON 重新封回游戏可读取的 `.user.3`；
-- callback 修改流程：找到指定 `.user.3` 后，解析成完整实例表 JSON 传给 callback，由 callback 修改并返回，再自动封包到指定目录；
-- 本地 Web UI：`pyreuser3.web` 提供 `.user.3` 解包导出页面；根目录 `web.py` 复用它，并额外扩展当前项目专属的 `.msg.23` 转 JSON 页面；网页不提供封包功能；
-- CLI 批处理：`main.py export` 批量导出 `.user.3`，并可同时调用 `REMSG_Converter` 转换 `.msg.23`；
+- `.user.3 -> JSON`：按 RE_RSZ 模板解析二进制数据库；默认导出只读 `readable` `.user.3.json`，需要封包时通过 `python -m pyreuser3 export --json-format repack` 或库 API 导出 `.user.3.pack.json`；
+- `JSON -> .user.3`：通过 `python -m pyreuser3 pack` 或库 API，将 `repack` 格式 JSON 重新封回 `.user.3`；普通 `readable` `.user.3.json` 为只读格式，不能封包；
+- callback 修改流程：找到指定 `.user.3` 后，解析成 `repack` 完整实例表 JSON 传给 callback，由 callback 修改并返回，再自动封包到指定目录；
+- 本地 Web UI：`pyreuser3.web` 提供 `.user.3` 只读 `readable` 导出页面；根目录 `web.py` 复用它，并额外扩展当前项目专属的 `.msg.23` 转 JSON 页面；网页不提供封包功能；
+- CLI 批处理：`main.py export`（仅支持 `export`，可省略子命令）批量导出只读 `.user.3.json`，并调用 `REMSG_Converter` 子模块转换 `.msg.23`；`repack` 导出与封包由 `python -m pyreuser3` 提供；
 - Rich 批处理输出：底部固定显示当前进度条，上方滚动输出发现文件、开始处理、成功和失败等日志；
 - 可配置 magic：`user_magic` 和 `rsz_magic` 都可通过类参数或命令行参数覆盖，默认保留当前项目使用的值；
 - 显式依赖：不会自动寻找 `rsz*.json`、`il2cpp_dump.json` 或 `Enums_Internal.json`，调用方必须明确传入所需文件路径。
@@ -16,8 +21,9 @@
 ## 目录结构
 
 ```text
-main.py            # 命令行入口：export / pack，调用已安装的 pyreuser3
+main.py            # 命令行入口：仅 export（可省略子命令），调用已安装的 pyreuser3 与 msg_converter.py
 web.py             # 项目 Web 启动器：复用 pyreuser3.web，并额外提供 /msg
+user3_converter.py # 命令行和网页共用的 .user.3 导出器，处理非有限浮点数
 msg_converter.py   # .msg.23 转 JSON 的子模块包装
 REMSG_Converter/   # .msg.23 转换所需子模块
 requirements.txt   # 主项目依赖，包含 pyreuser3、chardet、mmh3
@@ -37,7 +43,7 @@ pip install -r requirements.txt
 如果只把 `pyreuser3` 当作库导入使用，可以直接安装 PyREUser3：
 
 ```bash
-pip install pyreuser3
+pip install "pyreuser3>=0.10.1"
 ```
 
 如果需要用 `main.py export` 或根目录 `web.py` 的 `/msg` 页面转换 `.msg.23`，还需要初始化子模块并安装 `REMSG_Converter` 的依赖：
@@ -111,7 +117,7 @@ xxx.msg.23.json
 Enums_Internal.json
 ```
 
-如果后续使用命令行或库 API 封包 `.user.3`，建议选择确实包含 `.user.3.json` 的目录或子目录；网页本身不提供封包任务。
+网页只导出供查阅的 `.user.3.json`。如需封包，请按下文的命令从原始 `.user.3` 导出 `repack` 文件。
 
 因为 `.user.3` 页面直接加载 Vue 3 和 TypeScript CDN，浏览器需要能访问这些 CDN；后端转换任务仍然只访问本机文件。`/msg` 页面使用内嵌脚本，不依赖额外前端库。
 
@@ -125,14 +131,16 @@ run_server(WebSettings(port=9000))
 
 ## 命令行使用
 
-`main.py` 支持两个子命令：
+根目录 `main.py` 仅支持 `export` 子命令（为了兼容旧用法，可省略 `export`），用于导出只读 `readable` `.user.3.json` 并同时转换输入目录中的 `.msg.23`；`main.py` 不支持 `pack`。
 
-- `export`：导出 `.user.3` 为 JSON，并同时尝试转换输入目录中的 `.msg.23`；
-- `pack`：将 `.user.3.json` 或普通 `.json` 封回 `.user.3`。
+`repack` 导出和封包使用已安装包的 CLI：
 
-为了兼容旧用法，不写子命令时默认等同于 `export`。
+- `python -m pyreuser3 export --json-format repack`：从原始 `.user.3` 导出可封包的 `.user.3.pack.json`（默认 `--json-format` 为 `readable`）；
+- `python -m pyreuser3 pack`：将 `repack` 格式 JSON 封回 `.user.3`。
 
 ### 导出 `.user.3` 为 JSON
+
+通过仓库入口导出只读 `.user.3.json` 和 `.msg.23.json`：
 
 ```bash
 python main.py export ^
@@ -174,24 +182,44 @@ python main.py export ^
 
 导出结果：
 
-- `abc.user.3 -> abc.user.3.json`
+- `abc.user.3 -> abc.user.3.json`（只读 `readable` 格式，不可封包）
 - `abc.msg.23 -> abc.msg.23.json`
 - 输出目录会保留输入目录的相对路径。
 
-### 将 JSON 封回 `.user.3`
+> `NaN` 表示非数值，`Infinity` 和 `-Infinity` 分别表示正无穷和负无穷。
+
+本项目的命令行和网页导出器把这些非有限浮点数写成 JSON 字符串，例如 `"NaN"`。这样严格遵循 JSON 规范的工具也能读取含这些值的文件。
+
+直接导出时，枚举表写入所选输出目录。仓库的 [convert.bat](../convert.bat) 将数据写入 `MHST3-in-json/natives/`，在两类文件全部转换成功后，把枚举表移到与 `natives/` 同级的 `MHST3-in-json/Enums_Internal.json`。任一文件转换失败时，`main.py` 会在汇总后返回非零退出码，批处理保留原有的同级枚举表。
+
+需要后续修改并封回时，请从原始 `.user.3`（支持 `*.user.3` 及 `*.user.3.*`）单独导出 `repack` JSON 到独立目录：
 
 ```bash
-python main.py pack ^
-  -j <JSON文件或JSON目录> ^
+python -m pyreuser3 export --json-format repack ^
+  -i <原始.user.3文件或目录> ^
+  -s <RE_RSZ模板.json> ^
+  -p <il2cpp_dump.json> ^
+  -o <repack输出目录>
+```
+
+该命令同样支持 `-d`、`-x`、`--user-magic` 和 `--rsz-magic`，会生成 `abc.user.3 -> abc.user.3.pack.json`（保留相对路径），并在输出目录写入 `Enums_Internal.json`。
+
+### 将 JSON 封回 `.user.3`
+
+请使用与 `repack` 导出相同的 RE_RSZ 模板，并将 `-o` 指向独立输出目录（避免覆盖原件）：
+
+```bash
+python -m pyreuser3 pack ^
+  -j <repack输出目录或.user.3.pack.json> ^
   -s <RE_RSZ模板.json> ^
   -o <user3输出目录>
 ```
 
-带枚举名反查的写法：
+带枚举名反查和经校验原生结构编码的写法：
 
 ```bash
-python main.py pack ^
-  -j "D:/json_out" ^
+python -m pyreuser3 pack ^
+  -j "D:/repack_out" ^
   -s "D:/schema/rsz_example.json" ^
   -o "D:/mod_natives" ^
   -p "D:/game/il2cpp_dump.json"
@@ -201,18 +229,19 @@ python main.py pack ^
 
 | 参数 | 必填 | 说明 |
 | --- | --- | --- |
-| `-j`, `--input-json` | 是 | 单个 JSON 文件或 JSON 根目录 |
-| `-s`, `--schema-path`, `--schema-dir` | 是 | RE_RSZ 模板 JSON 文件路径；必须显式传具体文件 |
-| `-o`, `--output-dir` | 是 | 封包后的 `.user.3` 输出根目录 |
-| `-p`, `--il2cpp-dump-path` | 否 | 用于枚举成员名反查；不传时仍可封包数值型枚举 |
+| `-j`, `--input-json` | 是 | 单个 `repack` JSON 文件或包含 `repack` 文档的目录（只读 `readable` `.user.3.json` 会被跳过或报错） |
+| `-s`, `--schema-path`, `--schema-dir` | 是 | RE_RSZ 模板 JSON 文件路径；必须显式传具体文件，且与导出时一致 |
+| `-o`, `--output-dir` | 是 | 封包后的 `.user.3` 独立输出根目录 |
+| `-p`, `--il2cpp-dump-path` | 否 | 用于枚举成员名反查和经校验的原生结构编码；不传时仍可封包数值型枚举与原始 `raw` 负载 |
 | `-x`, `--exclude-regex` | 否 | 排除 JSON 路径的正则，可重复传多次 |
 | `--user-magic` | 否 | 写入 `.user.3` 文件头的 magic，默认 `0x00525355` |
 | `--rsz-magic` | 否 | 写入 RSZ 块头的 magic，默认 `0x005A5352` |
 
 输出命名规则：
 
-- `xxx.user.3.json -> xxx.user.3`
-- `xxx.json -> xxx.user.3`
+- `xxx.user.3.pack.json -> xxx.user.3`
+- `xxx.user.3.*.pack.json -> xxx.user.3.*`
+- 顶层声明 `re_user3_pack_v4` 的 `xxx.user.3.json -> xxx.user.3`、`xxx.json -> xxx.user.3`
 - 输入目录会保持相对目录结构输出。
 
 ## 作为库调用
@@ -244,28 +273,43 @@ converter = REUser3Converter(
 ### 单文件和目录转换
 
 ```python
-# 单文件导出
+# 单文件只读导出（默认 readable，不可封包）
 converter.export_file(
-    "D:/game_dump/OtomonData.user.3",
-    "D:/json_out/OtomonData.user.3.json",
+    user3_path="D:/game_dump/OtomonData.user.3",
+    json_path="D:/json_out/OtomonData.user.3.json",
 )
 
-# 单文件封包
+# 单文件可封包导出（必须显式指定 repack）
+converter.export_file(
+    user3_path="D:/game_dump/OtomonData.user.3",
+    json_path="D:/repack_out/OtomonData.user.3.pack.json",
+    json_format="repack",
+)
+
+# 单文件封包（输入必须是 repack JSON）
 converter.pack_file(
-    "D:/json_out/OtomonData.user.3.json",
-    "D:/mod_natives/OtomonData.user.3",
+    json_path="D:/repack_out/OtomonData.user.3.pack.json",
+    user3_path="D:/mod_natives/OtomonData.user.3",
 )
 
-# 批量导出
+# 批量只读导出
 export_stats = converter.export_directory(
     user3_root="D:/game_dump/natives",
     output_root="D:/json_out",
     exclude_regexes=[r"(^|/)Voxel(/|$)"],
 )
 
-# 批量封包
+# 批量可封包导出
+repack_export_stats = converter.export_directory(
+    user3_root="D:/game_dump/natives",
+    output_root="D:/repack_out",
+    exclude_regexes=[r"(^|/)Voxel(/|$)"],
+    json_format="repack",
+)
+
+# 批量封包（仅处理 repack 文档）
 pack_stats = converter.pack_directory(
-    json_root="D:/json_out",
+    json_root="D:/repack_out",
     output_root="D:/mod_natives",
 )
 ```
@@ -278,30 +322,29 @@ pack_stats = converter.pack_directory(
 ### 直接解析或直接得到二进制
 
 ```python
-data = converter.parse_file("D:/game_dump/OtomonData.user.3")
+# 只读解析（readable，浮点数默认四舍五入到 4 位，不可传给 pack()）
+readable_data = converter.parse_file(
+    user3_path="D:/game_dump/OtomonData.user.3",
+    round_floats=True,
+)
 
-# 修改 data 后直接得到 .user.3 bytes
-binary = converter.pack(data)
+# 可封包解析（repack 完整实例表，不对浮点数做四舍五入）
+data = converter.parse_pack_file(user3_path="D:/game_dump/OtomonData.user.3")
+root = data["_instances"][str(data["_roots"][0])]["fields"]
+# 按实际导出的字段名修改 root（示例省略具体字段）
+binary = converter.pack(data=data)
 ```
 
-`parse_file(..., round_floats=True)` 默认会把浮点数四舍五入到 4 位，便于阅读。普通导出和 `parse_file()` 都保持 readable JSON 格式。
+也可通过 `converter.user3_to_json(user3_path=..., json_format="repack",)` 在内存中按格式选择返回 `readable` 或 `repack` 结构；`round_floats` 仅对 `readable` 生效。
 
-如果要修改后再封回，推荐使用完整实例表格式：
-
-```python
-data = converter.parse_pack_file("D:/game_dump/OtomonData.user.3")
-data["_instances"]["2"]["fields"]["_Value"] = 100
-binary = converter.pack(data)
-```
-
-完整实例表格式以 `_instances` 为真实数据源，`ref_instance_id` 表示跳转到同一个 `_instances` 编号，而不是“未解析数据”。
+`repack` 完整实例表格式以 `_instances` 为真实数据源，`ref_instance_id` 表示跳转到对应的 `_instances` 编号（`-1` 为原文件空引用哨兵）。修改非根实例时，请从导出的 `_instances` 或 `ref_instance_id` 中确认具体编号。
 
 ### callback 修改并自动封回
 
 `patch_file()` 会执行：
 
 1. 读取 `.user.3`；
-2. 解析为完整实例表 JSON；
+2. 解析为 `repack` 完整实例表 JSON；
 3. 调用你的 callback；
 4. 将 callback 返回的 JSON，或原地修改后的 JSON，封回 `.user.3`；
 5. 写入指定输出路径。
@@ -310,7 +353,8 @@ callback 可以接收一个参数：
 
 ```python
 def edit(data):
-    data["_instances"]["2"]["fields"]["_Value"] = 100
+    root = data["_instances"][str(data["_roots"][0])]["fields"]
+    root["_Value"] = 100
     return data
 ```
 
@@ -326,13 +370,13 @@ converter = REUser3Converter(
 )
 
 def edit_basic_param(data, source_path: Path):
-    root = data["_instances"]["1"]["fields"]
+    root = data["_instances"][str(data["_roots"][0])]["fields"]
     root["_BodyScale"] = 1.0
     return data
 
 converter.patch_file(
-    user3_path="D:/game_dump/natives/STM/GameDesign/Otomon/Ot0160_BasicParam.user.3",
-    output_path="D:/mod_natives/STM/GameDesign/Otomon/Ot0160_BasicParam.user.3",
+    user3_path="D:/game_dump/natives/STM/GameDesign/Otomon/Ot0160/XX/CommonData/Ot0160_BasicParam.user.3",
+    output_path="D:/mod_natives/STM/GameDesign/Otomon/Ot0160/XX/CommonData/Ot0160_BasicParam.user.3",
     callback=edit_basic_param,
 )
 ```
@@ -341,7 +385,8 @@ converter.patch_file(
 
 ```python
 def edit_in_place(data, source_path):
-    data["_instances"]["2"]["fields"]["_Flag"] = True
+    root = data["_instances"][str(data["_roots"][0])]["fields"]
+    root["_Flag"] = True
     # 返回 None 表示使用原地修改后的 data
 ```
 
@@ -353,7 +398,7 @@ def edit_in_place(data, source_path):
 stats = converter.patch_directory(
     user3_root="D:/game_dump/natives",
     output_root="D:/mod_natives",
-    include_regexes=[r"Ot0160_BasicParam\.user\.3$"],
+    include_regexes=[r"(^|/)Ot0160_BasicParam\.user\.3$"],
     exclude_regexes=[r"(^|/)Backup(/|$)"],
     callback=edit_basic_param,
 )
@@ -374,8 +419,9 @@ from pyreuser3 import User3Exporter, User3Packer
 exporter = User3Exporter(
     user3_root="D:/game_dump/natives",
     schema_dir="D:/schema/rsz_example.json",
-    output_root="D:/json_out",
+    output_root="D:/repack_out",
     il2cpp_dump_path="D:/game/il2cpp_dump.json",
+    json_format="repack",
 )
 exporter.run()
 
@@ -384,14 +430,17 @@ packer = User3Packer(
     il2cpp_dump_path="D:/game/il2cpp_dump.json",
     output_root="D:/mod_natives",
 )
-packer.pack_directory("D:/json_out", "D:/mod_natives")
+packer.pack_directory(
+    json_root="D:/repack_out",
+    output_root="D:/mod_natives",
+)
 ```
 
 注意：`schema_dir` 是历史参数名，现在实际含义是“显式 schema JSON 文件路径”，不能传目录。
 
 ## JSON 格式约定
 
-导出的 JSON 顶层通常是一个数组，每个元素是一个“类名包裹对象”：
+`readable`（默认导出的只读 `.user.3.json`）顶层通常是一个数组，每个元素是一个“类名包裹对象”，仅供阅读分析，不能传给封包器：
 
 ```json
 [
@@ -404,50 +453,23 @@ packer.pack_directory("D:/json_out", "D:/mod_natives")
 ]
 ```
 
-封包器支持的常见输入形式：
+> - `_source`：导出时记录源文件、magic、模板路径和各表计数的来源信息。
+> - `_unsupported`：记录当前写入器无法无损重建的原文件段；非空时封包会直接失败。
+> - `_warnings`：记录实验性布局、未解析实例或大定宽数组原始负载等提醒。
+> - `_raw_array_count` / `_raw_array_hex`：大型定宽数组在 `repack` 中保留的原始元素数与十六进制字节负载。
 
-- 顶层可以是对象或对象数组；
-- 类实例通常需要保留 `{ "完整类名": { ...字段... } }` 结构；
-- 对象引用可以保留导出的嵌套对象，也可以使用 `{ "ref_instance_id": 1 }`；
-- 枚举字段可以使用整数、`"0x10"` 这样的数字字符串、导出的 `"[16] MemberName"` 字符串；
-- 如果传入了 `il2cpp_dump_path`，部分枚举字段也可以直接使用成员名字符串；
-- 缺失字段会按字段类型写入默认值，例如 `False`、`0`、`0.0`、空字符串、空数组或空引用。
+封包器仅接受 `repack` 完整实例表格式，不接受 `readable` 的顶层数组、类名包裹节点或内嵌对象。顶层关键字段如下（请始终从原始 `.user.3` 导出后在原文件上修改，不要手写完整文档）：
 
-为了提高封回成功率，建议以本项目导出的 JSON 为基础修改，不要手写完整结构。
+- `_format: "re_user3_pack_v4"` 与 `_version: 4`：格式与版本标识；旧版或缺失该格式与版本的文档无法封包，必须从原始 `.user.3` 重新导出，以记录容器元数据并保留零长字符串与带终止符空字符串等编码语义。
+- `_layout`（`usr`、`rsz_header`、`rsz_version`、`rsz_reserved`）、`_usr`（`header_padding_hex`、`resources`、`userdata`、`info`）与 `_rsz`（`userdata`）：物理容器与依赖表元数据，封包时会严格校验，**必须原样保留**。
+- `_source`：来源信息；`_roots`：根实例编号数组；`_instances`：从 `"0"`（null 槽位）开始的稠密实例表。
+- `_unsupported`：非空时封包会拒绝写入；`_warnings`：提示实验性布局、未解析实例或保留为 `_raw_array_count` / `_raw_array_hex` 的大定宽数组。
 
-需要可靠封回时，`parse_pack_file()` 和 callback 修改流程会使用完整实例表格式：
+修改 `repack` 字段时的常见规则：
 
-```json
-{
-  "_format": "re_user3_pack_v1",
-  "_roots": [1],
-  "_unsupported": [],
-  "_instances": {
-    "0": {
-      "_class": null,
-      "_kind": "null"
-    },
-    "1": {
-      "_class": "app.user_data.SomeClass",
-      "_hash": "0x12345678",
-      "_crc": "0x9abcdef0",
-      "fields": {
-        "_Child": {
-          "ref_instance_id": 2
-        }
-      }
-    },
-    "2": {
-      "_class": "app.user_data.ChildClass",
-      "fields": {
-        "_Value": 100
-      }
-    }
-  }
-}
-```
-
-这种格式下，封包器会校验 `_roots` 和所有 `ref_instance_id` 是否存在于 `_instances`，并拒绝会被静默忽略的未知字段。如果原文件包含当前写入器还不能重建的资源表或 userdata 表，`_unsupported` 会记录原因，封包时会明确失败而不是静默丢数据。
+- 对象引用必须使用 `{"ref_instance_id": <整数>}`（禁止额外键或内嵌对象；`-1` 仅作原文件空引用哨兵原样保留）。
+- 枚举字段可以使用整数、`"0x10"` 这样的数字字符串、`"[16] MemberName"` 标签字符串；传入 `il2cpp_dump_path` 时也支持成员名字符串（位掩码枚举支持成员列表）。
+- 缺失字段会按字段类型写入默认值，但封包器会拒绝会被静默忽略的未知字段，并校验 `_roots` 与所有 `ref_instance_id`。
 
 ## magic 配置
 
@@ -463,7 +485,9 @@ RSZ_MAGIC = 0x005A5352
 ```bash
 python main.py export -i <输入> -s <模板.json> -o <输出> -p <il2cpp_dump.json> --user-magic 0x00525355 --rsz-magic 0x005A5352
 
-python main.py pack -j <JSON> -s <模板.json> -o <输出> --user-magic 0x00525355 --rsz-magic 0x005A5352
+python -m pyreuser3 export --json-format repack -i <输入> -s <模板.json> -p <il2cpp_dump.json> -o <repack输出> --user-magic 0x00525355 --rsz-magic 0x005A5352
+
+python -m pyreuser3 pack -j <repack JSON> -s <模板.json> -o <输出> --user-magic 0x00525355 --rsz-magic 0x005A5352
 ```
 
 也可以在库调用时覆盖：
@@ -491,11 +515,11 @@ converter = REUser3Converter(
 
 ### 封包时一定要传 `il2cpp_dump.json` 吗？
 
-不一定。封包器可以只根据 JSON 中的数值写回枚举。但如果 JSON 中使用了枚举成员名，建议传 `-p/--il2cpp-dump-path`，这样可以进行成员名反查。
+不一定。封包器可以只根据 JSON 中的数值或原始 `raw` 负载写回字段。但如果 JSON 中使用了枚举成员名，或需要经校验的原生结构编码，建议传 `-p/--il2cpp-dump-path`。
 
-### 为什么批量封包目录里没有 `.user.3.json` 也会处理 `.json`？
+### 批量封包目录会扫描哪些 JSON 文件？
 
-`User3Packer.pack_directory()` 会优先搜索 `*.user.3.json`。如果找不到，再退回搜索普通 `*.json`，并输出为同名 `.user.3`。
+`User3Packer.pack_directory()` 只收集 `repack` 文档：包括 `*.user.3.pack.json`（及 `*.user.3.*.pack.json`），以及其他顶层声明 `_format == "re_user3_pack_v4"` 且 `_instances` 为对象的 `*.json` 文件。普通只读 `readable` 的 `*.user.3.json` 不会被选中，直接传入 `pack_file()` 或 `pack()` 也会报错。
 
 ### 这个库能兼容所有 RE Engine 游戏吗？
 

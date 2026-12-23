@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any, Callable, Sequence
 from urllib.parse import urlparse
 
+from pyreuser3.core import RSZ_MAGIC, USR_MAGIC
 from pyreuser3.web.handler import make_handler
 from pyreuser3.web.jobs import JobStore
 from pyreuser3.web.runners import ConversionRunners
@@ -205,6 +206,86 @@ MSG_PAGE = r"""<!doctype html>
 LogFn = Callable[[str], None]
 
 
+class MHST3ConversionRunners(ConversionRunners):
+    """上游 run_export 在方法内固定了导出器，这里改用项目的导出器。"""
+
+    def run_export(self, payload: dict[str, Any], log: LogFn) -> dict[str, Any]:
+        input_dir = self._path_value(
+            payload=payload,
+            key="inputDir",
+            label="input path",
+        )
+        schema_path = self._path_value(
+            payload=payload,
+            key="schemaPath",
+            label="schema path",
+        )
+        output_dir = self._path_value(
+            payload=payload,
+            key="outputDir",
+            label="output directory",
+        )
+        il2cpp_dump_path = self._path_value(
+            payload=payload,
+            key="il2cppDumpPath",
+            label="il2cpp_dump.json",
+        )
+        exclude_regexes = self._exclude_regexes(payload=payload)
+        tree_depth = self._tree_depth(payload=payload)
+        user_magic = self._magic(
+            payload=payload,
+            key="userMagic",
+            default=USR_MAGIC,
+        )
+        rsz_magic = self._magic(
+            payload=payload,
+            key="rszMagic",
+            default=RSZ_MAGIC,
+        )
+
+        self._ensure_existing_path(
+            path=input_dir,
+            label="input path",
+        )
+        self._ensure_existing_file(
+            path=schema_path,
+            label="schema path",
+        )
+        self._ensure_existing_file(
+            path=il2cpp_dump_path,
+            label="il2cpp_dump.json",
+        )
+
+        log(f"Input: {input_dir}")
+        log(f"Schema: {schema_path}")
+        log(f"Output: {output_dir}")
+        log(f"Tree depth: {tree_depth}")
+        if exclude_regexes:
+            log(f"Exclude regexes: {len(exclude_regexes)}")
+
+        from user3_converter import MHST3Exporter
+
+        log("Starting .user.3 export.")
+        exporter = MHST3Exporter(
+            user3_root=input_dir,
+            schema_dir=schema_path,
+            output_root=output_dir,
+            tree_depth=tree_depth,
+            exclude_regexes=exclude_regexes,
+            il2cpp_dump_path=il2cpp_dump_path,
+            user_magic=user_magic,
+            rsz_magic=rsz_magic,
+            json_format="readable",
+        )
+        result = exporter.run()
+        summary = json.dumps(
+            obj=result,
+            ensure_ascii=False,
+        )
+        log(f".user.3 export complete: {summary}")
+        return {"user3": result, "outputDir": str(output_dir), "treeDepth": tree_depth}
+
+
 class MsgConversionRunner:
     """把 MSG 页面提交的参数转换为 `MsgConverter` 调用。"""
 
@@ -338,7 +419,7 @@ def run_project_server(settings: WebSettings) -> None:
     # 根目录只用于定位项目内的 REMSG_Converter；用户输入路径必须自行选择。
     settings = settings.with_resolved_root()
     jobs = JobStore(max_jobs=settings.max_jobs)
-    user3_runner = ConversionRunners(settings.root_dir)
+    user3_runner = MHST3ConversionRunners(root_dir=settings.root_dir)
     msg_runner = MsgConversionRunner(settings.root_dir)
     handler = make_project_handler(settings, jobs, user3_runner, msg_runner)
 
