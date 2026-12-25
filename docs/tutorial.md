@@ -117,13 +117,15 @@ python .\non-native-dumper.py --out_postfix="mhst3" --natives_path=".\native_lay
 
 ## 2 执行本仓库代码
 
-当前仓库已经从单脚本导出工具整理为通用库：核心代码位于PyREUser3 软件包，命令行入口仍然是[main.py](../main.py)。旧教程中提到的
-`user3_exporter.py`已经移除，新项目请统一使用`pyreuser3`。
+仓库的命令行入口是 [main.py](../main.py)，它调用 PyREUser3 0.10.2 解析 `.user.3`。
 
 > - `readable`：默认导出的只读 JSON 格式（后缀 `.user.3.json`），用于查阅，不可封包。
-> - `repack`：可封包的完整实例表 JSON 格式（后缀 `.user.3.pack.json`），顶层声明 `_format: "re_user3_pack_v4"` 与 `_version: 4`。
-> - `_layout` / `_usr` / `_rsz`：`repack` 文档中记录原始 `.user.3` 物理容器布局与依赖表的元数据字段，修改时需原样保留。
+> - `repack`：可封包的完整实例表 JSON 格式（后缀 `.user.3.pack.json`），顶层声明 `_format: "re_user3_pack_v5"` 与整数 `_version: 5`。
+> - `RSZ`：`.user.3` 内嵌的序列化数据块；`_version` 是 `repack` JSON 格式版本，`_layout.rsz_version` 才是原文件 `RSZ` 二进制头的实际版本号。
+> - `_layout` / `_usr` / `_rsz`：`repack` 文档中记录原始 `.user.3` 物理容器布局与依赖表的元数据字段。修改时须保留 `_layout`、`_usr.header_padding_hex`、`_usr.userdata`、`_usr.info` 和 `_rsz.userdata` 不变；新增或修改非空 `Resource` 路径时，须在 `_usr.resources` 中登记。
 > - `_roots` / `_instances`：`repack` 文档中的根实例编号数组与稠密实例表（回调和读取根对象字段时使用）。
+> - `raw` 字段用十六进制字符串保存原始字节。
+> - `NaN`：表示非数值；`Infinity` 和 `-Infinity` 分别表示正无穷和负无穷。
 
 新的执行逻辑有四个重点：
 
@@ -169,7 +171,7 @@ pip install -r requirements.txt
 如果你只想在自己的脚本里导入`pyreuser3`，也可以只安装 PyREUser3：
 
 ```bash
-pip install "pyreuser3>=0.10.1"
+pip install "pyreuser3==0.10.2"
 ```
 
 如果需要让`main.py export`同时转换`.msg.23`，还需要安装`REMSG_Converter`子模块依赖：
@@ -182,7 +184,7 @@ pip install -r REMSG_Converter/requirements.txt
 
 `main.py` 仅提供 `export`（可省略子命令），会递归扫描输入目录并输出只读 `readable` 格式：
 
-- `.user.3` 由 [项目导出器](../user3_converter.py) 调用 PyREUser3 解析，输出同名的 `.user.3.json` 文件，供阅读和分析。
+- `.user.3` 由 `main.py` 直接调用已安装的 `pyreuser3`（`User3Exporter`）解析，输出同名的 `.user.3.json` 文件，供阅读和分析；非有限浮点数（`NaN`、`Infinity`、`-Infinity`）保留为 `raw` 十六进制字节对象，不再写成 `"NaN"` 字符串。
 - `.msg.23`由`msg_converter.py`调用`REMSG_Converter`转换为同名`.msg.23.json`；
 - 输出目录会按输入目录的相对路径还原结构。
 
@@ -203,7 +205,7 @@ python main.py -i <解包后的数据根目录> -s <RE_RSZ模板.json> -o <JSON�
 常用参数：
 
 - `-i`/`--input-dir`：解包后的数据根目录或单个输入文件；
-- `-s`/`--schema-path`/`--schema-dir`：RE_RSZ模板JSON文件路径，必须是具体文件，不能传目录；
+- `-s`/`--schema-path`：RE_RSZ模板JSON文件路径，必须是具体文件，不能传目录（`--schema-dir`已移除）；
 - `-o`/`--output-dir`：JSON输出目录；
 - `-p`/`--il2cpp-dump-path`：`il2cpp_dump.json`路径，导出时必填；
 - `-d`/`--tree-depth`：对象树展开深度，默认`auto`；
@@ -225,7 +227,7 @@ python -m pyreuser3 export --json-format repack ^
   -o <repack输出目录>
 ```
 
-2. 按需修改 `.user.3.pack.json` 中 `_instances` 下的字段值（保持 `_format: "re_user3_pack_v4"`、`_version: 4` 及 `_layout`、`_usr`、`_rsz` 原样不变；旧版 pack JSON 须从原始 `.user.3` 重新导出），再封回 `.user.3`：
+2. 在新导出的 `.user.3.pack.json` 中修改 `_instances` 下的字段值，保留原有版本和布局信息。如果引入新的非空资源路径，请同时在 `_usr.resources` 中登记。已有旧版修改时，也应将修改应用到这份新文档。然后执行封包命令。
 
 ```bash
 python -m pyreuser3 pack ^
@@ -239,9 +241,9 @@ python -m pyreuser3 pack ^
 
 输出命名规则：
 
-- `xxx.user.3.pack.json -> xxx.user.3`（目录扫描也会识别顶层声明 `re_user3_pack_v4` 且含 `_instances` 对象的 `.json`，但跳过只读 `.user.3.json`）
+- `xxx.user.3.pack.json -> xxx.user.3`
 - `xxx.user.3.*.pack.json -> xxx.user.3.*`
-- 输入目录会保持相对目录结构输出。
+- 批量封包保留相对目录结构，跳过只读 JSON。封包器会逐个校验候选文件是否符合第 5 版格式，详见[使用手册](./usage.md#批量封包目录会扫描哪些-json-文件)。
 
 ### 2.5 在其他项目中快速调用
 
@@ -271,6 +273,8 @@ converter.pack_file(
     user3_path="D:/mod_natives/OtomonData.user.3",
 )
 ```
+
+`REUser3Converter` 与底层类 `User3Exporter`、`User3Packer` 均使用 `schema_path`（`schema_dir` 已移除）；`REUser3Converter` 的 `user_magic` 和 `rsz_magic` 为仅限关键字参数。
 
 如果想在找到指定`.user.3`后直接修改JSON并自动封回，可以使用callback工作流（传入的 `data` 为 `repack` 完整实例表）：
 

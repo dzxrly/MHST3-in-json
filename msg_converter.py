@@ -23,7 +23,8 @@ class MsgConverter:
         self,
         input_root: str | Path,
         output_root: str | Path,
-        converter_root: str | Path = "REMSG_Converter",
+        converter_root: str | Path = Path(__file__).resolve().parent
+        / "REMSG_Converter",
         exclude_regexes: list[str] | None = None,
     ):
         """初始化消息转换器。

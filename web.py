@@ -13,7 +13,6 @@ from pathlib import Path
 from typing import Any, Callable, Sequence
 from urllib.parse import urlparse
 
-from pyreuser3.core import RSZ_MAGIC, USR_MAGIC
 from pyreuser3.web.handler import make_handler
 from pyreuser3.web.jobs import JobStore
 from pyreuser3.web.runners import ConversionRunners
@@ -206,102 +205,29 @@ MSG_PAGE = r"""<!doctype html>
 LogFn = Callable[[str], None]
 
 
-class MHST3ConversionRunners(ConversionRunners):
-    """上游 run_export 在方法内固定了导出器，这里改用项目的导出器。"""
-
-    def run_export(self, payload: dict[str, Any], log: LogFn) -> dict[str, Any]:
-        input_dir = self._path_value(
-            payload=payload,
-            key="inputDir",
-            label="input path",
-        )
-        schema_path = self._path_value(
-            payload=payload,
-            key="schemaPath",
-            label="schema path",
-        )
-        output_dir = self._path_value(
-            payload=payload,
-            key="outputDir",
-            label="output directory",
-        )
-        il2cpp_dump_path = self._path_value(
-            payload=payload,
-            key="il2cppDumpPath",
-            label="il2cpp_dump.json",
-        )
-        exclude_regexes = self._exclude_regexes(payload=payload)
-        tree_depth = self._tree_depth(payload=payload)
-        user_magic = self._magic(
-            payload=payload,
-            key="userMagic",
-            default=USR_MAGIC,
-        )
-        rsz_magic = self._magic(
-            payload=payload,
-            key="rszMagic",
-            default=RSZ_MAGIC,
-        )
-
-        self._ensure_existing_path(
-            path=input_dir,
-            label="input path",
-        )
-        self._ensure_existing_file(
-            path=schema_path,
-            label="schema path",
-        )
-        self._ensure_existing_file(
-            path=il2cpp_dump_path,
-            label="il2cpp_dump.json",
-        )
-
-        log(f"Input: {input_dir}")
-        log(f"Schema: {schema_path}")
-        log(f"Output: {output_dir}")
-        log(f"Tree depth: {tree_depth}")
-        if exclude_regexes:
-            log(f"Exclude regexes: {len(exclude_regexes)}")
-
-        from user3_converter import MHST3Exporter
-
-        log("Starting .user.3 export.")
-        exporter = MHST3Exporter(
-            user3_root=input_dir,
-            schema_dir=schema_path,
-            output_root=output_dir,
-            tree_depth=tree_depth,
-            exclude_regexes=exclude_regexes,
-            il2cpp_dump_path=il2cpp_dump_path,
-            user_magic=user_magic,
-            rsz_magic=rsz_magic,
-            json_format="readable",
-        )
-        result = exporter.run()
-        summary = json.dumps(
-            obj=result,
-            ensure_ascii=False,
-        )
-        log(f".user.3 export complete: {summary}")
-        return {"user3": result, "outputDir": str(output_dir), "treeDepth": tree_depth}
-
-
 class MsgConversionRunner:
     """把 MSG 页面提交的参数转换为 `MsgConverter` 调用。"""
-
-    def __init__(self, root_dir: str | Path) -> None:
-        """保存项目脚本定位 REMSG_Converter 所需的根目录。"""
-        self.root_dir = Path(root_dir).expanduser().resolve()
 
     def run_export(self, payload: dict[str, Any], log: LogFn) -> dict[str, Any]:
         """执行 `.msg.23` 到 JSON 的转换任务。"""
         # Web 端只负责解析路径和提交任务，实际转换仍复用根目录现有包装器。
-        input_root = self._path_value(payload, "inputRoot", "输入目录或文件")
-        output_root = self._path_value(payload, "outputRoot", "JSON 输出目录")
-        exclude_regexes = self._exclude_regexes(payload)
+        input_root = self._path_value(
+            payload=payload,
+            key="inputRoot",
+            label="输入目录或文件",
+        )
+        output_root = self._path_value(
+            payload=payload,
+            key="outputRoot",
+            label="JSON 输出目录",
+        )
+        exclude_regexes = self._exclude_regexes(payload=payload)
 
         # 输出目录不做清空处理；MsgConverter 会按需创建并覆盖同名输出文件。
-        self._ensure_existing_path(input_root, "输入目录或文件")
+        self._ensure_existing_path(
+            path=input_root,
+            label="输入目录或文件",
+        )
 
         log(f"输入：{input_root}")
         log(f"输出：{output_root}")
@@ -314,16 +240,25 @@ class MsgConversionRunner:
         converter = MsgConverter(
             input_root=input_root,
             output_root=output_root,
-            converter_root=self.root_dir / "REMSG_Converter",
             exclude_regexes=exclude_regexes,
         )
         result = converter.run()
-        log(f".msg.23 转换完成：{json.dumps(result, ensure_ascii=False)}")
+        summary = json.dumps(
+            obj=result,
+            ensure_ascii=False,
+        )
+        log(f".msg.23 转换完成：{summary}")
         return {"msg": result, "outputDir": str(output_root)}
 
     def _path_value(self, payload: dict[str, Any], key: str, label: str) -> Path:
         """读取必填路径，并要求用户通过选择按钮提供绝对路径。"""
-        path = Path(self._text_value(payload, key, label)).expanduser()
+        path = Path(
+            self._text_value(
+                payload=payload,
+                key=key,
+                label=label,
+            )
+        ).expanduser()
         if not path.is_absolute():
             raise ValueError(f"{label}必须通过选择按钮提供绝对路径")
         return path
@@ -348,8 +283,14 @@ class MsgConversionRunner:
     @staticmethod
     def _exclude_regexes(payload: dict[str, Any]) -> list[str]:
         """解析排除正则，文本域中每一行视为一条正则。"""
-        raw = payload.get("excludeRegexes", "")
-        if isinstance(raw, list):
+        raw = payload.get(
+            "excludeRegexes",
+            "",
+        )
+        if isinstance(
+            raw,
+            list,
+        ):
             return [str(item).strip() for item in raw if str(item).strip()]
         return [line.strip() for line in str(raw).splitlines() if line.strip()]
 
@@ -360,53 +301,53 @@ class ReusableThreadingHTTPServer(ThreadingHTTPServer):
     allow_reuse_address = True
 
 
-def make_project_handler(
-    settings: WebSettings,
-    jobs: JobStore,
-    user3_runner: ConversionRunners,
-    msg_runner: MsgConversionRunner,
-) -> type[BaseHTTPRequestHandler]:
+def make_project_handler(jobs: JobStore) -> type[BaseHTTPRequestHandler]:
     """创建同时支持 User3 页面和 MSG 页面请求的处理类。"""
-    base_handler = make_handler(settings, jobs, user3_runner)
+    base_handler = make_handler(
+        jobs=jobs,
+        runners=ConversionRunners(),
+    )
+    msg_runner = MsgConversionRunner()
 
     class ProjectWebHandler(base_handler):
         """根目录脚本专属的 Web 处理器。"""
 
         def do_GET(self) -> None:
             """在库内路由之外，额外提供 `/msg` 页面。"""
-            path = urlparse(self.path).path
-            if path == "/msg":
-                self._send_html(MSG_PAGE)
-                return
-            if path == "/api/jobs":
-                # 库内 Vue 页面只显示 .user.3 导出任务。这里过滤掉 msg
-                # 任务，避免主页面混入项目扩展任务。
-                visible_jobs = [job for job in jobs.list_jobs() if job.kind == "export"]
-                self._send_json(
-                    200,
-                    {
-                        "jobs": [
-                            jobs.serialize(job, include_logs=False)
-                            for job in visible_jobs
-                        ],
-                        "rootDir": str(settings.root_dir),
-                    },
-                )
+            if urlparse(url=self.path).path == "/msg":
+                self._send_html(html=MSG_PAGE)
                 return
             super().do_GET()
 
+        def _handle_jobs(self) -> None:
+            """主页只列出 User3 任务，单个任务的详情仍由上游提供。"""
+            visible_jobs = [
+                jobs.serialize(job=job)
+                for job in jobs.list_jobs()
+                if job.kind == "export"
+            ]
+            self._send_json(
+                status=200,
+                payload={"jobs": visible_jobs},
+            )
+
         def do_POST(self) -> None:
             """在库内 API 之外，额外提供 MSG 转换任务提交接口。"""
-            path = urlparse(self.path).path
-            if path == "/api/msg/export":
+            if urlparse(url=self.path).path == "/api/msg/export":
                 try:
-                    payload = self._read_json()
-                    job = jobs.start("msg", payload, msg_runner.run_export)
-                    self._send_json(202, {"jobId": job.id})
+                    job = jobs.start(
+                        kind="msg",
+                        payload=self._read_json(),
+                        runner=msg_runner.run_export,
+                    )
+                    self._send_json(
+                        status=202,
+                        payload={"jobId": job.id},
+                    )
                 except Exception as exc:
                     self._send_json(
-                        400,
-                        {"error": f"{exc.__class__.__name__}: {exc}"},
+                        status=400,
+                        payload={"error": f"{exc.__class__.__name__}: {exc}"},
                     )
                 return
             super().do_POST()
@@ -416,18 +357,14 @@ def make_project_handler(
 
 def run_project_server(settings: WebSettings) -> None:
     """启动包含 `.user.3` 和 `.msg.23` 两套页面的项目 Web 服务。"""
-    # 根目录只用于定位项目内的 REMSG_Converter；用户输入路径必须自行选择。
-    settings = settings.with_resolved_root()
     jobs = JobStore(max_jobs=settings.max_jobs)
-    user3_runner = MHST3ConversionRunners(root_dir=settings.root_dir)
-    msg_runner = MsgConversionRunner(settings.root_dir)
-    handler = make_project_handler(settings, jobs, user3_runner, msg_runner)
-
-    server = ReusableThreadingHTTPServer((settings.host, settings.port), handler)
+    server = ReusableThreadingHTTPServer(
+        server_address=(settings.host, settings.port),
+        RequestHandlerClass=make_project_handler(jobs=jobs),
+    )
     url = f"http://{settings.host}:{settings.port}/"
     print(f"RE User3 JSON Web 正在运行：{url}")
     print(f"MSG 转换页面：{url}msg")
-    print("网页路径不会自动使用项目根目录，请在页面中手动选择。")
     print("按 Ctrl+C 停止服务。")
     try:
         server.serve_forever()
@@ -440,30 +377,33 @@ def run_project_server(settings: WebSettings) -> None:
 def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     """解析项目 Web 服务命令行参数。"""
     parser = argparse.ArgumentParser(description="启动项目本地 Web UI。")
-    parser.add_argument("--host", default="127.0.0.1", help="监听主机。")
-    parser.add_argument("--port", type=int, default=8765, help="监听端口。")
     parser.add_argument(
-        "--root-dir",
-        default=str(Path.cwd()),
-        help="兼容配置；网页路径仍需通过选择按钮提供绝对路径。",
+        "--host",
+        default=WebSettings.host,
+        help="监听主机。",
+    )
+    parser.add_argument(
+        "--port",
+        type=int,
+        default=WebSettings.port,
+        help="监听端口。",
     )
     parser.add_argument(
         "--max-jobs",
         type=int,
-        default=50,
+        default=WebSettings.max_jobs,
         help="内存中保留的最大任务数量。",
     )
-    return parser.parse_args(argv)
+    return parser.parse_args(args=argv)
 
 
 def main(argv: Sequence[str] | None = None) -> None:
     """命令行入口。"""
-    args = parse_args(argv)
+    args = parse_args(argv=argv)
     run_project_server(
-        WebSettings(
+        settings=WebSettings(
             host=args.host,
             port=args.port,
-            root_dir=Path(args.root_dir),
             max_jobs=args.max_jobs,
         )
     )

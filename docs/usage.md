@@ -3,9 +3,11 @@
 这个项目用于在 RE Engine 游戏的 `.user.3` 数据库文件和 JSON 之间互相转换。核心代码已经整理为可复用的 `pyreuser3` 软件包，方便在不同 RE Engine 游戏或其他项目中直接调用。
 
 > - `readable`：默认导出的只读 JSON 格式（后缀 `.user.3.json`），用于查阅与解析，不可封包。
-> - `repack`：可封包的完整实例表 JSON 格式（后缀 `.user.3.pack.json`），顶层声明 `_format: "re_user3_pack_v4"` 与 `_version: 4`。
-> - `_layout` / `_usr` / `_rsz`：`repack` 文档中记录原始 `.user.3` 物理容器布局与依赖表的元数据字段，修改数据时需原样保留。
+> - `repack`：可封包的完整实例表 JSON 格式（后缀 `.user.3.pack.json`），顶层声明 `_format: "re_user3_pack_v5"` 与整数 `_version: 5`。
+> - `RSZ`：`.user.3` 内嵌的序列化数据块；`_version` 是 `repack` JSON 格式版本，`_layout.rsz_version` 才是原文件 `RSZ` 二进制头的实际版本号。
+> - `_layout` / `_usr` / `_rsz`：`repack` 文档中记录原始 `.user.3` 物理容器布局与依赖表的元数据字段。修改数据时须保留 `_layout`、`_usr.header_padding_hex`、`_usr.userdata`、`_usr.info` 和 `_rsz.userdata` 不变；新增或修改非空 `Resource` 路径时，须在 `_usr.resources` 中登记。
 > - `_roots` / `_instances` / `ref_instance_id`：`repack` 文档中的根实例编号数组、稠密实例表（含 `"0"` 空槽位）和实例引用标记。
+> - `raw` 字段用十六进制字符串保存原始字节。例如，PyREUser3 按模板声明的字节数读取 `C8` 类型的字段，并将原始内容保存在 `raw` 中。
 
 当前能力：
 
@@ -21,15 +23,14 @@
 ## 目录结构
 
 ```text
-main.py            # 命令行入口：仅 export（可省略子命令），调用已安装的 pyreuser3 与 msg_converter.py
-web.py             # 项目 Web 启动器：复用 pyreuser3.web，并额外提供 /msg
-user3_converter.py # 命令行和网页共用的 .user.3 导出器，处理非有限浮点数
+main.py            # 命令行入口：仅 export（可省略子命令），直接调用 pyreuser3 与 msg_converter.py
+web.py             # 项目 Web 启动器：直接复用 pyreuser3.web，并额外提供 /msg
 msg_converter.py   # .msg.23 转 JSON 的子模块包装
 REMSG_Converter/   # .msg.23 转换所需子模块
-requirements.txt   # 主项目依赖，包含 pyreuser3、chardet、mmh3
+requirements.txt   # 主项目依赖，固定 pyreuser3==0.10.2，另含 chardet、mmh3
 ```
 
-核心 `.user.3` 转换代码已经移到 PyPI 包 PyREUser3 中。本仓库不再内置 `pyreuser3` 源码目录；旧的 `user3_exporter.py` 和 `mhst3_json` 兼容入口也已经移除。新项目请直接从 `pyreuser3` 导入。
+本仓库使用 PyREUser3 0.10.2。其他项目可直接从 `pyreuser3` 导入所需的类。
 
 ## 环境与依赖
 
@@ -43,7 +44,7 @@ pip install -r requirements.txt
 如果只把 `pyreuser3` 当作库导入使用，可以直接安装 PyREUser3：
 
 ```bash
-pip install "pyreuser3>=0.10.1"
+pip install "pyreuser3==0.10.2"
 ```
 
 如果需要用 `main.py export` 或根目录 `web.py` 的 `/msg` 页面转换 `.msg.23`，还需要初始化子模块并安装 `REMSG_Converter` 的依赖：
@@ -84,7 +85,7 @@ python web.py
 - <http://127.0.0.1:8765/>：复用 `pyreuser3.web` 的 `.user.3` 解包导出页面；
 - <http://127.0.0.1:8765/msg>：根目录脚本额外提供的 `.msg.23` 转 JSON 页面。
 
-也可以直接调用库内入口；这个入口只包含 `.user.3` 解包导出功能，不包含 `/msg` 页面：
+只需导出 `.user.3` 时，可以运行 `pyreuser3-web` 或使用下面的模块入口。
 
 ```bash
 python -m pyreuser3.web
@@ -106,7 +107,6 @@ python web.py --host 127.0.0.1 --port 8765 --max-jobs 50
 | --- | --- |
 | `--host` | 监听主机，默认 `127.0.0.1` |
 | `--port` | 监听端口，默认 `8765` |
-| `--root-dir` | 兼容配置；网页路径仍需通过选择按钮提供绝对路径 |
 | `--max-jobs` | 内存中保留的任务数量，默认 `50` |
 
 混合输出目录可以同时包含：
@@ -160,8 +160,8 @@ python main.py -i <解包后的数据根目录> -s <RE_RSZ模板.json> -o <JSON�
 
 | 参数 | 必填 | 说明 |
 | --- | --- | --- |
-| `-i`, `--input-dir` | 是 | 输入根目录或单个输入文件，递归查找 `.user.3`；`main.py export` 也会递归查找 `.msg.23` |
-| `-s`, `--schema-path`, `--schema-dir` | 是 | RE_RSZ 模板 JSON 文件路径；`--schema-dir` 只是历史别名，实际不能传目录 |
+| `-i`, `--input-dir` | 是 | 输入单个 `.user.3` 或 `.user.3.*` 文件，或指定目录递归查找这两类文件和 `.msg.23` |
+| `-s`, `--schema-path` | 是 | RE_RSZ 模板 JSON 文件路径，必须指向具体文件 |
 | `-o`, `--output-dir` | 是 | JSON 输出根目录，目录结构会按输入相对路径保留 |
 | `-p`, `--il2cpp-dump-path` | 是 | `il2cpp_dump.json` 路径，用于在输出目录生成 `Enums_Internal.json`，并辅助推断枚举上下文 |
 | `-d`, `--tree-depth` | 否 | 对象树展开深度，默认 `auto`，也可以传非负整数 |
@@ -188,7 +188,7 @@ python main.py export ^
 
 > `NaN` 表示非数值，`Infinity` 和 `-Infinity` 分别表示正无穷和负无穷。
 
-本项目的命令行和网页导出器把这些非有限浮点数写成 JSON 字符串，例如 `"NaN"`。这样严格遵循 JSON 规范的工具也能读取含这些值的文件。
+`main.py` 和 `web.py` 直接调用上游 `pyreuser3` 导出 `.user.3`。遇到这些非有限浮点数时，浮点与向量字段保留为 `{"raw": "<十六进制字节>", "type": "<字段类型>"}`，不再写成 `"NaN"` 等 JSON 字符串，且序列化时启用 `allow_nan=False`。封包时数值型 `NaN` 和无穷大会报错，非有限分量必须保留 `raw` 字节。
 
 直接导出时，枚举表写入所选输出目录。仓库的 [convert.bat](../convert.bat) 将数据写入 `MHST3-in-json/natives/`，在两类文件全部转换成功后，把枚举表移到与 `natives/` 同级的 `MHST3-in-json/Enums_Internal.json`。任一文件转换失败时，`main.py` 会在汇总后返回非零退出码，批处理保留原有的同级枚举表。
 
@@ -230,7 +230,7 @@ python -m pyreuser3 pack ^
 | 参数 | 必填 | 说明 |
 | --- | --- | --- |
 | `-j`, `--input-json` | 是 | 单个 `repack` JSON 文件或包含 `repack` 文档的目录（只读 `readable` `.user.3.json` 会被跳过或报错） |
-| `-s`, `--schema-path`, `--schema-dir` | 是 | RE_RSZ 模板 JSON 文件路径；必须显式传具体文件，且与导出时一致 |
+| `-s`, `--schema-path` | 是 | 与导出时一致的 RE_RSZ 模板 JSON 文件路径 |
 | `-o`, `--output-dir` | 是 | 封包后的 `.user.3` 独立输出根目录 |
 | `-p`, `--il2cpp-dump-path` | 否 | 用于枚举成员名反查和经校验的原生结构编码；不传时仍可封包数值型枚举与原始 `raw` 负载 |
 | `-x`, `--exclude-regex` | 否 | 排除 JSON 路径的正则，可重复传多次 |
@@ -241,7 +241,7 @@ python -m pyreuser3 pack ^
 
 - `xxx.user.3.pack.json -> xxx.user.3`
 - `xxx.user.3.*.pack.json -> xxx.user.3.*`
-- 顶层声明 `re_user3_pack_v4` 的 `xxx.user.3.json -> xxx.user.3`、`xxx.json -> xxx.user.3`
+- 其他顶层 `_format` 匹配 `re_user3_pack_v[0-9]+` 的候选文件：`xxx.user.3.json -> xxx.user.3`、`xxx.user.3.*.json -> xxx.user.3.*`、`xxx.json -> xxx.user.3`（目录扫描只按文件名或版本化标记选取，实际封包时另行校验第 5 版）
 - 输入目录会保持相对目录结构输出。
 
 ## 作为库调用
@@ -267,8 +267,8 @@ converter = REUser3Converter(
 | `schema_path` | 必填，RE_RSZ 模板 JSON 文件路径 |
 | `il2cpp_dump_path` | 导出、解析、callback 修改时必填；封包时可选，但建议传入 |
 | `tree_depth` | 解析对象树深度，默认 `auto` |
-| `user_magic` | `.user.3` 文件头 magic，默认 `0x00525355` |
-| `rsz_magic` | RSZ 块 magic，默认 `0x005A5352` |
+| `user_magic` | 仅限关键字参数；`.user.3` 文件头 magic，默认 `0x00525355` |
+| `rsz_magic` | 仅限关键字参数；RSZ 块 magic，默认 `0x005A5352` |
 
 ### 单文件和目录转换
 
@@ -418,7 +418,7 @@ from pyreuser3 import User3Exporter, User3Packer
 
 exporter = User3Exporter(
     user3_root="D:/game_dump/natives",
-    schema_dir="D:/schema/rsz_example.json",
+    schema_path="D:/schema/rsz_example.json",
     output_root="D:/repack_out",
     il2cpp_dump_path="D:/game/il2cpp_dump.json",
     json_format="repack",
@@ -426,7 +426,7 @@ exporter = User3Exporter(
 exporter.run()
 
 packer = User3Packer(
-    schema_dir="D:/schema/rsz_example.json",
+    schema_path="D:/schema/rsz_example.json",
     il2cpp_dump_path="D:/game/il2cpp_dump.json",
     output_root="D:/mod_natives",
 )
@@ -436,7 +436,7 @@ packer.pack_directory(
 )
 ```
 
-注意：`schema_dir` 是历史参数名，现在实际含义是“显式 schema JSON 文件路径”，不能传目录。
+`User3Exporter` 和 `User3Packer` 均使用 `schema_path` 传入具体的 schema JSON 文件路径；`schema_dir` 已移除。此外，`REUser3Converter` 的 `user_magic`、`rsz_magic` 为仅限关键字参数。
 
 ## JSON 格式约定
 
@@ -456,20 +456,26 @@ packer.pack_directory(
 > - `_source`：导出时记录源文件、magic、模板路径和各表计数的来源信息。
 > - `_unsupported`：记录当前写入器无法无损重建的原文件段；非空时封包会直接失败。
 > - `_warnings`：记录实验性布局、未解析实例或大定宽数组原始负载等提醒。
-> - `_raw_array_count` / `_raw_array_hex`：大型定宽数组在 `repack` 中保留的原始元素数与十六进制字节负载。
+> - `Bitset` 是位集合。`readable` 用 `_BitIndices` 列出置位的索引，`repack` 用 `_Value` 保存原始整数数组。
+> - `_raw_array_count` 和 `_raw_array_hex` 分别保存超过 1,000,000 个元素的定宽数组的元素数和原始字节。字节范围从首元素到末元素，包含元素间的填充。`Bitset` 的 `_Value` 仍保留为数组。
+> - `RGBA` 指红、绿、蓝和透明度四个通道，每个分量均为 0 到 255 的整数。
 
 封包器仅接受 `repack` 完整实例表格式，不接受 `readable` 的顶层数组、类名包裹节点或内嵌对象。顶层关键字段如下（请始终从原始 `.user.3` 导出后在原文件上修改，不要手写完整文档）：
 
-- `_format: "re_user3_pack_v4"` 与 `_version: 4`：格式与版本标识；旧版或缺失该格式与版本的文档无法封包，必须从原始 `.user.3` 重新导出，以记录容器元数据并保留零长字符串与带终止符空字符串等编码语义。
-- `_layout`（`usr`、`rsz_header`、`rsz_version`、`rsz_reserved`）、`_usr`（`header_padding_hex`、`resources`、`userdata`、`info`）与 `_rsz`（`userdata`）：物理容器与依赖表元数据，封包时会严格校验，**必须原样保留**。
+- `_format: "re_user3_pack_v5"` 与整数 `_version: 5`：`repack` 文档格式与版本标识，与 `_layout.rsz_version`（原文件 `RSZ` 头的实际数值版本，如现代游戏的 `16`）相互独立；旧版或缺失该标识的文档无法封包，请从原始 `.user.3` 重新导出并用匹配的 `il2cpp_dump.json` 刷新 `Enums_Internal.json`，不要只改动版本号标记。
+- `_layout`（`usr`、`rsz_header`、`rsz_version`、`rsz_reserved`）、`_usr`（`header_padding_hex`、`resources`、`userdata`、`info`）与 `_rsz`（`userdata`）：物理容器与依赖表元数据。封包时会严格校验：除在 `_usr.resources` 中登记新增或修改的非空 `Resource` 路径外，其余字段须原样保留。实验性 `usr_h28_abs_utf16z_experimental` 和 `rsz_v3_legacy` 布局仅可读，禁止封包。
 - `_source`：来源信息；`_roots`：根实例编号数组；`_instances`：从 `"0"`（null 槽位）开始的稠密实例表。
 - `_unsupported`：非空时封包会拒绝写入；`_warnings`：提示实验性布局、未解析实例或保留为 `_raw_array_count` / `_raw_array_hex` 的大定宽数组。
 
-修改 `repack` 字段时的常见规则：
+PyREUser3 0.10.2 的重要 JSON 差异与修改规则：
 
-- 对象引用必须使用 `{"ref_instance_id": <整数>}`（禁止额外键或内嵌对象；`-1` 仅作原文件空引用哨兵原样保留）。
-- 枚举字段可以使用整数、`"0x10"` 这样的数字字符串、`"[16] MemberName"` 标签字符串；传入 `il2cpp_dump_path` 时也支持成员名字符串（位掩码枚举支持成员列表）。
-- 缺失字段会按字段类型写入默认值，但封包器会拒绝会被静默忽略的未知字段，并校验 `_roots` 与所有 `ref_instance_id`。
+- **字符串与 `Resource`**：`String`、`Resource`、`RuntimeType` 在零长时导出为 `""`（`readable`）或 `null`（`repack`），单个终止符导出为 `""`；`C8` 保持 `raw`。所有非空 `Resource` 字段值（含数组与嵌套结构）都必须出现在 `_usr.resources` 中，否则封包会报错。
+- **数值与非有限浮点**：`Color` 为 4 个 `RGBA` 整数，`Position` 为 3 个 double，`Vec2`/`Vec3` 为 4 个 float；非有限分量保留为 `{"raw": "<hex>", "type": "<字段类型>"}`，封包拒绝数值型 `NaN`/无穷大（且仅在包含非有限分量时接受 `raw` 字节）。
+- **重名字段与 `index`**：`repack` 保留 `#1`、`#2` 等编号后缀，且要求编号键完整、不得保留无编号别名；`readable` 在 dump 元数据校验通过时还原嵌套路径，否则保留 `#`。真实的 `index` 字段会保留。
+- **对象引用**：`readable` 将空引用 `0` 与 `-1` 导出为 `null`；`repack` 原样保留 `{"ref_instance_id": 0}` 或 `{"ref_instance_id": -1}`。封包接受 `{"ref_instance_id": <整数>}`（禁止额外键或内嵌对象，仅允许已知实例编号或 `-1`）以及 `null`（按 `0` 写入）。
+- **枚举与 `Bitset`**。枚举按声明的位宽和符号处理，未声明的枚举保留原始整数。普通枚举字段支持整数、`"0x10"` 数字字符串和 `"[16] MemberName"` 标签。传入 `il2cpp_dump_path` 后还支持成员名，位掩码枚举可使用成员列表。`Bitset` 不接受枚举标签。
+- **曲线与结构**：经校验的 `via.KeyFrame`（标量与数组）导出为对象，匹配 `via.AnimationCurve` / `via.AnimationCurve3D` 的 `LoopCount` 导出为 `{"Count": ..., "High16": ...}`，缺少有效元数据或布局不匹配时保留 `raw`。对声明 `size=1` 的 `Struct` 占位宽度字段，无法确认字节宽度时会报错；空 `Struct` 数组仍支持。
+- **缺失与未知字段**：缺失字段按类型写入默认值（无已知表示时会报错）；封包器会拒绝会被静默忽略的未知字段，并校验 `_roots` 与所有 `ref_instance_id`。
 
 ## magic 配置
 
@@ -511,7 +517,7 @@ converter = REUser3Converter(
 
 ### 为什么传目录给 `-s` 会报错？
 
-新的逻辑要求所有依赖文件都由调用方显式提供，因此 `-s` 必须是具体的 RE_RSZ 模板 JSON 文件。`--schema-dir` 只是旧参数名别名，不代表可以传目录。
+新的逻辑要求所有依赖文件都由调用方显式提供，因此 `-s`/`--schema-path`（Python 中为 `schema_path`）必须是具体的 RE_RSZ 模板 JSON 文件，不能传目录。旧的 `--schema-dir` 与 `schema_dir` 参数已移除。
 
 ### 封包时一定要传 `il2cpp_dump.json` 吗？
 
@@ -519,7 +525,9 @@ converter = REUser3Converter(
 
 ### 批量封包目录会扫描哪些 JSON 文件？
 
-`User3Packer.pack_directory()` 只收集 `repack` 文档：包括 `*.user.3.pack.json`（及 `*.user.3.*.pack.json`），以及其他顶层声明 `_format == "re_user3_pack_v4"` 且 `_instances` 为对象的 `*.json` 文件。普通只读 `readable` 的 `*.user.3.json` 不会被选中，直接传入 `pack_file()` 或 `pack()` 也会报错。
+`User3Packer.pack_directory()` 会选取 `*.user.3.pack.json` 和 `*.user.3.*.pack.json`，也会选取顶层 `_format` 匹配 `re_user3_pack_v[0-9]+` 的其他 JSON 文件。普通只读文件会被跳过。
+
+封包器随后逐个检查文档格式、版本和实例表。旧版封包文档也可能被选中，但只有符合第 5 版格式的文档才能封回。请从原件重新导出旧版文档，再迁移修改。
 
 ### 这个库能兼容所有 RE Engine 游戏吗？
 

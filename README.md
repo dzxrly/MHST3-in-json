@@ -1,6 +1,6 @@
 # RE User3 JSON 工具
 
-本仓库提供《怪物猎人物语 3》的游戏数据和导出工具。`main.py` 和 `web.py` 将 `.user.3` 与 `.msg.23` 导出为 JSON。需要修改并封回 `.user.3` 时，请使用 PyREUser3 0.10.1 或更高版本提供的命令行工具或 Python 接口。
+本仓库提供《怪物猎人物语 3》的游戏数据和导出工具。`main.py` 和 `web.py` 使用 PyREUser3 0.10.2 导出 `.user.3`，使用 REMSG_Converter 导出 `.msg.23`。需要修改并封回 `.user.3` 时，请使用 PyREUser3 的命令行工具或 Python 接口。
 
 <div align="center">
 <a href="https://github.com/dzxrly/PyREUser3">
@@ -13,7 +13,15 @@
 
 > `readable` 是供查阅和分析的只读格式，默认文件名以 `.user.3.json` 结尾。
 >
-> `repack` 保留封包所需的完整实例表和布局信息，默认文件名以 `.user.3.pack.json` 结尾。
+> `repack` 保留封包所需的完整实例表和布局信息，默认文件名以 `.user.3.pack.json` 结尾；顶层声明 `_format: "re_user3_pack_v5"` 与整数 `_version: 5`。
+>
+> `RSZ` 是 `.user.3` 内嵌的序列化数据块；`_version` 是 `repack` JSON 文档格式版本，`_layout.rsz_version` 才是原文件 `RSZ` 二进制头的实际版本号。
+>
+> `raw` 字段用十六进制字符串保存原始字节。
+>
+> `_usr.resources` 是 `repack` 文档中外层容器记录的 `Resource` 路径依赖表。
+>
+> `NaN` 表示非数值，`Infinity` 和 `-Infinity` 分别表示正无穷和负无穷。
 
 ## 文档导航
 
@@ -43,7 +51,7 @@ pip install -r REMSG_Converter/requirements.txt
 如果只在其他项目中导入 `pyreuser3` 库，不需要安装整仓库依赖，可直接安装 PyREUser3：
 
 ```bash
-pip install "pyreuser3>=0.10.1"
+pip install "pyreuser3==0.10.2"
 ```
 
 启动本地网页：
@@ -103,13 +111,15 @@ converter.pack_file(
 )
 ```
 
-PyREUser3 0.10.1 使用第 4 版封包格式。已有旧版封包文件时，请从原始 `.user.3` 重新导出，再迁移修改。
+PyREUser3 0.10.2 只接受第 5 版封包文档。已有旧版修改时，请用原始 `.user.3` 和匹配的模板、`il2cpp_dump.json` 重新导出，再把修改应用到新文档。新增的非空 `Resource` 路径须登记到 `_usr.resources`。
 
 ## 重要约定
 
 - 仓库中的枚举表 `MHST3-in-json/Enums_Internal.json` 与 `natives/` 同级。`convert.bat` 按此结构整理输出。直接运行 `main.py` 或使用网页时，枚举表写入指定的输出目录。
-- `-s/--schema-path` 必须传具体的 RE_RSZ 模板 JSON 文件，不能传目录。
+- 命令行和网页均将非有限浮点数（`NaN`、`Infinity`、`-Infinity`）的原始字节保留在 `raw` 中。封包时请保留这些字节。
+- 命令行通过 `-s/--schema-path` 指定具体的 RE_RSZ 模板 JSON 文件，Python 接口使用 `schema_path`。
+- `REUser3Converter` 的 `user_magic` 与 `rsz_magic` 只能按关键字传入。
 - 程序不会自动寻找 `rsz*.json`、`il2cpp_dump.json` 或 `Enums_Internal.json`。
-- 默认 magic 为 `USR_MAGIC = 0x00525355`、`RSZ_MAGIC = 0x005A5352`，可通过命令行或类参数覆盖。
-- 旧的 `user3_exporter.py` 和 `mhst3_json` 兼容入口已经移除，新代码请统一从 `pyreuser3` 导入。
+- 默认 magic 为 `USR_MAGIC = 0x00525355`、`RSZ_MAGIC = 0x005A5352`，可通过命令行或关键字参数覆盖。
+- Python 代码请直接从 `pyreuser3` 导入所需的类。
 
