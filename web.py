@@ -14,7 +14,7 @@ from typing import Any, Callable, Sequence
 from urllib.parse import urlparse
 
 from pyreuser3.web.handler import make_handler
-from pyreuser3.web.jobs import JobStore
+from pyreuser3.web.jobs import Job, JobStore
 from pyreuser3.web.runners import ConversionRunners
 from pyreuser3.web.settings import WebSettings
 
@@ -243,6 +243,8 @@ class MsgConversionRunner:
             exclude_regexes=exclude_regexes,
         )
         result = converter.run()
+        if result["total"] == 0:
+            raise ValueError("未找到原始 .msg.23 文件，或匹配的文件已全部被排除。")
         summary = json.dumps(
             obj=result,
             ensure_ascii=False,
@@ -293,6 +295,25 @@ class MsgConversionRunner:
         ):
             return [str(item).strip() for item in raw if str(item).strip()]
         return [line.strip() for line in str(raw).splitlines() if line.strip()]
+
+
+class ProjectJobStore(JobStore):
+    """在任务列表和详情中保留转换统计，并标出有文件失败的任务。"""
+
+    def serialize(self, job: Job, include_logs: bool = False) -> dict[str, Any]:
+        data = super().serialize(
+            job=job,
+            include_logs=include_logs,
+        )
+        # 上游把正常返回统计的任务都标为 done，包括部分文件转换失败的批次。
+        if job.status == "done" and job.result:
+            stats = job.result["msg" if job.kind == "msg" else "user3"]
+            if stats["failed"]:
+                data["status"] = "failed"
+                data["error"] = (
+                    f"共 {stats['total']} 个文件，其中 {stats['failed']} 个转换失败。"
+                )
+        return data
 
 
 class ReusableThreadingHTTPServer(ThreadingHTTPServer):
@@ -357,7 +378,7 @@ def make_project_handler(jobs: JobStore) -> type[BaseHTTPRequestHandler]:
 
 def run_project_server(settings: WebSettings) -> None:
     """启动包含 `.user.3` 和 `.msg.23` 两套页面的项目 Web 服务。"""
-    jobs = JobStore(max_jobs=settings.max_jobs)
+    jobs = ProjectJobStore(max_jobs=settings.max_jobs)
     server = ReusableThreadingHTTPServer(
         server_address=(settings.host, settings.port),
         RequestHandlerClass=make_project_handler(jobs=jobs),

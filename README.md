@@ -1,6 +1,6 @@
 # RE User3 JSON 工具
 
-本仓库提供《怪物猎人物语 3》的游戏数据和导出工具。`main.py` 和 `web.py` 使用 PyREUser3 0.10.2 导出 `.user.3`，使用 REMSG_Converter 导出 `.msg.23`。需要修改并封回 `.user.3` 时，请使用 PyREUser3 的命令行工具或 Python 接口。
+本仓库提供《怪物猎人物语 3》的游戏数据和导出工具。`main.py` 和 `web.py` 使用 PyREUser3 0.10.3 导出 `.user.3`，使用 REMSG_Converter 2.0.1（提交 `4289554`）导出 `.msg.23`。需要修改并封回 `.user.3` 时，请使用 PyREUser3 的命令行工具或 Python 接口。
 
 <div align="center">
 <a href="https://github.com/dzxrly/PyREUser3">
@@ -22,6 +22,8 @@
 > `_usr.resources` 是 `repack` 文档中外层容器记录的 `Resource` 路径依赖表。
 >
 > `NaN` 表示非数值，`Infinity` 和 `-Infinity` 分别表示正无穷和负无穷。
+>
+> `crc?` 与 `soundId` 是 `.msg.23.json` 条目中同一数值字段在旧版与 REMSG_Converter 2.0.1 新版导出中的键名。
 
 ## 文档导航
 
@@ -31,27 +33,29 @@
 ## 当前能力
 
 - 结合 RE_RSZ 模板和 `il2cpp_dump.json` 解析 `.user.3`，导出游戏数据和枚举表。
+- 导出时请选择解包后的二进制原件。仓库的 `MHST3-in-json/natives/` 目录存放供查阅的 JSON，不能作为导出输入。
 - 支持使用 PyREUser3 将 `repack` 格式的 JSON 封回 `.user.3`。
 - callback 修改流程：将指定 `.user.3` 解析为 `repack` 完整实例表 JSON，交给用户函数修改，再自动封包输出。
 - 通用化参数：模板、`il2cpp_dump.json`、magic 均由调用方显式传入或配置。
-- `.msg.23` 批量导出：通过 `main.py export` 调用 `REMSG_Converter` 子模块完成。
-- 本地 Web UI：`web.py` 复用 `pyreuser3.web` 提供 `.user.3` 只读 `readable` 导出页面，并在根脚本中额外提供 `.msg.23` 转 JSON 页面；网页不提供封包功能。
+- `.msg.23` 批量导出：通过 `main.py export` 调用 `REMSG_Converter`（2.0.1）子模块完成。
+- 本地 Web UI：`web.py` 复用 `pyreuser3.web`，根路径 `/` 仅提供 `.user.3` 只读 `readable` 导出页面，`/msg` 仅用于转换 `.msg.23` 原件；网页不提供封包功能。
 - Rich 批处理输出：底部固定显示当前进度条，上方滚动输出文件级执行日志。
 
 ## 快速开始
 
-需要 Python 3.9 或更高版本。
+完整工具需要 Python 3.14 或更高版本。激活对应环境后，在新克隆的仓库中初始化子模块并安装依赖。
 
 ```bash
-conda activate rersz
-pip install -r requirements.txt
-pip install -r REMSG_Converter/requirements.txt
+git submodule update --init --recursive
+python -m pip install -r requirements.txt
 ```
 
-如果只在其他项目中导入 `pyreuser3` 库，不需要安装整仓库依赖，可直接安装 PyREUser3：
+主 `requirements.txt` 已固定 `pyreuser3==0.10.3`、`chardet==7.8.0`、`mmh3==5.3.2`。无需再安装 `REMSG_Converter/requirements.txt` 或子模块的构建依赖（如 `pyinstaller`）。
+
+如果只在其他项目中独立导入 `pyreuser3` 库，不需要初始化子模块或安装整仓库依赖，可直接安装 PyREUser3：
 
 ```bash
-pip install "pyreuser3==0.10.2"
+python -m pip install "pyreuser3==0.10.3"
 ```
 
 启动本地网页：
@@ -70,7 +74,7 @@ python -m pyreuser3.web
 端口可通过 `python web.py --port 9000` 修改；如果只需要库内 `.user.3` 解包导出 Web 入口，也可在外部代码中调用 `run_server(WebSettings(port=9000))`。
 根目录 `web.py` 还提供 `.msg.23` 转换页面：<http://127.0.0.1:8765/msg>。它可以和 `.user.3` 导出使用同一个输出目录，不会清空输出目录，只会写入或覆盖对应的 `.msg.23.json` 文件。
 
-命令行导出只读 `.user.3.json` 和 `.msg.23.json`（`main.py` 仅支持 `export`，且可省略 `export` 子命令）：
+命令行导出只读 `.user.3.json` 和 `.msg.23.json`（`main.py` 仅支持 `export`，可省略 `export` 子命令，支持混合目录或单个 `.user.3` 文件；不传 `-x` 可完整导出两类文件）：
 
 ```bash
 python main.py export -i <解包后的数据根目录> -s <RE_RSZ模板.json> -o <JSON输出目录> -p <il2cpp_dump.json>
@@ -111,11 +115,19 @@ converter.pack_file(
 )
 ```
 
-PyREUser3 0.10.2 只接受第 5 版封包文档。已有旧版修改时，请用原始 `.user.3` 和匹配的模板、`il2cpp_dump.json` 重新导出，再把修改应用到新文档。新增的非空 `Resource` 路径须登记到 `_usr.resources`。
+PyREUser3 0.10.3 只接受第 5 版封包文档。复现当前 MHST3 数据时，请使用[仓库模板](./rszmhst3.json)与同版 `il2cpp_dump.json`。已有旧版修改时，请从原始 `.user.3` 重新导出，再把修改应用到新文档。新增的非空 `Resource` 路径须登记到 `_usr.resources`。
+
+本版格式差异：
+
+- `v5` `repack` 字段键依据当前使用的模板决定（可能包含完整嵌套前缀，或在重名时使用 `#1`、`#2` 等编号后缀），以实际导出为准。
+- 使用当前 `rszmhst3.json` 与同版 dump 导出时，9 份导航文件在 `via.navigation.MapAttributeHandle` 下的关键资源字段名已由 `v0` 更新为 `MapAttributeResourceHandle`。
+- [风场设置](./MHST3-in-json/natives/STM/System/SystemSetting/WindManagerSetting.user.3.json)中的 `via.AnimationCurve3D` 按 `XKeys`、`YKeys` 和 `ZKeys` 分轴列出关键帧，可以直接读取时间、数值和循环设置。
+- 仓库现有 `.msg.23.json` 样本仍使用 `crc?` 字段键（尚未重新导出迁移），后续用 REMSG_Converter 2.0.1 导出时写入 `soundId`，两者对应同一字段值。
 
 ## 重要约定
 
-- 仓库中的枚举表 `MHST3-in-json/Enums_Internal.json` 与 `natives/` 同级。`convert.bat` 按此结构整理输出。直接运行 `main.py` 或使用网页时，枚举表写入指定的输出目录。
+- [Windows 批处理](./docs/usage.md#导出-user3-为-json)使用仓库模板，跳过 `Voxel` 目录，在转换成功后将枚举表移至与 `natives/` 同级。要包含 `Voxel`，请运行 `main.py export` 并省略 `-x`。
+- 直接通过命令行或网页导出 `.user.3` 时，`Enums_Internal.json` 保存在指定的输出目录。
 - 命令行和网页均将非有限浮点数（`NaN`、`Infinity`、`-Infinity`）的原始字节保留在 `raw` 中。封包时请保留这些字节。
 - 命令行通过 `-s/--schema-path` 指定具体的 RE_RSZ 模板 JSON 文件，Python 接口使用 `schema_path`。
 - `REUser3Converter` 的 `user_magic` 与 `rsz_magic` 只能按关键字传入。

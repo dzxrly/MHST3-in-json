@@ -3,7 +3,7 @@
 阅读前应该了解的事项和工具准备：
 
 - 仅支持Windows运行环境，其他系统自己想办法调整操作；
-- 游戏本身需要是卡婊的RE引擎，并且了解这个项目目前只能导出RE引擎的`.user.3`数据包文件；
+- 游戏本身需要是卡婊的RE引擎，并且了解这个项目目前只将已解包的`.user.3`和`.msg.23`原件导出为JSON（不负责从包体解包再转换）；
 - 需要有其他大佬为游戏生成了`.list`文件，例如[这个项目](https://github.com/Ekey/REE.PAK.Tool/tree/main/Projects)
   ，或使用[ree-path-searcher](https://github.com/eigeen/ree-path-searcher)软件自行构建；
 - 需要[REFramework](https://github.com/praydog/REFramework)更新了对游戏的支持，能导出`il2cpp_dump.json`文件；
@@ -12,8 +12,7 @@
     - [ScyllaHide](https://github.com/x64dbg/scyllahide)
     - [REFramework/reversing/rsz](https://github.com/praydog/REFramework/tree/master/reversing/rsz)（读一下对应的说明会更方便理解）
     - [ree-pak-rs](https://github.com/eigeen/ree-pak-rs)
-    - Python 3.9+运行环境（整仓库使用[requirements.txt](../requirements.txt)
-      ，只导入库时可使用[requirements.txt](../requirements.txt)）
+    - Python 3.14 运行环境（整仓库使用[requirements.txt](../requirements.txt)，`REMSG_Converter` 2.0.1 声明 Python `>=3.14`；仅在外部项目独立导入 `pyreuser3` 库时单独安装 `"pyreuser3==0.10.3"`）
 
 ## 0 RE_RSZ模板生成
 
@@ -89,7 +88,7 @@ il2cpp json Only“。
 里写的直接在命令行里执行对应的命令即可，例如我这里要导出物语3的RE_RSZ模板，因此执行如下命令：
 
 ```bash
-python .\emulation-dumper.py --p="游戏根目录/MONSTER_HUNTER_STORIES_3_TWISTED_REFLECTION_dump.exe --il2cpp_path="游戏根目录/il2cpp_dump.json" --test_mode=False
+python .\emulation-dumper.py --p="游戏根目录/MONSTER_HUNTER_STORIES_3_TWISTED_REFLECTION_dump.exe" --il2cpp_path="游戏根目录/il2cpp_dump.json" --test_mode=False
 ```
 
 执行该命令，等待运行完成，会显示`100.000000%Finished. Dumping to native_layouts.json`，并且生成两个新的文件：
@@ -105,6 +104,8 @@ python .\non-native-dumper.py --out_postfix="mhst3" --natives_path=".\native_lay
 
 运行完成后，就能看到最终生成的RE_RSZ模板文件：`rszmhst3.json`。
 
+> 上述通用流程产出的模板需要与本仓库当前已修正的版本区分。复现当前 MHST3 数据包时，请优先使用仓库随附的 [rszmhst3.json](../rszmhst3.json) 与同版 `il2cpp_dump.json`，不要用通用流程重新生成的文件自动覆盖它。
+
 ## 1 `.user.3`和`.msg.23`数据包导出
 
 - `.user.3`：使用上面提到的[ree-pak-rs](https://github.com/eigeen/ree-pak-rs)工具解包导出所有`.user.3`文件，推荐在软件左下角的过滤器里输入
@@ -117,7 +118,7 @@ python .\non-native-dumper.py --out_postfix="mhst3" --natives_path=".\native_lay
 
 ## 2 执行本仓库代码
 
-仓库的命令行入口是 [main.py](../main.py)，它调用 PyREUser3 0.10.2 解析 `.user.3`。
+仓库的命令行入口是 [main.py](../main.py)，它调用 PyREUser3 0.10.3 解析 `.user.3`，并通过 `REMSG_Converter` 2.0.1（提交 `4289554`）转换 `.msg.23`。
 
 > - `readable`：默认导出的只读 JSON 格式（后缀 `.user.3.json`），用于查阅，不可封包。
 > - `repack`：可封包的完整实例表 JSON 格式（后缀 `.user.3.pack.json`），顶层声明 `_format: "re_user3_pack_v5"` 与整数 `_version: 5`。
@@ -126,6 +127,7 @@ python .\non-native-dumper.py --out_postfix="mhst3" --natives_path=".\native_lay
 > - `_roots` / `_instances`：`repack` 文档中的根实例编号数组与稠密实例表（回调和读取根对象字段时使用）。
 > - `raw` 字段用十六进制字符串保存原始字节。
 > - `NaN`：表示非数值；`Infinity` 和 `-Infinity` 分别表示正无穷和负无穷。
+> - `crc?` / `soundId`：`.msg.23.json` 条目中同一数值字段在旧版与 REMSG_Converter 2.0.1 新版导出中的键名。
 
 新的执行逻辑有四个重点：
 
@@ -144,7 +146,7 @@ python .\non-native-dumper.py --out_postfix="mhst3" --natives_path=".\native_lay
 git clone --recurse-submodules <本仓库地址>
 ```
 
-如果你已经克隆过仓库，再执行一次子模块初始化/更新：
+如果克隆时没有初始化子模块，请在仓库根目录执行以下命令。
 
 ```bash
 git submodule update --init --recursive
@@ -161,32 +163,29 @@ git submodule update --init --recursive
 
 ### 2.2 安装依赖
 
-如果你使用已有的`rersz`环境：
+按 2.1 初始化子模块后，激活 Python 3.14 或更高版本的环境并安装依赖。
 
 ```bash
-conda activate rersz
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-如果你只想在自己的脚本里导入`pyreuser3`，也可以只安装 PyREUser3：
+主 `requirements.txt` 已固定 `pyreuser3==0.10.3`、`chardet==7.8.0`、`mmh3==5.3.2`。不需要再执行 `pip install -r REMSG_Converter/requirements.txt`，也不需要安装子模块的构建依赖（如 `pyinstaller`）。
+
+如果你只想在自己的脚本里独立导入 `pyreuser3`，不需要初始化子模块或安装整仓库依赖，可以直接安装 PyREUser3：
 
 ```bash
-pip install "pyreuser3==0.10.2"
-```
-
-如果需要让`main.py export`同时转换`.msg.23`，还需要安装`REMSG_Converter`子模块依赖：
-
-```bash
-pip install -r REMSG_Converter/requirements.txt
+python -m pip install "pyreuser3==0.10.3"
 ```
 
 ### 2.3 导出`.user.3`和`.msg.23`为JSON
 
-`main.py` 仅提供 `export`（可省略子命令），会递归扫描输入目录并输出只读 `readable` 格式：
+`main.py` 仅提供 `export`（可省略子命令）。请选择上一步解包得到的原件目录或单个 `.user.3`（含 `.user.3.*`）文件。仓库的 `MHST3-in-json/natives/` 目录存放的是导出结果。
 
-- `.user.3` 由 `main.py` 直接调用已安装的 `pyreuser3`（`User3Exporter`）解析，输出同名的 `.user.3.json` 文件，供阅读和分析；非有限浮点数（`NaN`、`Infinity`、`-Infinity`）保留为 `raw` 十六进制字节对象，不再写成 `"NaN"` 字符串。
-- `.msg.23`由`msg_converter.py`调用`REMSG_Converter`转换为同名`.msg.23.json`；
+- `.user.3` 由 `main.py` 直接调用已安装的 `pyreuser3`（`User3Exporter`）解析，输出同名的 `.user.3.json` 文件，供阅读和分析；非有限浮点数（`NaN`、`Infinity`、`-Infinity`）保留为 `raw` 十六进制字节对象，不再写成 `"NaN"` 字符串。使用仓库 [rszmhst3.json](../rszmhst3.json) 与同版 `il2cpp_dump.json` 时，9 份导航文件在 `via.navigation.MapAttributeHandle` 下的关键资源字段名由 `v0` 更新为 `MapAttributeResourceHandle`。
+- 在 [WindManagerSetting.user.3.json](../MHST3-in-json/natives/STM/System/SystemSetting/WindManagerSetting.user.3.json) 中，可以通过 `via.AnimationCurve3D` 的 `XKeys`、`YKeys`、`ZKeys` 读取三轴关键帧。
+- `.msg.23` 由 `msg_converter.py` 调用 `REMSG_Converter`（2.0.1）转换为同名 `.msg.23.json`。若输入目录只有消息文件，请使用 `web.py` 的 `/msg` 页面。
 - 输出目录会按输入目录的相对路径还原结构。
+- [convert.bat](../convert.bat) 依次接受输入目录、dump 文件和包输出根目录，默认使用仓库模板，跳过 `Voxel`，并在成功后将 `Enums_Internal.json` 移到与 `natives/` 同级。要包含 `Voxel`，请直接运行下面的命令。
 
 ```bash
 python main.py export ^
@@ -204,7 +203,7 @@ python main.py -i <解包后的数据根目录> -s <RE_RSZ模板.json> -o <JSON�
 
 常用参数：
 
-- `-i`/`--input-dir`：解包后的数据根目录或单个输入文件；
+- `-i`/`--input-dir`：解包后的数据根目录或单个 `.user.3`（含 `.user.3.*`）原件。
 - `-s`/`--schema-path`：RE_RSZ模板JSON文件路径，必须是具体文件，不能传目录（`--schema-dir`已移除）；
 - `-o`/`--output-dir`：JSON输出目录；
 - `-p`/`--il2cpp-dump-path`：`il2cpp_dump.json`路径，导出时必填；
@@ -227,7 +226,7 @@ python -m pyreuser3 export --json-format repack ^
   -o <repack输出目录>
 ```
 
-2. 在新导出的 `.user.3.pack.json` 中修改 `_instances` 下的字段值，保留原有版本和布局信息。如果引入新的非空资源路径，请同时在 `_usr.resources` 中登记。已有旧版修改时，也应将修改应用到这份新文档。然后执行封包命令。
+2. 在新导出的 `.user.3.pack.json` 中修改 `_instances` 下的字段值（`v5` 字段键依据当前使用的模板决定，可能含完整嵌套前缀或重名 `#1`、`#2` 编号，以实际导出为准），保留原有版本和布局信息。如果引入新的非空资源路径，请同时在 `_usr.resources` 中登记。本仓库只支持新版，已有旧版修改时，也应将修改应用到这份新文档。然后执行封包命令。
 
 ```bash
 python -m pyreuser3 pack ^
@@ -305,6 +304,7 @@ callback可以返回新的JSON对象，也可以原地修改`data`后返回`None
 ### 2.6 `.msg.23`转换补充说明
 
 `pyreuser3` 软件包只处理`.user.3`。`.msg.23`转换由根目录的[msg_converter.py](../msg_converter.py)
-调用[REMSG_Converter](../REMSG_Converter)子模块完成。只有使用`main.py export`时，程序才会同时扫描并转换`.msg.23`
-；如果你只在其他项目中导入`pyreuser3`，不需要依赖`REMSG_Converter`。
+调用[REMSG_Converter](../REMSG_Converter)子模块（上游 `2.0.1` 标签，提交 `4289554`）完成。只有使用`main.py export`或根目录 `web.py` 的 `/msg` 页面时，程序才会扫描并转换`.msg.23`；`web.py` 根路径 `/` 和 `pyreuser3.web` 仅处理 `.user.3`。如果你只在其他项目中导入`pyreuser3`，不需要依赖`REMSG_Converter`。
+
+仓库现有 `.msg.23.json` 样本仍使用 `crc?` 字段键（尚未用新版重新导出迁移）；后续用 REMSG_Converter 2.0.1 导出时，同一字段值会写入为 `soundId`。
 
