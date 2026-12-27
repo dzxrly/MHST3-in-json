@@ -404,12 +404,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -454,12 +449,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -477,40 +467,7 @@
       "classHash": "0x39954291",
       "crc": "0xc7a88dfc",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -541,40 +498,7 @@
       "classHash": "0x14f90405",
       "crc": "0x2f692a83",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -625,30 +549,21 @@
       "classHash": "0x15d3b4ec",
       "crc": "0xd3ef349d",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": 1,
-        "v2": [
-          8,
-          0,
-          0,
-          0
-        ],
-        "v3": [
-          9,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          10,
-          0,
-          0,
-          0
-        ],
-        "v5": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
-        "v6": "",
-        "v7": "",
-        "v8": ""
+        "Shape": {
+          "refInstanceId": 8
+        },
+        "FilterInfo": {
+          "refInstanceId": 9
+        },
+        "UserData": {
+          "refInstanceId": 10
+        },
+        "CollisionFilterResource": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
+        "CollisionMaterialResource": "",
+        "JointNameA": "",
+        "JointNameB": ""
       },
       "userdataPath": null
     },
@@ -661,16 +576,17 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
-        "v3": 1,
-        "v4": [
-          [
-            11,
-            0,
-            0,
-            0
-          ]
+        "DependencyResources": [],
+        "Static": true,
+        "Colliders": [
+          {
+            "refInstanceId": 11
+          }
         ]
       },
       "userdataPath": null
@@ -697,7 +613,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -716,7 +632,7 @@
       "classHash": "0x4f64d7b8",
       "crc": "0x6588fd7b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_TriggerIds": [
           1092927894
         ],
@@ -733,7 +649,7 @@
       "classHash": "0x196c1d9d",
       "crc": "0x6832c03f",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -743,7 +659,7 @@
       "classHash": "0x0bc06a5b",
       "crc": "0xbbb34104",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_Area": "[Pos: 182.86107 219.97527 -259.12463, Extent: <10, 5, 8>]"
       },
       "userdataPath": null
@@ -789,12 +705,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -849,12 +760,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -872,40 +778,7 @@
       "classHash": "0x39954291",
       "crc": "0xc7a88dfc",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -936,40 +809,7 @@
       "classHash": "0x14f90405",
       "crc": "0x2f692a83",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -1020,30 +860,21 @@
       "classHash": "0x15d3b4ec",
       "crc": "0xd3ef349d",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": 1,
-        "v2": [
-          27,
-          0,
-          0,
-          0
-        ],
-        "v3": [
-          28,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          29,
-          0,
-          0,
-          0
-        ],
-        "v5": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
-        "v6": "",
-        "v7": "",
-        "v8": ""
+        "Shape": {
+          "refInstanceId": 27
+        },
+        "FilterInfo": {
+          "refInstanceId": 28
+        },
+        "UserData": {
+          "refInstanceId": 29
+        },
+        "CollisionFilterResource": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
+        "CollisionMaterialResource": "",
+        "JointNameA": "",
+        "JointNameB": ""
       },
       "userdataPath": null
     },
@@ -1056,16 +887,17 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
-        "v3": 1,
-        "v4": [
-          [
-            30,
-            0,
-            0,
-            0
-          ]
+        "DependencyResources": [],
+        "Static": true,
+        "Colliders": [
+          {
+            "refInstanceId": 30
+          }
         ]
       },
       "userdataPath": null
@@ -1076,7 +908,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -1095,7 +927,7 @@
       "classHash": "0x4f64d7b8",
       "crc": "0x6588fd7b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_TriggerIds": [
           3368880911
         ],
@@ -1112,7 +944,7 @@
       "classHash": "0x196c1d9d",
       "crc": "0x6832c03f",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -1122,7 +954,7 @@
       "classHash": "0x0bc06a5b",
       "crc": "0xbbb34104",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_Area": "[Pos: 92.01796 215.05296 -172.64626, Extent: <18, 5, 18>]"
       },
       "userdataPath": null
@@ -1168,12 +1000,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -1228,12 +1055,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -1251,40 +1073,7 @@
       "classHash": "0x39954291",
       "crc": "0xc7a88dfc",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -1315,40 +1104,7 @@
       "classHash": "0x14f90405",
       "crc": "0x2f692a83",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -1399,30 +1155,21 @@
       "classHash": "0x15d3b4ec",
       "crc": "0xd3ef349d",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": 1,
-        "v2": [
-          44,
-          0,
-          0,
-          0
-        ],
-        "v3": [
-          45,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          46,
-          0,
-          0,
-          0
-        ],
-        "v5": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
-        "v6": "",
-        "v7": "",
-        "v8": ""
+        "Shape": {
+          "refInstanceId": 44
+        },
+        "FilterInfo": {
+          "refInstanceId": 45
+        },
+        "UserData": {
+          "refInstanceId": 46
+        },
+        "CollisionFilterResource": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
+        "CollisionMaterialResource": "",
+        "JointNameA": "",
+        "JointNameB": ""
       },
       "userdataPath": null
     },
@@ -1435,16 +1182,17 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
-        "v3": 1,
-        "v4": [
-          [
-            47,
-            0,
-            0,
-            0
-          ]
+        "DependencyResources": [],
+        "Static": true,
+        "Colliders": [
+          {
+            "refInstanceId": 47
+          }
         ]
       },
       "userdataPath": null
@@ -1455,7 +1203,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -1474,7 +1222,7 @@
       "classHash": "0x4f64d7b8",
       "crc": "0x6588fd7b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_TriggerIds": [
           1092927894
         ],
@@ -1491,7 +1239,7 @@
       "classHash": "0x196c1d9d",
       "crc": "0x6832c03f",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -1501,7 +1249,7 @@
       "classHash": "0x0bc06a5b",
       "crc": "0xbbb34104",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_Area": "[Pos: 203.13379 207.48492 -179.42975, Extent: <3, 5, 5>]"
       },
       "userdataPath": null
@@ -1547,12 +1295,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -1607,12 +1350,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -1630,40 +1368,7 @@
       "classHash": "0x39954291",
       "crc": "0xc7a88dfc",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -1694,40 +1399,7 @@
       "classHash": "0x14f90405",
       "crc": "0x2f692a83",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -1778,30 +1450,21 @@
       "classHash": "0x15d3b4ec",
       "crc": "0xd3ef349d",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": 1,
-        "v2": [
-          61,
-          0,
-          0,
-          0
-        ],
-        "v3": [
-          62,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          63,
-          0,
-          0,
-          0
-        ],
-        "v5": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
-        "v6": "",
-        "v7": "",
-        "v8": ""
+        "Shape": {
+          "refInstanceId": 61
+        },
+        "FilterInfo": {
+          "refInstanceId": 62
+        },
+        "UserData": {
+          "refInstanceId": 63
+        },
+        "CollisionFilterResource": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
+        "CollisionMaterialResource": "",
+        "JointNameA": "",
+        "JointNameB": ""
       },
       "userdataPath": null
     },
@@ -1814,16 +1477,17 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
-        "v3": 1,
-        "v4": [
-          [
-            64,
-            0,
-            0,
-            0
-          ]
+        "DependencyResources": [],
+        "Static": true,
+        "Colliders": [
+          {
+            "refInstanceId": 64
+          }
         ]
       },
       "userdataPath": null
@@ -1834,7 +1498,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -1853,7 +1517,7 @@
       "classHash": "0x4f64d7b8",
       "crc": "0x6588fd7b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_TriggerIds": [
           1092927894
         ],
@@ -1870,7 +1534,7 @@
       "classHash": "0x196c1d9d",
       "crc": "0x6832c03f",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -1880,7 +1544,7 @@
       "classHash": "0x0bc06a5b",
       "crc": "0xbbb34104",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_Area": "[Pos: 156.37067 218.96434 -241.50278, Extent: <10.198773, 5, 8>]"
       },
       "userdataPath": null
@@ -1926,12 +1590,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -1986,12 +1645,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -2009,40 +1663,7 @@
       "classHash": "0x39954291",
       "crc": "0xc7a88dfc",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -2073,40 +1694,7 @@
       "classHash": "0x14f90405",
       "crc": "0x2f692a83",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -2157,30 +1745,21 @@
       "classHash": "0x15d3b4ec",
       "crc": "0xd3ef349d",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": 1,
-        "v2": [
-          78,
-          0,
-          0,
-          0
-        ],
-        "v3": [
-          79,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          80,
-          0,
-          0,
-          0
-        ],
-        "v5": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
-        "v6": "",
-        "v7": "",
-        "v8": ""
+        "Shape": {
+          "refInstanceId": 78
+        },
+        "FilterInfo": {
+          "refInstanceId": 79
+        },
+        "UserData": {
+          "refInstanceId": 80
+        },
+        "CollisionFilterResource": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
+        "CollisionMaterialResource": "",
+        "JointNameA": "",
+        "JointNameB": ""
       },
       "userdataPath": null
     },
@@ -2193,16 +1772,17 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
-        "v3": 1,
-        "v4": [
-          [
-            81,
-            0,
-            0,
-            0
-          ]
+        "DependencyResources": [],
+        "Static": true,
+        "Colliders": [
+          {
+            "refInstanceId": 81
+          }
         ]
       },
       "userdataPath": null
@@ -2213,7 +1793,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -2232,7 +1812,7 @@
       "classHash": "0x4f64d7b8",
       "crc": "0x6588fd7b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_TriggerIds": [
           3368880911
         ],
@@ -2249,7 +1829,7 @@
       "classHash": "0x196c1d9d",
       "crc": "0x6832c03f",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -2259,7 +1839,7 @@
       "classHash": "0x0bc06a5b",
       "crc": "0xbbb34104",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_Area": "[Pos: 198.30264 221.25768 -235.67355, Extent: <12, 5, 15>]"
       },
       "userdataPath": null
@@ -2305,12 +1885,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -2365,12 +1940,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -2388,40 +1958,7 @@
       "classHash": "0x39954291",
       "crc": "0xc7a88dfc",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -2452,40 +1989,7 @@
       "classHash": "0x14f90405",
       "crc": "0x2f692a83",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -2536,30 +2040,21 @@
       "classHash": "0x15d3b4ec",
       "crc": "0xd3ef349d",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": 1,
-        "v2": [
-          95,
-          0,
-          0,
-          0
-        ],
-        "v3": [
-          96,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          97,
-          0,
-          0,
-          0
-        ],
-        "v5": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
-        "v6": "",
-        "v7": "",
-        "v8": ""
+        "Shape": {
+          "refInstanceId": 95
+        },
+        "FilterInfo": {
+          "refInstanceId": 96
+        },
+        "UserData": {
+          "refInstanceId": 97
+        },
+        "CollisionFilterResource": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
+        "CollisionMaterialResource": "",
+        "JointNameA": "",
+        "JointNameB": ""
       },
       "userdataPath": null
     },
@@ -2572,16 +2067,17 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
-        "v3": 1,
-        "v4": [
-          [
-            98,
-            0,
-            0,
-            0
-          ]
+        "DependencyResources": [],
+        "Static": true,
+        "Colliders": [
+          {
+            "refInstanceId": 98
+          }
         ]
       },
       "userdataPath": null
@@ -2592,7 +2088,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -2611,7 +2107,7 @@
       "classHash": "0x4f64d7b8",
       "crc": "0x6588fd7b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_TriggerIds": [
           1460536172
         ],
@@ -2628,7 +2124,7 @@
       "classHash": "0x196c1d9d",
       "crc": "0x6832c03f",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -2638,7 +2134,7 @@
       "classHash": "0x0bc06a5b",
       "crc": "0xbbb34104",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_Area": "[Pos: 148.52115 206.90796 -166.40419, Extent: <24.143902, 5, 13.660289>]"
       },
       "userdataPath": null
@@ -2684,12 +2180,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -2744,12 +2235,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -2767,40 +2253,7 @@
       "classHash": "0x39954291",
       "crc": "0xc7a88dfc",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -2831,40 +2284,7 @@
       "classHash": "0x14f90405",
       "crc": "0x2f692a83",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -2915,30 +2335,21 @@
       "classHash": "0x15d3b4ec",
       "crc": "0xd3ef349d",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": 1,
-        "v2": [
-          112,
-          0,
-          0,
-          0
-        ],
-        "v3": [
-          113,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          114,
-          0,
-          0,
-          0
-        ],
-        "v5": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
-        "v6": "",
-        "v7": "",
-        "v8": ""
+        "Shape": {
+          "refInstanceId": 112
+        },
+        "FilterInfo": {
+          "refInstanceId": 113
+        },
+        "UserData": {
+          "refInstanceId": 114
+        },
+        "CollisionFilterResource": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
+        "CollisionMaterialResource": "",
+        "JointNameA": "",
+        "JointNameB": ""
       },
       "userdataPath": null
     },
@@ -2951,16 +2362,17 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
-        "v3": 1,
-        "v4": [
-          [
-            115,
-            0,
-            0,
-            0
-          ]
+        "DependencyResources": [],
+        "Static": true,
+        "Colliders": [
+          {
+            "refInstanceId": 115
+          }
         ]
       },
       "userdataPath": null
@@ -2971,7 +2383,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -2990,7 +2402,7 @@
       "classHash": "0x4f64d7b8",
       "crc": "0x6588fd7b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_TriggerIds": [
           3368880911
         ],
@@ -3007,7 +2419,7 @@
       "classHash": "0x196c1d9d",
       "crc": "0x6832c03f",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -3017,7 +2429,7 @@
       "classHash": "0x0bc06a5b",
       "crc": "0xbbb34104",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_Area": "[Pos: 181.7537 206.90787 -189.61093, Extent: <14.584691, 5, 26.25385>]"
       },
       "userdataPath": null
@@ -3063,12 +2475,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -3123,12 +2530,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -3146,40 +2548,7 @@
       "classHash": "0x39954291",
       "crc": "0xc7a88dfc",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -3210,40 +2579,7 @@
       "classHash": "0x14f90405",
       "crc": "0x2f692a83",
       "fields": {
-        "v0": [
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          255,
-          255,
-          127,
-          127,
-          0,
-          0,
-          0,
-          0,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          255,
-          255,
-          127,
-          255,
-          0,
-          0,
-          0,
-          0
-        ],
+        "BoundingAabb": "AABB(<3.4028235E+38, 3.4028235E+38, 3.4028235E+38> <-3.4028235E+38, -3.4028235E+38, -3.4028235E+38>)",
         "v1": [
           0,
           0,
@@ -3294,30 +2630,21 @@
       "classHash": "0x15d3b4ec",
       "crc": "0xd3ef349d",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": 1,
-        "v2": [
-          129,
-          0,
-          0,
-          0
-        ],
-        "v3": [
-          130,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          131,
-          0,
-          0,
-          0
-        ],
-        "v5": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
-        "v6": "",
-        "v7": "",
-        "v8": ""
+        "Shape": {
+          "refInstanceId": 129
+        },
+        "FilterInfo": {
+          "refInstanceId": 130
+        },
+        "UserData": {
+          "refInstanceId": 131
+        },
+        "CollisionFilterResource": "System/Collision/Filter/Zone_Zone/Zone_Zone_Player.cfil",
+        "CollisionMaterialResource": "",
+        "JointNameA": "",
+        "JointNameB": ""
       },
       "userdataPath": null
     },
@@ -3330,16 +2657,17 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
-        "v3": 1,
-        "v4": [
-          [
-            132,
-            0,
-            0,
-            0
-          ]
+        "DependencyResources": [],
+        "Static": true,
+        "Colliders": [
+          {
+            "refInstanceId": 132
+          }
         ]
       },
       "userdataPath": null
@@ -3350,7 +2678,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -3369,7 +2697,7 @@
       "classHash": "0x4f64d7b8",
       "crc": "0x6588fd7b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_TriggerIds": [
           1460536172
         ],
@@ -3386,7 +2714,7 @@
       "classHash": "0x196c1d9d",
       "crc": "0x6832c03f",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -3396,7 +2724,7 @@
       "classHash": "0x0bc06a5b",
       "crc": "0xbbb34104",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_Area": "[Pos: 172.55638 206.90802 -150.43011, Extent: <29.068691, 5, 10.979766>]"
       },
       "userdataPath": null
@@ -3442,12 +2770,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -3473,12 +2796,6 @@
       },
       {
         "instanceId": 11,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 11,
         "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
@@ -3486,36 +2803,6 @@
       {
         "instanceId": 12,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 12,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 15,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 16,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 17,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -3527,12 +2814,6 @@
       },
       {
         "instanceId": 30,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 30,
         "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
@@ -3540,36 +2821,6 @@
       {
         "instanceId": 31,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 31,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 32,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 33,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 34,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 35,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -3581,12 +2832,6 @@
       },
       {
         "instanceId": 47,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 47,
         "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
@@ -3594,36 +2839,6 @@
       {
         "instanceId": 48,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 48,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 49,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 50,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 51,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 52,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -3635,12 +2850,6 @@
       },
       {
         "instanceId": 64,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 64,
         "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
@@ -3648,36 +2857,6 @@
       {
         "instanceId": 65,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 65,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 66,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 67,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 68,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 69,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -3689,12 +2868,6 @@
       },
       {
         "instanceId": 81,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 81,
         "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
@@ -3702,36 +2875,6 @@
       {
         "instanceId": 82,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 82,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 83,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 84,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 85,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 86,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -3743,12 +2886,6 @@
       },
       {
         "instanceId": 98,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 98,
         "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
@@ -3756,36 +2893,6 @@
       {
         "instanceId": 99,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 99,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 100,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 101,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 102,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 103,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -3797,12 +2904,6 @@
       },
       {
         "instanceId": 115,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 115,
         "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
@@ -3810,36 +2911,6 @@
       {
         "instanceId": 116,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 116,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 117,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 118,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 119,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 120,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -3851,12 +2922,6 @@
       },
       {
         "instanceId": 132,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 132,
         "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
@@ -3864,36 +2929,6 @@
       {
         "instanceId": 133,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 133,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 134,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 135,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 136,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 137,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       }

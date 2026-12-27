@@ -89,12 +89,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -139,12 +134,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -181,7 +171,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVWATER",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -193,19 +183,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -218,7 +198,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXBODSCALE",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -230,19 +210,9 @@
           128,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -255,7 +225,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "WATSCALE_UNIQ",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -267,19 +237,9 @@
           128,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 1,
         "AllResource": false
       },
@@ -292,7 +252,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "WATSCALE_UNIQ",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -304,19 +264,9 @@
           128,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -329,7 +279,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVCOLOR",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -341,19 +291,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -366,7 +306,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVWATER",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -378,19 +318,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 1,
         "AllResource": false
       },
@@ -403,7 +333,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXBODSCALE",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -415,19 +345,9 @@
           128,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 1,
         "AllResource": false
       },
@@ -440,7 +360,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVCOLOR",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -452,19 +372,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 1,
         "AllResource": false
       },
@@ -488,7 +398,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/01_act/4000_fi-rda/fi-rda_4210_00.efx",
           "Art/Effect/01_act/4000_fi-rda/fi-rda_4212_00.efx"
         ],
@@ -614,7 +524,7 @@
       "classHash": "0xa5e90725",
       "crc": "0xa052068c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": [
           {
             "refInstanceId": 16
@@ -628,13 +538,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 17,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

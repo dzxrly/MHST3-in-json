@@ -8,14 +8,17 @@
 > - `_layout` / `_usr` / `_rsz`：`repack` 文档中记录原始 `.user.3` 物理容器布局与依赖表的元数据字段。修改数据时须保留 `_layout`、`_usr.header_padding_hex`、`_usr.userdata`、`_usr.info` 和 `_rsz.userdata` 不变；新增或修改非空 `Resource` 路径时，须在 `_usr.resources` 中登记。
 > - `_roots` / `_instances` / `ref_instance_id`：`repack` 文档中的根实例编号数组、稠密实例表（含 `"0"` 空槽位）和实例引用标记。
 > - `raw` 字段用十六进制字符串保存原始字节。例如，PyREUser3 按模板声明的字节数读取 `C8` 类型的字段，并将原始内容保存在 `raw` 中。
+> - `crc?` / `soundId`：`.msg.23.json` 条目中同一数值字段在旧版与 REMSG_Converter 2.0.1 新版导出中的键名。
+> - `%USERPROFILE%` / `%ProgramFiles(x86)%`：Windows 环境变量，分别指向当前用户主目录和 32 位程序默认安装目录。
 
 当前能力：
 
-- `.user.3 -> JSON`：按 RE_RSZ 模板解析二进制数据库；默认导出只读 `readable` `.user.3.json`，需要封包时通过 `python -m pyreuser3 export --json-format repack` 或库 API 导出 `.user.3.pack.json`；
+- `.user.3 -> JSON`：按 RE_RSZ 模板解析已解包的二进制数据库原件；默认导出只读 `readable` `.user.3.json`，需要封包时通过 `python -m pyreuser3 export --json-format repack` 或库 API 导出 `.user.3.pack.json`；
 - `JSON -> .user.3`：通过 `python -m pyreuser3 pack` 或库 API，将 `repack` 格式 JSON 重新封回 `.user.3`；普通 `readable` `.user.3.json` 为只读格式，不能封包；
 - callback 修改流程：找到指定 `.user.3` 后，解析成 `repack` 完整实例表 JSON 传给 callback，由 callback 修改并返回，再自动封包到指定目录；
-- 本地 Web UI：`pyreuser3.web` 提供 `.user.3` 只读 `readable` 导出页面；根目录 `web.py` 复用它，并额外扩展当前项目专属的 `.msg.23` 转 JSON 页面；网页不提供封包功能；
-- CLI 批处理：`main.py export`（仅支持 `export`，可省略子命令）批量导出只读 `.user.3.json`，并调用 `REMSG_Converter` 子模块转换 `.msg.23`；`repack` 导出与封包由 `python -m pyreuser3` 提供；
+- 本地 Web UI：`pyreuser3.web` 仅提供 `.user.3` 只读 `readable` 导出页面；根目录 `web.py` 复用它，并在 `/msg` 额外提供 `.msg.23` 原件转 JSON 页面；网页不提供封包功能；
+- CLI 批处理：`main.py export`（仅支持 `export`，可省略子命令）支持混合目录或单个 `.user.3` 文件，批量导出只读 `.user.3.json` 并调用 `REMSG_Converter`（2.0.1）子模块转换 `.msg.23`；`repack` 导出与封包仅由 `python -m pyreuser3` 或库 API 提供；
+- 导出时请选择解包后的二进制原件。仓库 `MHST3-in-json/natives/` 中的 JSON 仅供查阅。
 - Rich 批处理输出：底部固定显示当前进度条，上方滚动输出发现文件、开始处理、成功和失败等日志；
 - 可配置 magic：`user_magic` 和 `rsz_magic` 都可通过类参数或命令行参数覆盖，默认保留当前项目使用的值；
 - 显式依赖：不会自动寻找 `rsz*.json`、`il2cpp_dump.json` 或 `Enums_Internal.json`，调用方必须明确传入所需文件路径。
@@ -26,33 +29,28 @@
 main.py            # 命令行入口：仅 export（可省略子命令），直接调用 pyreuser3 与 msg_converter.py
 web.py             # 项目 Web 启动器：直接复用 pyreuser3.web，并额外提供 /msg
 msg_converter.py   # .msg.23 转 JSON 的子模块包装
-REMSG_Converter/   # .msg.23 转换所需子模块
-requirements.txt   # 主项目依赖，固定 pyreuser3==0.10.2，另含 chardet、mmh3
+REMSG_Converter/   # .msg.23 转换所需子模块（上游 2.0.1 标签，提交 4289554）
+requirements.txt   # 主项目依赖，固定 pyreuser3==0.10.3、chardet==7.8.0、mmh3==5.3.2
 ```
-
-本仓库使用 PyREUser3 0.10.2。其他项目可直接从 `pyreuser3` 导入所需的类。
 
 ## 环境与依赖
 
-推荐使用你已经配置好的 conda 环境：
-
-```bash
-conda activate rersz
-pip install -r requirements.txt
-```
-
-如果只把 `pyreuser3` 当作库导入使用，可以直接安装 PyREUser3：
-
-```bash
-pip install "pyreuser3==0.10.2"
-```
-
-如果需要用 `main.py export` 或根目录 `web.py` 的 `/msg` 页面转换 `.msg.23`，还需要初始化子模块并安装 `REMSG_Converter` 的依赖：
+`REMSG_Converter` 2.0.1 要求 Python 3.14 或更高版本。激活对应环境后，在新克隆的仓库中初始化子模块并安装依赖。
 
 ```bash
 git submodule update --init --recursive
-pip install -r REMSG_Converter/requirements.txt
+python -m pip install -r requirements.txt
 ```
+
+主 `requirements.txt` 已固定 `pyreuser3==0.10.3`、`chardet==7.8.0`、`mmh3==5.3.2`。无需再执行 `pip install -r REMSG_Converter/requirements.txt`，也无需安装子模块 `pyproject.toml` 中声明的构建依赖（如 `pyinstaller`）。
+
+如果只把 `pyreuser3` 当作库导入使用，不需要初始化子模块或安装整仓库依赖，可直接安装 PyREUser3：
+
+```bash
+python -m pip install "pyreuser3==0.10.3"
+```
+
+单独使用 `pyreuser3` 时仅处理 `.user.3`，不依赖 `REMSG_Converter` 或整仓库固定的 `chardet`、`mmh3`。
 
 运行 `.user.3` 转换时，需要你自己准备并显式传入：
 
@@ -131,7 +129,7 @@ run_server(WebSettings(port=9000))
 
 ## 命令行使用
 
-根目录 `main.py` 仅支持 `export` 子命令（为了兼容旧用法，可省略 `export`），用于导出只读 `readable` `.user.3.json` 并同时转换输入目录中的 `.msg.23`；`main.py` 不支持 `pack`。
+根目录 `main.py` 仅支持 `export`，可省略子命令名。输入可以是单个 `.user.3`（含 `.user.3.*`）原件，也可以是目录。目录模式会先转换 `.msg.23`，随后导出只读的 `.user.3.json`。应用排除规则后，目录中仍需至少有一个 `.user.3` 原件。只转换消息时，请使用 `web.py` 的 [消息页面](http://127.0.0.1:8765/msg)。
 
 `repack` 导出和封包使用已安装包的 CLI：
 
@@ -190,7 +188,18 @@ python main.py export ^
 
 `main.py` 和 `web.py` 直接调用上游 `pyreuser3` 导出 `.user.3`。遇到这些非有限浮点数时，浮点与向量字段保留为 `{"raw": "<十六进制字节>", "type": "<字段类型>"}`，不再写成 `"NaN"` 等 JSON 字符串，且序列化时启用 `allow_nan=False`。封包时数值型 `NaN` 和无穷大会报错，非有限分量必须保留 `raw` 字节。
 
-直接导出时，枚举表写入所选输出目录。仓库的 [convert.bat](../convert.bat) 将数据写入 `MHST3-in-json/natives/`，在两类文件全部转换成功后，把枚举表移到与 `natives/` 同级的 `MHST3-in-json/Enums_Internal.json`。任一文件转换失败时，`main.py` 会在汇总后返回非零退出码，批处理保留原有的同级枚举表。
+直接导出时，枚举表写入所选输出目录。仓库的 [convert.bat](../convert.bat) 依次接受三个可选参数。
+
+1. 输入目录：默认 `%USERPROFILE%\Downloads\MHST3\natives`
+2. dump 文件：默认 `%ProgramFiles(x86)%\Steam\steamapps\common\MONSTER_HUNTER_STORIES_3_TWISTED_REFLECTION\il2cpp_dump.json`
+3. 包输出根：默认脚本旁的 `MHST3-in-json`
+
+批处理使用脚本所在目录的 `rszmhst3.json`，跳过 `Voxel` 目录，将数据写入 `<包输出根>\natives\`。转换全部成功后，脚本把枚举表移到 `<包输出根>\Enums_Internal.json`。任一文件转换失败时，`main.py` 返回非零退出码，包根目录原有的枚举表保持不变。要包含 `Voxel`，请直接运行 `main.py export` 并省略 `-x`。
+
+```bat
+convert.bat
+convert.bat "D:\game_dump\natives" "D:\game\il2cpp_dump.json" "D:\out\MHST3-in-json"
+```
 
 需要后续修改并封回时，请从原始 `.user.3`（支持 `*.user.3` 及 `*.user.3.*`）单独导出 `repack` JSON 到独立目录：
 
@@ -467,11 +476,13 @@ packer.pack_directory(
 - `_source`：来源信息；`_roots`：根实例编号数组；`_instances`：从 `"0"`（null 槽位）开始的稠密实例表。
 - `_unsupported`：非空时封包会拒绝写入；`_warnings`：提示实验性布局、未解析实例或保留为 `_raw_array_count` / `_raw_array_hex` 的大定宽数组。
 
-PyREUser3 0.10.2 的重要 JSON 差异与修改规则：
+PyREUser3 0.10.3 的重要 JSON 差异与修改规则（复现当前 MHST3 数据请使用仓库模板 `rszmhst3.json` 与同版 `il2cpp_dump.json`）：
 
 - **字符串与 `Resource`**：`String`、`Resource`、`RuntimeType` 在零长时导出为 `""`（`readable`）或 `null`（`repack`），单个终止符导出为 `""`；`C8` 保持 `raw`。所有非空 `Resource` 字段值（含数组与嵌套结构）都必须出现在 `_usr.resources` 中，否则封包会报错。
 - **数值与非有限浮点**：`Color` 为 4 个 `RGBA` 整数，`Position` 为 3 个 double，`Vec2`/`Vec3` 为 4 个 float；非有限分量保留为 `{"raw": "<hex>", "type": "<字段类型>"}`，封包拒绝数值型 `NaN`/无穷大（且仅在包含非有限分量时接受 `raw` 字节）。
-- **重名字段与 `index`**：`repack` 保留 `#1`、`#2` 等编号后缀，且要求编号键完整、不得保留无编号别名；`readable` 在 dump 元数据校验通过时还原嵌套路径，否则保留 `#`。真实的 `index` 字段会保留。
+- **重名字段、`v5` 键名与 `index`**：`v5` `repack` 字段键依据当前使用的模板决定（可能包含完整嵌套前缀，或在重名时使用 `#1`、`#2` 等编号后缀，以实际导出为准），且要求编号键完整、不得保留无编号别名；若切换了字段名已变更的模板，请从原始 `.user.3` 重新导出受影响的 JSON。`readable` 在 dump 元数据校验通过时还原嵌套路径，否则保留平铺键（含 `#` 编号）。真实的 `index` 字段会保留。
+- 本版的 9 份导航文件在 `via.navigation.MapAttributeHandle` 下以 `MapAttributeResourceHandle` 保存资源路径。旧模板将该字段解析为字符串 `v0`。路径值相同，新模板将其识别为 `Resource`。
+- 在 [WindManagerSetting.user.3.json](../MHST3-in-json/natives/STM/System/SystemSetting/WindManagerSetting.user.3.json) 中，`WindAnimationChain` 下的 `via.AnimationCurve3D` 已从 `v0` 到 `v8` 的原始字节改为具名字段。三个轴的 `XKeys`、`YKeys`、`ZKeys` 各有两个关键帧，时间为 0 和 100。`MinValue`、`MaxValue`、`LoopStartTime`、`LoopEndTime`、`LoopCount` 和 `LoopWrapNo` 分别保留取值范围和循环设置。
 - **对象引用**：`readable` 将空引用 `0` 与 `-1` 导出为 `null`；`repack` 原样保留 `{"ref_instance_id": 0}` 或 `{"ref_instance_id": -1}`。封包接受 `{"ref_instance_id": <整数>}`（禁止额外键或内嵌对象，仅允许已知实例编号或 `-1`）以及 `null`（按 `0` 写入）。
 - **枚举与 `Bitset`**。枚举按声明的位宽和符号处理，未声明的枚举保留原始整数。普通枚举字段支持整数、`"0x10"` 数字字符串和 `"[16] MemberName"` 标签。传入 `il2cpp_dump_path` 后还支持成员名，位掩码枚举可使用成员列表。`Bitset` 不接受枚举标签。
 - **曲线与结构**：经校验的 `via.KeyFrame`（标量与数组）导出为对象，匹配 `via.AnimationCurve` / `via.AnimationCurve3D` 的 `LoopCount` 导出为 `{"Count": ..., "High16": ...}`，缺少有效元数据或布局不匹配时保留 `raw`。对声明 `size=1` 的 `Struct` 占位宽度字段，无法确认字节宽度时会报错；空 `Struct` 数组仍支持。
@@ -509,9 +520,11 @@ converter = REUser3Converter(
 
 ## `.msg.23` 说明
 
-`pyreuser3` 的核心导出/封包类只处理 `.user.3`。`.msg.23` 的转换由根目录的 `msg_converter.py` 调用 `REMSG_Converter` 子模块完成。
+`pyreuser3` 的核心导出/封包类只处理 `.user.3`。`.msg.23` 的转换由根目录的 `msg_converter.py` 调用 `REMSG_Converter` 子模块（上游 `2.0.1` 标签，提交 `4289554`；其 `pyproject.toml` 声明 Python `>=3.14`）完成。
 
 只有使用 `main.py export` 或根目录 `web.py` 的 `/msg` 页面时，程序才会扫描并转换 `.msg.23`。`pyreuser3.web` 库内入口和 `pyreuser3` 的核心转换类都不会触发 `.msg.23` 逻辑，也不需要依赖 `REMSG_Converter`。
+
+仓库现有 `.msg.23.json` 样本（例如 `CommonEgg.msg.23.json`）中的条目字段键仍为 `crc?`，尚未用新版重新导出迁移。后续使用 REMSG_Converter 2.0.1 导出时，同一字段值会写入为 `soundId`。
 
 ## 常见问题
 

@@ -88,12 +88,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -138,12 +133,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -167,7 +157,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFX_Item_Color_06",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -179,19 +169,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          192,
-          194,
-          30,
-          255
-        ],
+        "Color": "FF1EC2C0",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -204,7 +184,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFX_Item_Color_07",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -216,19 +196,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          125,
-          39,
-          198,
-          255
-        ],
+        "Color": "FFC6277D",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -241,7 +211,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFX_Item_Color_08",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -253,19 +223,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          73,
-          229,
-          110,
-          255
-        ],
+        "Color": "FF6EE549",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -289,7 +249,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/00_cmn/7500_kznhit/cm_kzn_7623.efx"
         ],
         "TriggerId": 4294967295,
@@ -410,7 +370,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFX_Item_Color_06",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -422,19 +382,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          192,
-          194,
-          30,
-          255
-        ],
+        "Color": "FF1EC2C0",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -447,7 +397,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFX_Item_Color_07",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -459,19 +409,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          125,
-          39,
-          198,
-          255
-        ],
+        "Color": "FFC6277D",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -484,7 +424,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFX_Item_Color_08",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -496,19 +436,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          73,
-          229,
-          110,
-          255
-        ],
+        "Color": "FF6EE549",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -532,7 +462,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/00_cmn/7500_kznhit/cm_kzn_7623.efx"
         ],
         "TriggerId": 4294967295,
@@ -639,7 +569,7 @@
       "classHash": "0xa5e90725",
       "crc": "0xa052068c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": [
           {
             "refInstanceId": 10
@@ -656,13 +586,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 17,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

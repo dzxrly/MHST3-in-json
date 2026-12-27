@@ -88,12 +88,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -103,7 +98,7 @@
       "classHash": "0x8deea1d8",
       "crc": "0x29589c7b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "UnappliedSincePartsChanged": false
       },
       "userdataPath": null
@@ -114,7 +109,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": []
       },
@@ -126,7 +121,7 @@
       "classHash": "0xa6562c8b",
       "crc": "0x54da0259",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_DefaultID": 2
       },
       "userdataPath": null
@@ -137,7 +132,7 @@
       "classHash": "0x780daf15",
       "crc": "0xa653e583",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_OutlinePresetID": 0,
         "_IsBaby": false,
         "_RenderType": 0
@@ -150,7 +145,7 @@
       "classHash": "0x454fda0a",
       "crc": "0xa7c94f2b",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -173,7 +168,7 @@
       "classHash": "0x4cbce834",
       "crc": "0x6cb82e25",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_IsFixedMip": true
       },
       "userdataPath": null
@@ -215,43 +210,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 3,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

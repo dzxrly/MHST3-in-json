@@ -88,12 +88,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -138,12 +133,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -178,7 +168,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/00_cmn/7500_kznhit/cm_kzn_7637.efx"
         ],
         "TriggerId": 4294967295,
@@ -275,7 +265,7 @@
       "classHash": "0xa5e90725",
       "crc": "0xa052068c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": [
           {
             "refInstanceId": 7
@@ -289,13 +279,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 8,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

@@ -76,12 +76,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -91,34 +86,14 @@
       "classHash": "0xdf3fe39c",
       "crc": "0xddb4a9bc",
       "fields": {
-        "v0": [
-          0,
-          0,
-          180,
-          66
-        ],
-        "v1": [
-          205,
-          204,
-          204,
-          61
-        ],
+        "FOV": 90.0,
+        "NearClipPlane": 0.10000000149011612,
         "FarClipPlane": 1000.0,
         "VerticalEnable": false,
         "AspectRatio": 1.0,
-        "v5": [
-          0,
-          0,
-          240,
-          64
-        ],
-        "v6": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v7": 0
+        "LookAtDistance": 7.5,
+        "ProjectionType": 0,
+        "DebugCamera": false
       },
       "userdataPath": null
     },
@@ -153,7 +128,7 @@
       "classHash": "0x55c3e521",
       "crc": "0x3163670b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": {
           "refInstanceId": 4
         }
@@ -166,7 +141,7 @@
       "classHash": "0x85ef15b2",
       "crc": "0x395144d2",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_RtpcId": 36170749
       },
       "userdataPath": null
@@ -174,25 +149,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 3,
-        "field": "v7",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

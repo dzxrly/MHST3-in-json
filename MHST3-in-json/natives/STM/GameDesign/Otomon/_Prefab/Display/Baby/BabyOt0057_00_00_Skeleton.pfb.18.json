@@ -114,12 +114,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -129,7 +124,7 @@
       "classHash": "0x645fdb44",
       "crc": "0x7af11387",
       "fields": {
-        "v0": "Art/Model/character/ch90/057_0030/mod/ch90_057_0030.fbxskel"
+        "SkeletonResourceHandle": "Art/Model/character/ch90/057_0030/mod/ch90_057_0030.fbxskel"
       },
       "userdataPath": null
     },
@@ -140,7 +135,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 0,
         "BlendRate": 1.0,
@@ -155,37 +150,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 0,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -197,7 +172,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 1,
         "BlendRate": 1.0,
@@ -212,37 +187,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 0,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -267,7 +222,7 @@
         "ExpressionLOD": 0,
         "StopAtMotionEnd": false,
         "IntervalUpdateOption": 2,
-        "v14": "Art/Motion/02_Enemy_Otomon/em057/em057_UI_bank.motbank",
+        "MotionBankAsset": "Art/Motion/02_Enemy_Otomon/em057/em057_UI_bank.motbank",
         "UserVariables": "",
         "JointMap": "Art/Motion/02_Enemy_Otomon/em057/_Decorate/JointMap/em057_JointMap.jmap",
         "JointLODGroup": "",
@@ -321,7 +276,7 @@
       "classHash": "0xb5e17fd8",
       "crc": "0xe060daa9",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_IsFixedMip": true,
         "_OtomonBasicParam": {
           "refInstanceId": 7
@@ -335,7 +290,7 @@
       "classHash": "0x4f5a090b",
       "crc": "0xcad24d3b",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_DisableSeqCtrlList": []
       },
       "userdataPath": null
@@ -357,7 +312,7 @@
       "classHash": "0x2609fe06",
       "crc": "0xc93c5e94",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": false,
         "v2": false,
         "FilterParameterWLock": false,
@@ -393,7 +348,7 @@
       "classHash": "0xfdcea1a0",
       "crc": "0x3ba977dd",
       "fields": {
-        "v0": ""
+        "WindAsset": ""
       },
       "userdataPath": null
     },
@@ -404,55 +359,22 @@
       "crc": "0x1b00fa6c",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "v1": false,
         "UpdateTiming": 3,
         "Priority": 0,
-        "v4": "Art/Model/character/ch90/057_0000/mod/ch90_057_0000.chain2",
-        "v5": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "ChainAsset": "Art/Model/character/ch90/057_0000/mod/ch90_057_0000.chain2",
+        "BlendRate": 1.0,
         "AutoMotionBlendEnabled": false,
-        "v7": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "GroupPresetID": 0,
         "GroupPresetLerpFrame": 20.0,
-        "v9": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "CollisionPresetID": 0,
         "CollisionPresetLerpFrame": 20.0,
-        "v11": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v12": [
-          13,
-          0,
-          0,
-          0
-        ],
-        "v13": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v14": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "SubReduceDistance": 0.0,
+        "EnvWind": {
+          "refInstanceId": 13
+        },
+        "CalculateMode": 0,
+        "HighFpsCalculateMode": 0,
         "UpdateIntervalMode": 0,
         "UpdateInterval": 0,
         "StabilaizeNum": 20,
@@ -467,18 +389,8 @@
         "EnabledDynamicScaling": false,
         "EnabledStrictScale": false,
         "ReduceParentObject": "Ref<00000000-0000-0000-0000-000000000000 => >",
-        "v29": [
-          0,
-          0,
-          32,
-          65
-        ],
-        "v30": [
-          0,
-          0,
-          240,
-          66
-        ]
+        "GlobalColliderAreaLimitScale": 10.0,
+        "GlobalLimitFps": 120.0
       },
       "userdataPath": null
     },
@@ -490,13 +402,8 @@
       "fields": {
         "EnabledOverrideUpdateTiming": false,
         "Pause": false,
-        "v2": [
-          0,
-          0,
-          128,
-          63
-        ],
-        "v3": "",
+        "BlendRate": 1.0,
+        "JointConstraintsAsset": "",
         "OverrideUpdateTiming": 3
       },
       "userdataPath": null
@@ -582,7 +489,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -604,7 +511,7 @@
       "classHash": "0x16266900",
       "crc": "0x0204c581",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_MotionStatusSettingListData": {
           "refInstanceId": 0
         },
@@ -618,7 +525,7 @@
       "classHash": "0xa6562c8b",
       "crc": "0x54da0259",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_DefaultID": 2
       },
       "userdataPath": null
@@ -629,7 +536,7 @@
       "classHash": "0x780daf15",
       "crc": "0xa653e583",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_OutlinePresetID": 1,
         "_IsBaby": false,
         "_RenderType": 0
@@ -642,7 +549,7 @@
       "classHash": "0x454fda0a",
       "crc": "0xa7c94f2b",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -666,31 +573,7 @@
     "interpretedFields": [
       {
         "instanceId": 4,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
         "field": "v15",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v20",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -702,91 +585,13 @@
       },
       {
         "instanceId": 5,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
         "field": "v15",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
       {
         "instanceId": 5,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 11,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 14,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 22,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 23,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 24,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 25,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 26,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       }

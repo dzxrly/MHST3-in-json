@@ -85,12 +85,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -101,7 +96,7 @@
       "crc": "0x5004b92f",
       "fields": {
         "Enabled": true,
-        "v1": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveFsm_M_2B0_09.fsmv2",
+        "Resource": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveFsm_M_2B0_09.fsmv2",
         "DynamicReference": false,
         "ReferenceTreeReleaseTime": 0,
         "v4": [
@@ -140,7 +135,7 @@
       "crc": "0x5004b92f",
       "fields": {
         "Enabled": true,
-        "v1": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveParallelFsm_M_2B0_09_00.fsmv2",
+        "Resource": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveParallelFsm_M_2B0_09_00.fsmv2",
         "DynamicReference": false,
         "ReferenceTreeReleaseTime": 0,
         "v4": [
@@ -179,7 +174,7 @@
       "crc": "0x5004b92f",
       "fields": {
         "Enabled": true,
-        "v1": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveParallelFsm_M_2B0_09_01.fsmv2",
+        "Resource": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveParallelFsm_M_2B0_09_01.fsmv2",
         "DynamicReference": false,
         "ReferenceTreeReleaseTime": 0,
         "v4": [
@@ -218,7 +213,7 @@
       "crc": "0x5004b92f",
       "fields": {
         "Enabled": true,
-        "v1": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveParallelFsm_M_2B0_09_02.fsmv2",
+        "Resource": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveParallelFsm_M_2B0_09_02.fsmv2",
         "DynamicReference": false,
         "ReferenceTreeReleaseTime": 0,
         "v4": [
@@ -257,7 +252,7 @@
       "crc": "0x5004b92f",
       "fields": {
         "Enabled": true,
-        "v1": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveParallelFsm_M_2B0_09_03.fsmv2",
+        "Resource": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveParallelFsm_M_2B0_09_03.fsmv2",
         "DynamicReference": false,
         "ReferenceTreeReleaseTime": 0,
         "v4": [
@@ -296,53 +291,28 @@
       "crc": "0x7d719e6a",
       "fields": {
         "Enabled": true,
-        "v1": [
-          [
-            3,
-            0,
-            0,
-            0
-          ],
-          [
-            4,
-            0,
-            0,
-            0
-          ],
-          [
-            5,
-            0,
-            0,
-            0
-          ],
-          [
-            6,
-            0,
-            0,
-            0
-          ],
-          [
-            7,
-            0,
-            0,
-            0
-          ]
+        "Trees": [
+          {
+            "refInstanceId": 3
+          },
+          {
+            "refInstanceId": 4
+          },
+          {
+            "refInstanceId": 5
+          },
+          {
+            "refInstanceId": 6
+          },
+          {
+            "refInstanceId": 7
+          }
         ],
-        "v2": "",
-        "v3": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v5": 0,
-        "v6": 0,
+        "UserVariables": "",
+        "ExecLine": 0,
+        "ExecGroup": 0,
+        "PuppetMode": false,
+        "PuppetKeepActivation": false,
         "v7": [
           0,
           0,
@@ -358,7 +328,7 @@
       "classHash": "0x40f9f945",
       "crc": "0x20a647e1",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -371,10 +341,14 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
-        "v3": 1,
-        "v4": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveColliderSet_M_2B0_09.cset"
+        "DependencyResources": [],
+        "Static": true,
+        "Resource": "GameDesign/Story/MainStory/Chapter02/M_2B0/Objective/ObjectiveColliderSet_M_2B0_09.cset"
       },
       "userdataPath": null
     },
@@ -384,7 +358,7 @@
       "classHash": "0xa549262d",
       "crc": "0x406d8003",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     }
@@ -393,38 +367,8 @@
     "nativeDataInference": false,
     "interpretedFields": [
       {
-        "instanceId": 8,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
         "instanceId": 10,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 10,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 11,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       }

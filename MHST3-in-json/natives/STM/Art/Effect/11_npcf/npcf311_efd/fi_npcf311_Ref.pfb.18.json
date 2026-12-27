@@ -121,12 +121,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -171,12 +166,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -213,7 +203,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVWATER",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -225,19 +215,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -250,7 +230,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFX_ENV_EMISSIVE",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -262,19 +242,9 @@
           128,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -287,7 +257,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXSTONECOLOR",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -299,19 +269,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 1,
         "AllResource": false
       },
@@ -335,7 +295,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/01_act/30_fi-act/fi_act_001.efx",
           "Art/Effect/01_act/30_fi-act/fi_act_001b_pl.efx"
         ],
@@ -460,7 +420,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVWATER",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -472,19 +432,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -497,7 +447,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXBODSCALE",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -509,19 +459,9 @@
           128,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -534,7 +474,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVCOLOR",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -546,19 +486,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          0,
-          139,
-          255,
-          255
-        ],
+        "Color": "FFFF8B00",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -571,7 +501,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFX_ENV_EMISSIVE",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -583,19 +513,9 @@
           128,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -619,7 +539,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/01_act/30_fi-act/fi_act_005.efx"
         ],
         "TriggerId": 4294967295,
@@ -743,7 +663,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVWATER",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -755,19 +675,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -780,7 +690,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXBODSCALE",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -792,19 +702,9 @@
           128,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -828,7 +728,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/01_act/30_fi-act/fi_act_030_00_ot.efx"
         ],
         "TriggerId": 4294967295,
@@ -959,7 +859,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVWATER",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -971,19 +871,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -996,7 +886,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXBODSCALE",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1008,19 +898,9 @@
           128,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1033,7 +913,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVCOLOR",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -1045,19 +925,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1070,7 +940,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "WATSCALE_UNIQ",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1082,19 +952,9 @@
           0,
           63
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 1,
         "AllResource": false
       },
@@ -1118,7 +978,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/01_act/30_fi-act/fi_act_032_00_ot.efx",
           "Art/Effect/01_act/30_fi-act/fi_act_032_01_ot.efx"
         ],
@@ -1232,7 +1092,7 @@
       "classHash": "0xa5e90725",
       "crc": "0xa052068c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": [
           {
             "refInstanceId": 11
@@ -1293,12 +1153,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -1333,7 +1188,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_000.efx"
         ],
         "TriggerId": 4294967295,
@@ -1455,7 +1310,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_001.efx"
         ],
         "TriggerId": 4294967295,
@@ -1577,7 +1432,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_002.efx"
         ],
         "TriggerId": 4294967295,
@@ -1699,7 +1554,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_003.efx"
         ],
         "TriggerId": 4294967295,
@@ -1821,7 +1676,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_004.efx"
         ],
         "TriggerId": 4294967295,
@@ -1943,7 +1798,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_005.efx"
         ],
         "TriggerId": 4294967295,
@@ -2065,7 +1920,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_006.efx"
         ],
         "TriggerId": 4294967295,
@@ -2187,7 +2042,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_007.efx"
         ],
         "TriggerId": 4294967295,
@@ -2309,7 +2164,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_008.efx"
         ],
         "TriggerId": 4294967295,
@@ -2431,7 +2286,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_009.efx"
         ],
         "TriggerId": 4294967295,
@@ -2553,7 +2408,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_010.efx"
         ],
         "TriggerId": 4294967295,
@@ -2675,7 +2530,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_011.efx"
         ],
         "TriggerId": 4294967295,
@@ -2797,7 +2652,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/11_npcf/npcf311_efd/npc311_012.efx"
         ],
         "TriggerId": 4294967295,
@@ -2894,7 +2749,7 @@
       "classHash": "0xa5e90725",
       "crc": "0xa052068c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": [
           {
             "refInstanceId": 37
@@ -2944,19 +2799,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 32,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 74,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

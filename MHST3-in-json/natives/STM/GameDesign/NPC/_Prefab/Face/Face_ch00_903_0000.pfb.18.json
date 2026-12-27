@@ -100,12 +100,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -115,23 +110,13 @@
       "classHash": "0xbe980941",
       "crc": "0x190ba324",
       "fields": {
-        "v0": [
-          31,
-          0,
-          0,
-          0
-        ],
+        "RenderOutputID": 31,
         "Enabled": true,
-        "v2": "Art/Model/character/ch00/903/0000/ch00_903_0000.mesh",
-        "v3": "Art/Model/character/ch00/903/0000/ch00_903_0000.mdf2",
-        "v4": 0,
-        "v5": [
-          0,
-          0,
-          0,
-          63
-        ],
-        "v6": 0,
+        "Mesh": "Art/Model/character/ch00/903/0000/ch00_903_0000.mesh",
+        "Material": "Art/Model/character/ch00/903/0000/ch00_903_0000.mdf2",
+        "StaticMesh": false,
+        "SmallObjectCullingFactor": 0.5,
+        "SharedSkeleton": false,
         "SharedSkeletonGameObject": "Ref<00000000-0000-0000-0000-000000000000 => >",
         "BVHRebuildFactor": 0.25,
         "BVHCacheStrategy": 2,
@@ -141,419 +126,337 @@
         "PreferShadowCast": 2,
         "EnableRebraiding": 2,
         "v15": 0,
-        "v16": {
+        "AutoBoundingBoxExtentScaling": {
           "x": 1.0,
           "y": 1.0,
-          "z": 1.0,
-          "w": 0.0
+          "z": 1.0
         },
-        "v17": 1,
-        "v18": 0,
-        "v19": 1,
-        "v20": 1,
-        "v21": 0,
-        "v22": 0,
-        "v23": 0,
-        "v24": 1,
-        "v25": 1,
-        "v26": 0,
-        "v27": 0,
-        "v28": 1,
-        "v29": 1,
-        "v30": 0,
-        "v31": 0,
-        "v32": 0,
-        "v33": 0,
-        "v34": 0,
-        "v35": 0,
-        "v36": 0,
-        "v37": 0,
-        "v38": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v39": 1,
+        "DrawDefault": true,
+        "ManualBoundingBoxUpdated": false,
+        "FrustumCulling": true,
+        "OcclusionCulling": true,
+        "Occluder": false,
+        "OccluderByLod": 0,
+        "DrawLateOccluder": false,
+        "DrawVoxelize": true,
+        "DrawEnvmap": true,
+        "DrawDepthBlocker": false,
+        "DrawDepthOcclusion": false,
+        "DrawRaytracing": true,
+        "DrawSignedDistanceField": true,
+        "UseRayTraceUserShader": false,
+        "DrawGlobalSparseShadow": false,
+        "IgnoreDepth": false,
+        "IgnoreDepthTransparentCorrection": false,
+        "ViewSpaceScaling": false,
+        "MaskIgnoreDepthMesh": false,
+        "BeautyMaskFlag": false,
+        "UseMultiChannelBeautyMask": false,
+        "BeautyMaskChannel": 0,
+        "ReceiveSSSSSFlag": true,
         "v40": 0,
         "v41": 0,
-        "v42": [
-          3,
-          0,
-          0,
-          0
-        ],
-        "v43": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v44": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v45": 0,
-        "v46": 0,
-        "v47": [],
-        "v48": 0,
-        "v49": 0,
-        "v50": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v51": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v52": 0,
-        "v53": [
-          10,
-          0,
-          0,
-          0
-        ],
-        "v54": 0,
-        "v55": 1,
-        "v56": [
-          1,
-          0,
-          0,
-          0
-        ],
+        "StreamingPriority": 3,
+        "DrawPriorityBias": 0,
+        "TransparentBias": 0.0,
+        "ExplicitTransparentPriority": false,
+        "StencilValue": 0,
+        "Materials": [],
+        "UseStencilValuePriority": false,
+        "IgnoreDepthStencilValueWrite": false,
+        "DecalReciveMode": 0,
+        "EffectDecalReciveMode": 0,
+        "DrawPostDecal": false,
+        "MeshDecalPriority": 10,
+        "HighMeshletDecalPriority": false,
+        "DrawShadowCast": true,
+        "ShadowCastMode": 1,
         "v57": 0,
-        "v58": 0,
-        "v59": [
-          0,
-          0,
-          0,
-          0
+        "DrawFarCascadeShadowCast": false,
+        "LodSelectionAlogrithm": 0,
+        "LodMode": 0,
+        "LodLevel": 0,
+        "LodFollowTarget": "Ref<00000000-0000-0000-0000-000000000000 => >",
+        "EnableLodEffectiveRange": false,
+        "LodEffectiveRange": "Range(0, 0)",
+        "ShadowLodMode": 0,
+        "ShadowLodLevel": 0,
+        "EnableShadowLodEffectiveRange": false,
+        "ShadowLodEffectiveRange": "Range(0, 0)",
+        "ShaderLod": -1,
+        "RayTracingLowLod": 255,
+        "RayTracingHighLod": 255,
+        "RayTracingHighLodThreshold": 255,
+        "RayTracingLod": 255,
+        "PartsEnable": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
         ],
-        "v60": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v61": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v62": "00000000-0000-0000-0000-000000000000",
-        "v63": 0,
-        "v64": {
-          "x": 0.0,
-          "y": 0.0
-        },
-        "v65": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v66": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v67": 0,
-        "v68": {
-          "x": 0.0,
-          "y": 0.0
-        },
-        "v69": [
-          255,
-          255,
-          255,
-          255
-        ],
-        "v70": 255,
-        "v71": 255,
-        "v72": 255,
-        "v73": 255,
-        "v74": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          0,
-          1,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1
-        ],
-        "v75": 0,
-        "v76": 1,
-        "v77": 0,
-        "v78": 0,
-        "v79": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v80": 1,
-        "v81": 0,
-        "v82": 1,
-        "v83": [],
-        "v84": 0,
-        "v85": 0,
+        "PartsCaching": false,
+        "NormalRecalculationEnable": true,
+        "NREdgeExcluded": false,
+        "NormalRecalculationResizeLodEnable": false,
+        "NormalRecalculationResizeLod": 0,
+        "BlendShapeEnable": true,
+        "UseBlendShapeRealTimeLod": false,
+        "UseBlendShapeNormal": true,
+        "BlendShapeChannelWeights": [],
+        "DrawAABB": false,
+        "DrawOccluder": false,
         "v86": 0
       },
       "userdataPath": null
@@ -565,7 +468,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 0,
         "BlendRate": 1.0,
@@ -580,37 +483,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 1,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -622,7 +505,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 1,
         "BlendRate": 1.0,
@@ -637,37 +520,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 1,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -679,7 +542,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 1,
         "BlendRate": 1.0,
@@ -694,37 +557,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 1,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -736,7 +579,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 1,
         "BlendRate": 1.0,
@@ -751,37 +594,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 1,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -793,7 +616,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 1,
         "BlendRate": 1.0,
@@ -808,37 +631,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 1,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -850,7 +653,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 1,
         "BlendRate": 1.0,
@@ -865,37 +668,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 1,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -907,7 +690,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 1,
         "BlendRate": 1.0,
@@ -922,37 +705,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 0,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -964,7 +727,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 1,
         "BlendRate": 1.0,
@@ -979,37 +742,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 0,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -1021,7 +764,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 0,
         "BlendRate": 1.0,
@@ -1036,37 +779,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 1,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -1077,33 +800,13 @@
       "classHash": "0xdb4d45d9",
       "crc": "0x0b1c5280",
       "fields": {
-        "v0": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v1": 0,
-        "v2": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v3": 0,
-        "v4": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v5": 0,
-        "v6": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "v0": 0,
+        "OverwriteBankID": false,
+        "BankID": 0,
+        "OverwriteBankType": false,
+        "BankType": 0,
+        "OverwriteBankTypeMaskBit": false,
+        "BankTypeMaskBit": 0,
         "MotionBank": "Art/Motion/07_Facial/01_Cat_Bone/00_Cat_Facial_Base.motbank",
         "MotionList": ""
       },
@@ -1129,7 +832,7 @@
         "ExpressionLOD": 0,
         "StopAtMotionEnd": false,
         "IntervalUpdateOption": 2,
-        "v14": "Art/Motion/07_Facial/FC_903/FC_903_0000_MotBank.motbank",
+        "MotionBankAsset": "Art/Motion/07_Facial/FC_903/FC_903_0000_MotBank.motbank",
         "UserVariables": "",
         "JointMap": "Art/Motion/07_Facial/FC_903/FC_903_0000_Jointmap.jmap",
         "JointLODGroup": "",
@@ -1201,18 +904,13 @@
       "crc": "0xe3a6fb73",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "v1": false,
         "UpdateTiming": 3,
         "Priority": 0,
-        "v4": [
-          3,
-          0,
-          0,
-          0
-        ],
-        "v5": 0,
-        "v6": [],
-        "v7": ""
+        "MotionStartFrameMode": 3,
+        "AutoPlayMotionState": false,
+        "Layer": [],
+        "MotionBank": ""
       },
       "userdataPath": null
     },
@@ -1241,12 +939,7 @@
         "FixedSkinning": false,
         "BakedTextureSize": 512,
         "BakedTextureUV": 1,
-        "v4": [
-          1,
-          0,
-          0,
-          0
-        ]
+        "BakedTextureDilationCount": 1
       },
       "userdataPath": null
     },
@@ -1257,19 +950,19 @@
       "crc": "0x98a72f7d",
       "fields": {
         "RenderOutputID": 31,
-        "v1": 1,
+        "v1": true,
         "SmallObjectCullingFactor": 1.0,
-        "v3": 0,
-        "v4": 0,
-        "v5": 1,
-        "v6": 1,
-        "v7": 1,
-        "v8": 1,
-        "v9": 1,
-        "v10": 1,
-        "v11": 1,
-        "v12": 0,
-        "v13": 0
+        "Occluder": false,
+        "OcclusionCulling": false,
+        "DrawDefault": true,
+        "DrawShadowCast": true,
+        "DrawFarCascadeShadowCast": true,
+        "DrawEnvmap": true,
+        "DrawVoxelize": true,
+        "DrawRayTracing": true,
+        "DrawSignedDistanceField": true,
+        "Static": false,
+        "DebugDraw": false
       },
       "userdataPath": null
     },
@@ -1279,7 +972,7 @@
       "classHash": "0x7d73e023",
       "crc": "0xe50ce77c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_SeqFacialInterpolateFrame": 0.0,
         "_SeqFacialInterpolateFrameMax": -1.0,
         "_IsPnEyeControlAdjust": true
@@ -1292,7 +985,7 @@
       "classHash": "0xfdcea1a0",
       "crc": "0x3ba977dd",
       "fields": {
-        "v0": ""
+        "WindAsset": ""
       },
       "userdataPath": null
     },
@@ -1303,55 +996,22 @@
       "crc": "0x1b00fa6c",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "v1": false,
         "UpdateTiming": 3,
         "Priority": 0,
-        "v4": "Art/Model/character/ch00/903/0000/ch00_903_0000.chain2",
-        "v5": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "ChainAsset": "Art/Model/character/ch00/903/0000/ch00_903_0000.chain2",
+        "BlendRate": 1.0,
         "AutoMotionBlendEnabled": false,
-        "v7": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "GroupPresetID": 0,
         "GroupPresetLerpFrame": 20.0,
-        "v9": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "CollisionPresetID": 0,
         "CollisionPresetLerpFrame": 20.0,
-        "v11": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v12": [
-          20,
-          0,
-          0,
-          0
-        ],
-        "v13": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v14": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "SubReduceDistance": 0.0,
+        "EnvWind": {
+          "refInstanceId": 20
+        },
+        "CalculateMode": 0,
+        "HighFpsCalculateMode": 0,
         "UpdateIntervalMode": 0,
         "UpdateInterval": 0,
         "StabilaizeNum": 20,
@@ -1366,18 +1026,8 @@
         "EnabledDynamicScaling": false,
         "EnabledStrictScale": false,
         "ReduceParentObject": "Ref<00000000-0000-0000-0000-000000000000 => >",
-        "v29": [
-          0,
-          0,
-          32,
-          65
-        ],
-        "v30": [
-          0,
-          0,
-          240,
-          66
-        ]
+        "GlobalColliderAreaLimitScale": 10.0,
+        "GlobalLimitFps": 120.0
       },
       "userdataPath": null
     },
@@ -1397,7 +1047,7 @@
       "classHash": "0x23f9647a",
       "crc": "0x5407654c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_RegionNameHash": {
           "refInstanceId": 22
         },
@@ -1451,13 +1101,10 @@
         "UpdateMode": 0,
         "UpdateTiming": 0,
         "v3": 0,
-        "v4": [
-          [
-            25,
-            0,
-            0,
-            0
-          ]
+        "Layer": [
+          {
+            "refInstanceId": 25
+          }
         ]
       },
       "userdataPath": null
@@ -1468,157 +1115,7 @@
     "interpretedFields": [
       {
         "instanceId": 3,
-        "field": "v4",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
         "field": "v15",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v16",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 3,
-        "field": "v17",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v21",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v22",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v23",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v24",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v25",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v26",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v28",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v29",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v30",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v31",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v32",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v33",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v34",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v35",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v36",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v37",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v39",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -1636,169 +1133,7 @@
       },
       {
         "instanceId": 3,
-        "field": "v45",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v46",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v48",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v49",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v52",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v54",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v55",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
         "field": "v57",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v58",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v62",
-        "schemaType": "Data",
-        "interpretedType": "Guid"
-      },
-      {
-        "instanceId": 3,
-        "field": "v63",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v64",
-        "schemaType": "Data",
-        "interpretedType": "Vec2"
-      },
-      {
-        "instanceId": 3,
-        "field": "v67",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v68",
-        "schemaType": "Data",
-        "interpretedType": "Vec2"
-      },
-      {
-        "instanceId": 3,
-        "field": "v70",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v71",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v72",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v73",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v74",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v75",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v76",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v77",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v78",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v80",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v81",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v82",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v84",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v85",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -1810,43 +1145,13 @@
       },
       {
         "instanceId": 4,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
         "field": "v15",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
       {
         "instanceId": 4,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -1858,31 +1163,7 @@
       },
       {
         "instanceId": 5,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -1894,31 +1175,7 @@
       },
       {
         "instanceId": 6,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
-        "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -1930,31 +1187,7 @@
       },
       {
         "instanceId": 7,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -1966,31 +1199,7 @@
       },
       {
         "instanceId": 8,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -2002,31 +1211,7 @@
       },
       {
         "instanceId": 9,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 10,
-        "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -2038,31 +1223,7 @@
       },
       {
         "instanceId": 10,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 10,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 10,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 10,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 11,
-        "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -2074,31 +1235,7 @@
       },
       {
         "instanceId": 11,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 11,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 11,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 11,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 12,
-        "field": "v1",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
@@ -2110,145 +1247,7 @@
       },
       {
         "instanceId": 12,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 12,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 12,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 12,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 13,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 13,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 13,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 15,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 15,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v4",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v7",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v8",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v9",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v10",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v11",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v12",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v13",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 19,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 21,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 23,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       },

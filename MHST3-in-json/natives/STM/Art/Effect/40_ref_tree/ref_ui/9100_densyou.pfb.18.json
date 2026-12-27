@@ -93,12 +93,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -143,12 +138,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -183,7 +173,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9100_ui_densyou_env.efx"
         ],
         "TriggerId": 4294967295,
@@ -305,7 +295,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9101_ui_densyou_selected.efx"
         ],
         "TriggerId": 4294967295,
@@ -427,7 +417,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9101_ui_densyou_selected.efx"
         ],
         "TriggerId": 4294967295,
@@ -538,7 +528,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXUIDENCOLOR",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -550,19 +540,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          0,
-          163,
-          255,
-          255
-        ],
+        "Color": "FFFFA300",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -586,7 +566,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9102_ui_densyou_excuted.efx"
         ],
         "TriggerId": 4294967295,
@@ -701,7 +681,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXUIDENCOLOR",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -713,19 +693,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          91,
-          0,
-          255,
-          255
-        ],
+        "Color": "FFFF005B",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -749,7 +719,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9102_ui_densyou_excuted.efx"
         ],
         "TriggerId": 4294967295,
@@ -875,7 +845,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9103_ui_densyou_excuted_slot.efx"
         ],
         "TriggerId": 4294967295,
@@ -997,7 +967,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9103_ui_densyou_excuted_slot.efx"
         ],
         "TriggerId": 4294967295,
@@ -1108,7 +1078,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "PositionX",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1120,19 +1090,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1145,7 +1105,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "PositionY",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1157,19 +1117,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1193,7 +1143,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9104_ui_l_densyo_ch_2d.efx"
         ],
         "TriggerId": 4294967295,
@@ -1311,7 +1261,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "PositionX",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1323,19 +1273,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1348,7 +1288,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "PositionY",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1360,19 +1300,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1396,7 +1326,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9104_ui_l_densyo_ch_2d.efx"
         ],
         "TriggerId": 4294967295,
@@ -1514,7 +1444,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "PositionX",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1526,19 +1456,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1551,7 +1471,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "PositionY",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1563,19 +1483,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1599,7 +1509,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9105_ui_l_densyo_fix_2d.efx"
         ],
         "TriggerId": 4294967295,
@@ -1717,7 +1627,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "PositionX",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1729,19 +1639,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1754,7 +1654,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "PositionY",
-        "v1": [
+        "Type": [
           0,
           0,
           0,
@@ -1766,19 +1666,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1802,7 +1692,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/35_ui/9105_ui_l_densyo_fix_2d.efx"
         ],
         "TriggerId": 4294967295,
@@ -1906,7 +1796,7 @@
       "classHash": "0xa5e90725",
       "crc": "0xa052068c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": [
           {
             "refInstanceId": 7
@@ -1950,13 +1840,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 48,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }
