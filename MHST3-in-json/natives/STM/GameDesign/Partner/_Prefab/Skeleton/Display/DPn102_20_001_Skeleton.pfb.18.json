@@ -102,12 +102,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -117,7 +112,7 @@
       "classHash": "0x645fdb44",
       "crc": "0x7af11387",
       "fields": {
-        "v0": "Art/Model/character/ch03/000_0010/ch03_000_0010.fbxskel"
+        "SkeletonResourceHandle": "Art/Model/character/ch03/000_0010/ch03_000_0010.fbxskel"
       },
       "userdataPath": null
     },
@@ -128,7 +123,7 @@
       "crc": "0x95ae7296",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 0,
         "BlendRate": 1.0,
@@ -143,37 +138,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 1,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -198,7 +173,7 @@
         "ExpressionLOD": 0,
         "StopAtMotionEnd": false,
         "IntervalUpdateOption": 2,
-        "v14": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0006/U0006_UI_Bank.motbank",
+        "MotionBankAsset": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0006/U0006_UI_Bank.motbank",
         "UserVariables": "",
         "JointMap": "",
         "JointLODGroup": "",
@@ -243,13 +218,8 @@
       "fields": {
         "EnabledOverrideUpdateTiming": false,
         "Pause": false,
-        "v2": [
-          0,
-          0,
-          128,
-          63
-        ],
-        "v3": "Art/Model/character/ch02/000_0000/ch02_000_0000_drv.jcns",
+        "BlendRate": 1.0,
+        "JointConstraintsAsset": "Art/Model/character/ch02/000_0000/ch02_000_0000_drv.jcns",
         "OverrideUpdateTiming": 3
       },
       "userdataPath": null
@@ -286,7 +256,7 @@
       "classHash": "0x288ba5e8",
       "crc": "0x0e5709d8",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_IsFixedMip": true,
         "_PartnerBasicParam": {
           "refInstanceId": 8
@@ -333,7 +303,7 @@
       "classHash": "0xa6562c8b",
       "crc": "0x54da0259",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_DefaultID": 2
       },
       "userdataPath": null
@@ -360,7 +330,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -379,7 +349,7 @@
       "classHash": "0x16266900",
       "crc": "0x0204c581",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_MotionStatusSettingListData": {
           "refInstanceId": 0
         },
@@ -393,7 +363,7 @@
       "classHash": "0x780daf15",
       "crc": "0xa653e583",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_OutlinePresetID": 0,
         "_IsBaby": false,
         "_RenderType": 0
@@ -406,7 +376,7 @@
       "classHash": "0x454fda0a",
       "crc": "0xa7c94f2b",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -430,73 +400,13 @@
     "interpretedFields": [
       {
         "instanceId": 4,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
         "field": "v15",
         "schemaType": "Data",
         "interpretedType": "U8"
       },
       {
         "instanceId": 4,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 12,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 15,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 16,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 17,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 18,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       }

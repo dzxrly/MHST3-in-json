@@ -100,12 +100,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -150,12 +145,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -190,7 +180,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_00_leaf.efx"
         ],
         "TriggerId": 4294967295,
@@ -312,7 +302,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_01_leafflow.efx"
         ],
         "TriggerId": 4294967295,
@@ -434,7 +424,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_02_leaf.efx"
         ],
         "TriggerId": 4294967295,
@@ -556,7 +546,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_03_waterwheel.efx"
         ],
         "TriggerId": 4294967295,
@@ -678,7 +668,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_04_water.efx"
         ],
         "TriggerId": 4294967295,
@@ -800,7 +790,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_05_waterwheel.efx"
         ],
         "TriggerId": 4294967295,
@@ -922,7 +912,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_06_water.efx"
         ],
         "TriggerId": 4294967295,
@@ -1033,7 +1023,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVCOLOR",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -1045,19 +1035,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1081,7 +1061,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_07_chimney.efx"
         ],
         "TriggerId": 4294967295,
@@ -1196,7 +1176,7 @@
       "crc": "0xd681537e",
       "fields": {
         "v0": "VFXENVCOLOR",
-        "v1": [
+        "Type": [
           1,
           0,
           0,
@@ -1208,19 +1188,9 @@
           0,
           0
         ],
-        "v3": [
-          0,
-          0,
-          128,
-          63
-        ],
+        "BoolValue": 1.0,
         "v4": "",
-        "v5": [
-          255,
-          255,
-          255,
-          255
-        ],
+        "Color": "FFFFFFFF",
         "ResourceIndex": 0,
         "AllResource": false
       },
@@ -1244,7 +1214,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_08_chimney.efx"
         ],
         "TriggerId": 4294967295,
@@ -1370,7 +1340,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_09_fish.efx"
         ],
         "TriggerId": 4294967295,
@@ -1492,7 +1462,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_10_fire.efx"
         ],
         "TriggerId": 4294967295,
@@ -1614,7 +1584,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_11_glow.efx"
         ],
         "TriggerId": 4294967295,
@@ -1736,7 +1706,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/30_stage/scr_common/600_set_unique/621_12_dropwater.efx"
         ],
         "TriggerId": 4294967295,
@@ -1833,7 +1803,7 @@
       "classHash": "0xa5e90725",
       "crc": "0xa052068c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": [
           {
             "refInstanceId": 7
@@ -1883,13 +1853,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 46,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

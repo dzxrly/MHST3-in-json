@@ -76,12 +76,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -91,41 +86,16 @@
       "classHash": "0x25f55eb4",
       "crc": "0x6dc8dfbe",
       "fields": {
-        "v0": 1,
-        "v1": "GUI/ui030000/ui031700/ui031700.gui",
-        "v2": [
-          0,
-          0,
-          128,
-          63
-        ],
-        "v3": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Enabled": true,
+        "Asset": "GUI/ui030000/ui031700/ui031700.gui",
+        "PlaySpeed": 1.0,
+        "Segment": 0,
+        "SoftParticleDistType": 0,
         "SoftParticleDist": 0.0,
-        "v6": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "v7": "",
-        "v8": 1,
-        "v9": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "RenderOutputID": 1,
+        "RenderTarget": "",
+        "RenderTargetClear": true,
+        "GUICameraTargetID": 0
       },
       "userdataPath": null
     },
@@ -143,120 +113,73 @@
       "classHash": "0x79ca8074",
       "crc": "0xe8c64333",
       "fields": {
-        "v0": "",
-        "v1": "",
-        "v2": 1,
-        "v3": 1,
-        "v4": [
-          0,
-          0
-        ],
-        "v5": {
+        "Name": "",
+        "Tag": "",
+        "Visible": true,
+        "HitVisible": true,
+        "Priority": 0,
+        "Position": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v6": {
+        "Rotation": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v7": {
-          "x": 100.0,
-          "y": 100.0
-        },
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v9": 0,
-        "v10": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "v11": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v12": {
+        "Size": "<100, 100>",
+        "ControlPoint": 0,
+        "ResAdjustStretch": false,
+        "Shape": 1,
+        "FreeTriangleCount": 0,
+        "FreeTriangle0VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v13": {
+        "FreeTriangle0VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v14": {
+        "FreeTriangle0VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v15": {
+        "FreeTriangle1VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v16": {
+        "FreeTriangle1VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v17": {
+        "FreeTriangle1VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v18": {
+        "FreeTriangle2VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v19": {
+        "FreeTriangle2VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v20": {
+        "FreeTriangle2VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v21": {
+        "FreeTriangle3VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v22": {
+        "FreeTriangle3VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v23": {
+        "FreeTriangle3VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         }
       },
       "userdataPath": null
@@ -267,120 +190,73 @@
       "classHash": "0x79ca8074",
       "crc": "0xe8c64333",
       "fields": {
-        "v0": "",
-        "v1": "",
-        "v2": 1,
-        "v3": 1,
-        "v4": [
-          0,
-          0
-        ],
-        "v5": {
+        "Name": "",
+        "Tag": "",
+        "Visible": true,
+        "HitVisible": true,
+        "Priority": 0,
+        "Position": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v6": {
+        "Rotation": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v7": {
-          "x": 100.0,
-          "y": 100.0
-        },
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v9": 0,
-        "v10": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "v11": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v12": {
+        "Size": "<100, 100>",
+        "ControlPoint": 0,
+        "ResAdjustStretch": false,
+        "Shape": 1,
+        "FreeTriangleCount": 0,
+        "FreeTriangle0VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v13": {
+        "FreeTriangle0VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v14": {
+        "FreeTriangle0VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v15": {
+        "FreeTriangle1VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v16": {
+        "FreeTriangle1VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v17": {
+        "FreeTriangle1VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v18": {
+        "FreeTriangle2VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v19": {
+        "FreeTriangle2VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v20": {
+        "FreeTriangle2VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v21": {
+        "FreeTriangle3VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v22": {
+        "FreeTriangle3VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v23": {
+        "FreeTriangle3VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         }
       },
       "userdataPath": null
@@ -391,120 +267,73 @@
       "classHash": "0x79ca8074",
       "crc": "0xe8c64333",
       "fields": {
-        "v0": "",
-        "v1": "",
-        "v2": 1,
-        "v3": 1,
-        "v4": [
-          0,
-          0
-        ],
-        "v5": {
+        "Name": "",
+        "Tag": "",
+        "Visible": true,
+        "HitVisible": true,
+        "Priority": 0,
+        "Position": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v6": {
+        "Rotation": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v7": {
-          "x": 100.0,
-          "y": 100.0
-        },
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v9": 0,
-        "v10": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "v11": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v12": {
+        "Size": "<100, 100>",
+        "ControlPoint": 0,
+        "ResAdjustStretch": false,
+        "Shape": 1,
+        "FreeTriangleCount": 0,
+        "FreeTriangle0VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v13": {
+        "FreeTriangle0VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v14": {
+        "FreeTriangle0VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v15": {
+        "FreeTriangle1VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v16": {
+        "FreeTriangle1VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v17": {
+        "FreeTriangle1VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v18": {
+        "FreeTriangle2VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v19": {
+        "FreeTriangle2VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v20": {
+        "FreeTriangle2VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v21": {
+        "FreeTriangle3VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v22": {
+        "FreeTriangle3VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v23": {
+        "FreeTriangle3VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         }
       },
       "userdataPath": null
@@ -515,120 +344,73 @@
       "classHash": "0x79ca8074",
       "crc": "0xe8c64333",
       "fields": {
-        "v0": "",
-        "v1": "",
-        "v2": 1,
-        "v3": 1,
-        "v4": [
-          0,
-          0
-        ],
-        "v5": {
+        "Name": "",
+        "Tag": "",
+        "Visible": true,
+        "HitVisible": true,
+        "Priority": 0,
+        "Position": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v6": {
+        "Rotation": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v7": {
-          "x": 100.0,
-          "y": 100.0
-        },
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v9": 0,
-        "v10": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "v11": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v12": {
+        "Size": "<100, 100>",
+        "ControlPoint": 0,
+        "ResAdjustStretch": false,
+        "Shape": 1,
+        "FreeTriangleCount": 0,
+        "FreeTriangle0VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v13": {
+        "FreeTriangle0VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v14": {
+        "FreeTriangle0VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v15": {
+        "FreeTriangle1VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v16": {
+        "FreeTriangle1VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v17": {
+        "FreeTriangle1VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v18": {
+        "FreeTriangle2VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v19": {
+        "FreeTriangle2VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v20": {
+        "FreeTriangle2VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v21": {
+        "FreeTriangle3VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v22": {
+        "FreeTriangle3VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v23": {
+        "FreeTriangle3VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         }
       },
       "userdataPath": null
@@ -639,120 +421,73 @@
       "classHash": "0x79ca8074",
       "crc": "0xe8c64333",
       "fields": {
-        "v0": "",
-        "v1": "",
-        "v2": 1,
-        "v3": 1,
-        "v4": [
-          0,
-          0
-        ],
-        "v5": {
+        "Name": "",
+        "Tag": "",
+        "Visible": true,
+        "HitVisible": true,
+        "Priority": 0,
+        "Position": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v6": {
+        "Rotation": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v7": {
-          "x": 100.0,
-          "y": 100.0
-        },
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v9": 0,
-        "v10": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "v11": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v12": {
+        "Size": "<100, 100>",
+        "ControlPoint": 0,
+        "ResAdjustStretch": false,
+        "Shape": 1,
+        "FreeTriangleCount": 0,
+        "FreeTriangle0VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v13": {
+        "FreeTriangle0VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v14": {
+        "FreeTriangle0VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v15": {
+        "FreeTriangle1VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v16": {
+        "FreeTriangle1VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v17": {
+        "FreeTriangle1VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v18": {
+        "FreeTriangle2VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v19": {
+        "FreeTriangle2VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v20": {
+        "FreeTriangle2VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v21": {
+        "FreeTriangle3VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v22": {
+        "FreeTriangle3VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v23": {
+        "FreeTriangle3VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         }
       },
       "userdataPath": null
@@ -763,120 +498,73 @@
       "classHash": "0x79ca8074",
       "crc": "0xe8c64333",
       "fields": {
-        "v0": "",
-        "v1": "",
-        "v2": 1,
-        "v3": 1,
-        "v4": [
-          0,
-          0
-        ],
-        "v5": {
+        "Name": "",
+        "Tag": "",
+        "Visible": true,
+        "HitVisible": true,
+        "Priority": 0,
+        "Position": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v6": {
+        "Rotation": {
           "x": 0.0,
           "y": 0.0,
-          "z": 0.0,
-          "w": 0.0
+          "z": 0.0
         },
-        "v7": {
-          "x": 100.0,
-          "y": 100.0
-        },
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v9": 0,
-        "v10": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "v11": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v12": {
+        "Size": "<100, 100>",
+        "ControlPoint": 0,
+        "ResAdjustStretch": false,
+        "Shape": 1,
+        "FreeTriangleCount": 0,
+        "FreeTriangle0VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v13": {
+        "FreeTriangle0VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v14": {
+        "FreeTriangle0VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v15": {
+        "FreeTriangle1VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v16": {
+        "FreeTriangle1VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v17": {
+        "FreeTriangle1VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v18": {
+        "FreeTriangle2VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v19": {
+        "FreeTriangle2VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v20": {
+        "FreeTriangle2VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v21": {
+        "FreeTriangle3VertexOffset0": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v22": {
+        "FreeTriangle3VertexOffset1": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         },
-        "v23": {
+        "FreeTriangle3VertexOffset2": {
           "x": 0.0,
-          "y": 0.0,
-          "z": 1.401298464324817e-45,
-          "w": 0.0
+          "y": 0.0
         }
       },
       "userdataPath": null
@@ -887,7 +575,7 @@
       "classHash": "0x1a98a176",
       "crc": "0xd0986de6",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": false,
         "cGUI031700Params": {
           "refInstanceId": 4
@@ -921,673 +609,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 3,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 3,
-        "field": "v8",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v2",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v7",
-        "schemaType": "Data",
-        "interpretedType": "Vec2"
-      },
-      {
-        "instanceId": 5,
-        "field": "v9",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v12",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v13",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v14",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v15",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v16",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v17",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v21",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v22",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 5,
-        "field": "v23",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v2",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v7",
-        "schemaType": "Data",
-        "interpretedType": "Vec2"
-      },
-      {
-        "instanceId": 6,
-        "field": "v9",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v12",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v13",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v14",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v15",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v16",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v17",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v21",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v22",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 6,
-        "field": "v23",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v2",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v7",
-        "schemaType": "Data",
-        "interpretedType": "Vec2"
-      },
-      {
-        "instanceId": 7,
-        "field": "v9",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
-        "field": "v12",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v13",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v14",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v15",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v16",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v17",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v21",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v22",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 7,
-        "field": "v23",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v2",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v7",
-        "schemaType": "Data",
-        "interpretedType": "Vec2"
-      },
-      {
-        "instanceId": 8,
-        "field": "v9",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v12",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v13",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v14",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v15",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v16",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v17",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v21",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v22",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 8,
-        "field": "v23",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v2",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v7",
-        "schemaType": "Data",
-        "interpretedType": "Vec2"
-      },
-      {
-        "instanceId": 9,
-        "field": "v9",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v12",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v13",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v14",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v15",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v16",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v17",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v21",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v22",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 9,
-        "field": "v23",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v2",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 10,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 10,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v7",
-        "schemaType": "Data",
-        "interpretedType": "Vec2"
-      },
-      {
-        "instanceId": 10,
-        "field": "v9",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 10,
-        "field": "v12",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v13",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v14",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v15",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v16",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v17",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v21",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v22",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 10,
-        "field": "v23",
-        "schemaType": "Data",
-        "interpretedType": "Vec4"
-      },
-      {
-        "instanceId": 11,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

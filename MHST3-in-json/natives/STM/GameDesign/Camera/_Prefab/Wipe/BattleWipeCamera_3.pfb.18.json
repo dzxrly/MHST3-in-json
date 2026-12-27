@@ -76,12 +76,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -91,34 +86,14 @@
       "classHash": "0xdf3fe39c",
       "crc": "0xddb4a9bc",
       "fields": {
-        "v0": [
-          0,
-          0,
-          180,
-          66
-        ],
-        "v1": [
-          205,
-          204,
-          204,
-          61
-        ],
+        "FOV": 90.0,
+        "NearClipPlane": 0.10000000149011612,
         "FarClipPlane": 1000.0,
         "VerticalEnable": false,
         "AspectRatio": 1.0,
-        "v5": [
-          0,
-          0,
-          240,
-          64
-        ],
-        "v6": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v7": 0
+        "LookAtDistance": 7.5,
+        "ProjectionType": 0,
+        "DebugCamera": false
       },
       "userdataPath": null
     },
@@ -129,7 +104,7 @@
       "crc": "0x562fbc16",
       "fields": {
         "Enabled": true,
-        "v1": 0,
+        "EnableInertiaFade": false,
         "AdditionalInterpolationNum": 0,
         "BlendMode": 0,
         "BlendRate": 1.0,
@@ -144,37 +119,17 @@
         "MirrorSymmetry": false,
         "ShowIntFrame": false,
         "v15": 0,
-        "v16": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "Frame": 0.0,
         "Speed": 1.0,
-        "v18": 0,
-        "v19": 0,
-        "v20": 0,
+        "StopUpdate": false,
+        "AutoStopUpdate": false,
+        "AutoPrevMotRefClear": false,
         "ContinueSnapshotFromTransform": false,
         "ContinueCrossFadeRootBlendType": 1,
         "InterpolationMode": 1,
-        "v24": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v25": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v26": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "InterpolationCurve": 0,
+        "InterpolationFrame": 0.0,
+        "AppendBlendRate": 0.0,
         "v27": 0
       },
       "userdataPath": null
@@ -185,25 +140,10 @@
       "classHash": "0xd36cbdc7",
       "crc": "0xf545aa3f",
       "fields": {
-        "v0": "",
-        "v1": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v2": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v3": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "MotionList": "",
+        "BankID": 0,
+        "BankType": 0,
+        "BankTypeMaskBit": 0
       },
       "userdataPath": null
     },
@@ -213,33 +153,13 @@
       "classHash": "0x6dc86195",
       "crc": "0xe401ead6",
       "fields": {
-        "v0": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v1": 0,
-        "v2": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v3": 0,
-        "v4": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v5": 0,
-        "v6": [
-          0,
-          0,
-          0,
-          0
-        ],
+        "v0": 0,
+        "OverwriteBankID": false,
+        "BankID": 0,
+        "OverwriteBankType": false,
+        "BankType": 0,
+        "OverwriteBankTypeMaskBit": false,
+        "BankTypeMaskBit": 0,
         "MotionBank": "",
         "MotionList": ""
       },
@@ -260,37 +180,23 @@
         "ParallelAfterParent": false,
         "ExecuteThread": -1,
         "PlayReset": false,
-        "v9": "",
-        "v10": [
-          0,
-          0,
-          0,
-          0
+        "MotionCameraBankAsset": "",
+        "TargetBankType": 0,
+        "PlayGlobal": false,
+        "Layer": [
+          {
+            "refInstanceId": 4
+          }
         ],
-        "v11": 0,
-        "v12": [
-          [
-            4,
-            0,
-            0,
-            0
-          ]
+        "MotionBank": [
+          {
+            "refInstanceId": 5
+          }
         ],
-        "v13": [
-          [
-            5,
-            0,
-            0,
-            0
-          ]
-        ],
-        "v14": [
-          [
-            6,
-            0,
-            0,
-            0
-          ]
+        "DynamicMotionBank": [
+          {
+            "refInstanceId": 6
+          }
         ]
       },
       "userdataPath": null
@@ -326,7 +232,7 @@
       "classHash": "0x3f96cfaf",
       "crc": "0xbad5126a",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": {
           "refInstanceId": 8
         },
@@ -339,18 +245,6 @@
     "nativeDataInference": false,
     "interpretedFields": [
       {
-        "instanceId": 3,
-        "field": "v7",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
         "instanceId": 4,
         "field": "v15",
         "schemaType": "Data",
@@ -358,55 +252,7 @@
       },
       {
         "instanceId": 4,
-        "field": "v18",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v19",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v20",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
         "field": "v27",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v3",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
-        "field": "v11",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       }

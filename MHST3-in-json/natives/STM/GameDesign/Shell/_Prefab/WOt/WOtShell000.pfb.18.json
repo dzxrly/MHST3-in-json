@@ -92,12 +92,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -130,8 +125,12 @@
         "Enabled": true,
         "v1": 1,
         "v2": [
-          ""
+          1,
+          0,
+          0,
+          0
         ],
+        "DependencyResources": [],
         "Verbose": false,
         "RequestSetGroups": [
           {
@@ -153,7 +152,7 @@
       "classHash": "0xe617084e",
       "crc": "0x59ca7e2e",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -163,7 +162,7 @@
       "classHash": "0x2ed0d1f6",
       "crc": "0xc61c2f5a",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_RequestSetCollider": {
           "refInstanceId": 0
         },
@@ -179,7 +178,7 @@
       "classHash": "0xeb5b7848",
       "crc": "0x332da71f",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -189,7 +188,7 @@
       "classHash": "0x41ec7e3a",
       "crc": "0x9e0d0fad",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     },
@@ -209,7 +208,7 @@
       "classHash": "0x9578d9f1",
       "crc": "0xa14b51df",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_EffectContainerFixedID": {
           "refInstanceId": 10
         }
@@ -238,7 +237,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -257,7 +256,7 @@
       "classHash": "0xca0187bb",
       "crc": "0x7af90cb7",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     }
@@ -268,48 +267,6 @@
       {
         "instanceId": 5,
         "field": "v1",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 6,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 7,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 11,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 14,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 15,
-        "field": "v0",
         "schemaType": "Data",
         "interpretedType": "U8"
       }

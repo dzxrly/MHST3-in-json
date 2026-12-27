@@ -80,12 +80,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -103,7 +98,7 @@
       "classHash": "0x1f6d61a9",
       "crc": "0xfb57576c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_GlobalContainerType": 4,
         "_UserDataList": [
           {
@@ -151,7 +146,7 @@
       "classHash": "0x9ca30176",
       "crc": "0x327fe353",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "_AutoRegisterTarget": 2,
         "_Data": [
           {
@@ -173,19 +168,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 4,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 9,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

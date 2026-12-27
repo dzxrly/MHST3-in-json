@@ -101,12 +101,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -151,12 +146,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -191,7 +181,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_300.efx"
         ],
         "TriggerId": 4294967295,
@@ -313,7 +303,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_301.efx"
         ],
         "TriggerId": 4294967295,
@@ -435,7 +425,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_303.efx"
         ],
         "TriggerId": 4294967295,
@@ -557,7 +547,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_302.efx"
         ],
         "TriggerId": 4294967295,
@@ -679,7 +669,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_311.efx"
         ],
         "TriggerId": 4294967295,
@@ -801,7 +791,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_310.efx"
         ],
         "TriggerId": 4294967295,
@@ -923,7 +913,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_200.efx"
         ],
         "TriggerId": 4294967295,
@@ -1045,7 +1035,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_200.efx"
         ],
         "TriggerId": 4294967295,
@@ -1167,7 +1157,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_7070.efx"
         ],
         "TriggerId": 4294967295,
@@ -1289,7 +1279,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_321.efx"
         ],
         "TriggerId": 4294967295,
@@ -1411,7 +1401,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_323.efx"
         ],
         "TriggerId": 4294967295,
@@ -1533,7 +1523,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_7075.efx"
         ],
         "TriggerId": 4294967295,
@@ -1655,7 +1645,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_7076.efx"
         ],
         "TriggerId": 4294967295,
@@ -1777,7 +1767,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_7077.efx"
         ],
         "TriggerId": 4294967295,
@@ -1899,7 +1889,7 @@
       "classHash": "0x49c5a434",
       "crc": "0x2c3a1804",
       "fields": {
-        "v0": [
+        "Resources": [
           "Art/Effect/20_mo/mo9002_efd/mo9002_7078.efx"
         ],
         "TriggerId": 4294967295,
@@ -1996,7 +1986,7 @@
       "classHash": "0xa5e90725",
       "crc": "0xa052068c",
       "fields": {
-        "v0": 1,
+        "Enabled": true,
         "v1": [
           {
             "refInstanceId": 7
@@ -2052,13 +2042,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 50,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

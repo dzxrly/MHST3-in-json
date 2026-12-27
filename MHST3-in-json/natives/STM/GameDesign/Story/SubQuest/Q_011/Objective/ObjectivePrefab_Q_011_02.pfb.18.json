@@ -76,12 +76,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -92,7 +87,7 @@
       "crc": "0x5004b92f",
       "fields": {
         "Enabled": true,
-        "v1": "GameDesign/Story/SubQuest/Q_011/Objective/ObjectiveFsm_Q_011_02.fsmv2",
+        "Resource": "GameDesign/Story/SubQuest/Q_011/Objective/ObjectiveFsm_Q_011_02.fsmv2",
         "DynamicReference": false,
         "ReferenceTreeReleaseTime": 0,
         "v4": [
@@ -131,29 +126,16 @@
       "crc": "0x7d719e6a",
       "fields": {
         "Enabled": true,
-        "v1": [
-          [
-            3,
-            0,
-            0,
-            0
-          ]
+        "Trees": [
+          {
+            "refInstanceId": 3
+          }
         ],
-        "v2": "",
-        "v3": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v4": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v5": 0,
-        "v6": 0,
+        "UserVariables": "",
+        "ExecLine": 0,
+        "ExecGroup": 0,
+        "PuppetMode": false,
+        "PuppetKeepActivation": false,
         "v7": [
           0,
           0,
@@ -169,32 +151,13 @@
       "classHash": "0x7a911a7b",
       "crc": "0x41bfc672",
       "fields": {
-        "v0": 1
+        "Enabled": true
       },
       "userdataPath": null
     }
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 4,
-        "field": "v5",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v6",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 5,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }

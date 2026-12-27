@@ -90,12 +90,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -148,49 +143,21 @@
       "classHash": "0x16212ad0",
       "crc": "0x1438e890",
       "fields": {
-        "v0": 1,
-        "v1": "",
-        "v2": [],
-        "v3": [],
-        "v4": "System/AIMap/Attribute/AIMapAttribute_NaviSurface.aimapattr",
-        "v5": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v6": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v7": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v8": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "v9": [
-          3,
-          0,
-          0,
-          0
-        ],
-        "v10": 1,
-        "v11": 0,
-        "v12": [
-          2,
-          0,
-          0,
-          0
-        ],
+        "Enabled": true,
+        "MapName": "",
+        "MapNames": [],
+        "Attributes": [],
+        "AttributeResource": "System/AIMap/Attribute/AIMapAttribute_NaviSurface.aimapattr",
+        "Attribute0": 0,
+        "Attribute1": 0,
+        "EffectType": 0,
+        "ShapeType": 1,
+        "Shape": {
+          "refInstanceId": 3
+        },
+        "Fixed": true,
+        "AddEdge": false,
+        "EdgeCreate": 2,
         "v13": [
           0,
           0
@@ -239,12 +206,7 @@
         "AbsoluteScaling": false,
         "JointSegmentScale": false,
         "JointFastLockScene": false,
-        "v8": [
-          0,
-          0,
-          0,
-          0
-        ]
+        "FrameSkip": 0
       },
       "userdataPath": null
     },
@@ -297,49 +259,21 @@
       "classHash": "0x16212ad0",
       "crc": "0x1438e890",
       "fields": {
-        "v0": 1,
-        "v1": "",
-        "v2": [],
-        "v3": [],
-        "v4": "System/AIMap/Attribute/AIMapAttribute_NaviSurface.aimapattr",
-        "v5": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v6": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v7": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "v8": [
-          1,
-          0,
-          0,
-          0
-        ],
-        "v9": [
-          7,
-          0,
-          0,
-          0
-        ],
-        "v10": 1,
-        "v11": 0,
-        "v12": [
-          2,
-          0,
-          0,
-          0
-        ],
+        "Enabled": true,
+        "MapName": "",
+        "MapNames": [],
+        "Attributes": [],
+        "AttributeResource": "System/AIMap/Attribute/AIMapAttribute_NaviSurface.aimapattr",
+        "Attribute0": 0,
+        "Attribute1": 0,
+        "EffectType": 0,
+        "ShapeType": 1,
+        "Shape": {
+          "refInstanceId": 7
+        },
+        "Fixed": true,
+        "AddEdge": false,
+        "EdgeCreate": 2,
         "v13": [
           0,
           0
@@ -350,43 +284,6 @@
   ],
   "diagnostics": {
     "nativeDataInference": false,
-    "interpretedFields": [
-      {
-        "instanceId": 4,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v10",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 4,
-        "field": "v11",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v0",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v10",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      },
-      {
-        "instanceId": 8,
-        "field": "v11",
-        "schemaType": "Data",
-        "interpretedType": "U8"
-      }
-    ]
+    "interpretedFields": []
   }
 }
